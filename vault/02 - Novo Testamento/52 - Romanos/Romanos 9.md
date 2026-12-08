@@ -86,15 +86,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Romanos 9#^1|Rm 9,1]]:** “Eu digo a verdade em Cristo, não minto, dando-me testemunho disso a minha consciência (esclarecida) no Espírito Santo:”
+- **Centro — [[Romanos 9#^17|Rm 9,17]]:** “De facto, a Escritura diz a Faraó: Para isto te suscitei: para mostrar em ti o meu poder, e a fim de que seja anunciado o meu nome por toda a terra (Ex 9, 16).”
+- **Fecho — [[Romanos 9#^33|Rm 9,33]]:** “conforme está escrito: Eis que ponho em Sião uma pedra de tropeço, uma pedra de escândalo; mas todo aquele que crê nele, não será confundido (Is 8, 14; Is 28, 16).”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Romanos 9#^30|Rm 9,30]]: “Que diremos, pois? Que os gentios, que não seguiam a justiça, obtiveram a justiça, aquela justiça que vem da fé.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Romanos 9#^14|Rm 9,14]]: “Que diremos pois? Há porventura em Deus injustiça? Longe disso.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Romanos 9#^15|Rm 9,15]]: “Porque ele disse a Moisés: Eu terei misericórdia com quem me aprouver ter misericórdia e terei piedade de quem me aprouver…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Romanos 9#^3|Rm 9,3]]: “Em verdade, eu mesmo desejava ser anátema separado de Cristo, por amor de meus irmãos, que são do mesmo sangue que eu,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Romanos 9#^1|Rm 9,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Romanos 9#^1|Rm 9,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Romanos 9#^15|Rm 9,15]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Romanos 9#^7|Rm 9,7]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Romanos 9#^7|Rm 9,7]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Romanos 9#^13|Rm 9,13]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Romanos 9#^9|Rm 9,9]]); [[03 - Personagens Bíblicos/Rebeca|Rebeca]] ([[Romanos 9#^10|Rm 9,10]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Romanos 9#^27|Rm 9,27]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Romanos 9#^33|Rm 9,33]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Romanos — carta apostólica.
+
+Paulo desenvolve a relação entre pecado, fé, graça, Israel e vida nova em Cristo.
+
+**Chave de leitura:** Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Romanos|Estudo de Romanos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Romanos 9#^1|Rm 9,1]] e [[Romanos 9#^33|Rm 9,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Romanos 9#^30|Rm 9,30]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -102,15 +102,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O discernimento sobre os gentios.** O debate sobre a circuncisão leva a uma decisão comunitária que escuta testemunhos e Escritura. A acolhida dos gentios exige discernir o essencial da fé e o peso imposto por exigências particulares.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 15#^1|At 15,1]]:** “Ora alguns vindos da Judeia ensinavam aos irmãos: "Se vos não circuncidais segundo o rito de Moisés, não podeis ser salvos."”
+- **Centro — [[Atos dos Apóstolos 15#^21|At 15,21]]:** “Porque Moisés, desde tempos antigos, tem em cada cidade homens que o pregam nas sinagogas, onde é lido todos sábados."”
+- **Fecho — [[Atos dos Apóstolos 15#^41|At 15,41]]:** “Percorreu a Síria e a Cilicia, confirmando as igrejas.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Atos dos Apóstolos 15#^20|At 15,20]]: “mas que se lhes escreva que se abstenham das contaminações dos ídolos, da fornicação, das carnes sufocadas e do sangue.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 15#^5|At 15,5]]: “Mas levantaram-se alguns da seita dos fariseus, que tinham abraçado a fé, dizendo que era necessário (que os gentios) fossem…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Atos dos Apóstolos 15#^3|At 15,3]]: “Eles, pois, acompanhados (durante algum tempo) pelos membros da Igreja, iam passando pela Fenícia e pela Samaria, contando a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Atos dos Apóstolos 15#^11|At 15,11]]: “Pelo contrário, pela graça do Senhor Jesus Cristo, cremos ser salvos, do mesmo modo que eles."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Atos dos Apóstolos 15#^2|At 15,2]]: “Tendo-se levantado uma discussão e uma viva altercação entre eles e Paulo e Barnabé, resolveram que fossem Paulo e Barnabé e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 15#^11|At 15,11]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 15#^8|At 15,8]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Atos dos Apóstolos 15#^1|At 15,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Atos dos Apóstolos 15#^16|At 15,16]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Atos dos Apóstolos 15#^7|At 15,7]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 15#^2|At 15,2]]); [[03 - Personagens Bíblicos/Barnabé|Barnabé]] ([[Atos dos Apóstolos 15#^2|At 15,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 15#^2|At 15,2]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Atos dos Apóstolos 15#^3|At 15,3]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[Atos dos Apóstolos 15#^22|At 15,22]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gálatas 2#^7|Gl 2,7]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Amós 9#^11|Am 9,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Romanos 3#^29|Rm 3,29]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 15#^1|At 15,1]] e [[Atos dos Apóstolos 15#^41|At 15,41]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O discernimento sobre os gentios”, e quais exigem maior aprofundamento?
+- [ ] Em [[Atos dos Apóstolos 15#^20|At 15,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

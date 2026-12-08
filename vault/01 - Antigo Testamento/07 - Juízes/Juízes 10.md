@@ -56,15 +56,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Juízes 10#^1|Jz 10,1]]:** “Depois de Abimelec foi constituído chefe de Israel Tola, filho de Fua, filho de Dodo, homem (da tribo) de Issacar, que habitou em Samir do monte de Efraim.”
+- **Centro — [[Juízes 10#^10|Jz 10,10]]:** “Clamando ao Senhor, disseram: Nós pecamos contra ti, porque abandonamos o Senhor nosso Deus e servimos (os ídolos de) Baal.”
+- **Fecho — [[Juízes 10#^18|Jz 10,18]]:** “O povo, os chefes de Galaad disseram uns para os outros: O primeiro de nós que começar a combater contra os filhos de Amon, será chefe do povo de Galaad.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Juízes 10#^6|Jz 10,6]]: “Os filhos de Israel, juntando novos pecados aos velhos, fizeram o mal na presença do Senhor, adoraram os ídolos, Baal,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Juízes 10#^16|Jz 10,16]]: “Dizendo estas coisas, lançaram fora de suas terras todos os ídolos dos deuses estranhos, e serviram ao Senhor Deus, que se…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Juízes 10#^8|Jz 10,8]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Juízes — narrativas dos juízes.
+
+A sucessão de infidelidades, opressões e libertações apresenta a instabilidade de Israel antes da monarquia.
+
+**Chave de leitura:** O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Juízes|Estudo de Juízes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Juízes 10#^1|Jz 10,1]] e [[Juízes 10#^18|Jz 10,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Juízes 10#^6|Jz 10,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jordão|Jordão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

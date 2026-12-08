@@ -64,15 +64,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 13#^1|Ex 13,1]]:** “O Senhor falou a Moisés, dizendo:”
+- **Centro — [[Êxodo 13#^12|Ex 13,12]]:** “separarás para o Senhor todo o primogênito, mesmo o primogênito dos teus gados, e consagrarás ao Senhor tudo o que tiveres do sexo masculino.”
+- **Fecho — [[Êxodo 13#^22|Ex 13,22]]:** “Nunca se retirou de diante do povo a coluna de nuvem durante o dia, nem a coluna de fogo durante a noite.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Êxodo 13#^2|Ex 13,2]]: “Consagra-me todo o primogênito, todo o primogênito de entre os filhos de Israel, tanto dos homens como dos animais, porque…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Êxodo 13#^18|Ex 13,18]]: “Fê-los dar uma volta pelo caminho do deserto, até junto do Mar Vermelho. Os filhos de Israel saíram em boa ordem do Egipto.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 13#^1|Ex 13,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 13#^3|Ex 13,3]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 13#^1|Ex 13,1]] e [[Êxodo 13#^22|Ex 13,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 13#^2|Ex 13,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

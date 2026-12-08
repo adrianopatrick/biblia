@@ -80,15 +80,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 11#^1|At 11,1]]:** “Os Apóstolos e os irmãos, que estavam na Judeia, ouviram que também os gentios tinham recebido a palavra de Deus.”
+- **Centro — [[Atos dos Apóstolos 11#^16|At 11,16]]:** “Lembrei-me então da palavra do Senhor, que ele havia proferido: João baptizou em água, mas vós sereis baptizados no Espírito Santo.”
+- **Fecho — [[Atos dos Apóstolos 11#^30|At 11,30]]:** “o que eles efectivamente fizeram, enviando-o aos anciães, por mãos de Barnabé e de Saulo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Atos dos Apóstolos 11#^16|At 11,16]]: “Lembrei-me então da palavra do Senhor, que ele havia proferido: João baptizou em água, mas vós sereis baptizados no Espírito…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Atos dos Apóstolos 11#^6|At 11,6]]: “Fixando eu os olhos nele, estava-o contemplando e vi (dentro) animais terrestres quadrúpedes, eras, répteis e aves do céu.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 11#^5|At 11,5]]: “"Eu estava orando na cidade de Jope, quando tive, em êxtase, esta visão: Descia uma espécie de objecto, como um grande…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 11#^24|At 11,24]]: “De facto, (Barnabé) era um homem de bem e cheio do Espírito Santo e de fé. E uniu-se ao Senhor grande multidão de gente.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Atos dos Apóstolos 11#^18|At 11,18]]: “Eles, tendo ouvido estas coisas, aquietaram-se e glorificaram a Deus, dizendo: "Logo Deus concedeu também aos gentios a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 11#^17|At 11,17]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 11#^16|At 11,16]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Atos dos Apóstolos 11#^2|At 11,2]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 11#^25|At 11,25]]); [[03 - Personagens Bíblicos/Barnabé|Barnabé]] ([[Atos dos Apóstolos 11#^22|At 11,22]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 11#^2|At 11,2]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[Atos dos Apóstolos 11#^19|At 11,19]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 11#^1|At 11,1]] e [[Atos dos Apóstolos 11#^30|At 11,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 11#^16|At 11,16]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

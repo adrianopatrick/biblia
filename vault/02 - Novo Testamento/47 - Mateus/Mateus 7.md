@@ -78,15 +78,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 7#^1|Mt 7,1]]:** “Não julgueis, para que não sejais julgados.”
+- **Centro — [[Mateus 7#^15|Mt 7,15]]:** “Guardai-vos dos falsos profetas, que vêm a vós com vestidos de ovelhas, mas por dentro são lobos rapaces.”
+- **Fecho — [[Mateus 7#^29|Mt 7,29]]:** “porque os ensinava, como quem tinha autoridade, e não como os seus escribas.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Mateus 7#^26|Mt 7,26]]: “Todo o que ouve estas minhas palavras e não as pratica, será semelhante ao homem insensato, que edificou a sua casa sobre…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Mateus 7#^21|Mt 7,21]]: “Nem todo o que me diz: Senhor, Senhor, entrará no reino dos céus, mas só o que faz a vontade de meu Pai, que está nos céus.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 7#^28|Mt 7,28]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+- [[Mateus 13#^44|Mt 13,44]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 7#^1|Mt 7,1]] e [[Mateus 7#^29|Mt 7,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 7#^26|Mt 7,26]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

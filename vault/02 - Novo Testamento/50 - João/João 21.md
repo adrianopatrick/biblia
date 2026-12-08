@@ -70,15 +70,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O reconhecimento e o cuidado do rebanho.** A pesca e a refeição precedem o diálogo de Jesus com Pedro. O cuidado do rebanho é confiado no contexto do amor e do seguimento, não como privilégio separado do serviço.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 21#^1|Jo 21,1]]:** “Depois disto, Jesus tornou a mostrar-se aos seus discípulos, junto do mar de Tiberíades. Mostrou-se deste modo:”
+- **Centro — [[João 21#^13|Jo 21,13]]:** “Jesus aproximou-se, tomou o pão e deu-lho, e igualmente do peixe.”
+- **Fecho — [[João 21#^25|Jo 21,25]]:** “Muitas outras coisas fez Jesus. Se se escrevessem, uma por uma, creio que nem no mundo todo poderiam caber os livros que seria preciso escrever.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 21#^14|Jo 21,14]]: “Foi esta a terceira vez que Jesus se manifestou aos seus discípulos, depois de ter ressuscitado dos mortos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 21#^1|Jo 21,1]]: “Depois disto, Jesus tornou a mostrar-se aos seus discípulos, junto do mar de Tiberíades. Mostrou-se deste modo:”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 21#^1|Jo 21,1]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[João 21#^2|Jo 21,2]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 21#^2|Jo 21,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Lucas 5#^4|Lc 5,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 10#^11|Jo 10,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Pedro 5#^2|1Pd 5,2]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[João 11#^25|Jo 11,25]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 123, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 21#^1|Jo 21,1]] e [[João 21#^25|Jo 21,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O reconhecimento e o cuidado do rebanho”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 21#^14|Jo 21,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

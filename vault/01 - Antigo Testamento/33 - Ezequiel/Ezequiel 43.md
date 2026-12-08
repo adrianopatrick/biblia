@@ -74,15 +74,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 43#^1|Ez 43,1]]:** “Depois conduziu-me ao pórtico oriental.”
+- **Centro — [[Ezequiel 43#^14|Ez 43,14]]:** “desde a base que estava na terra até ao primeiro rebordo havia dois côvados (de altura), e um côvado de largura; e desde o rebordo mais pequeno até ao maior havia quatro côvados, e a sua…”
+- **Fecho — [[Ezequiel 43#^27|Ez 43,27]]:** “Passados os sete dias, ao oitavo dia e nos seguintes, os sacerdotes oferecerão sobre o altar os vossos holocaustos e os vossos sacrifícios pacíficos, e eu me reconciliarei convosco, diz o…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Ezequiel 43#^13|Ez 43,13]]: “Eis as medidas do altar, em côvados (extraordinários que têm a medida) de um côvado (vulgar) e um palmo: a base era dum…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Ezequiel 43#^11|Ez 43,11]]: “Se se envergonharem de tudo o que fizeram, mostra-lhes a figura da casa (ou do templo), a sua disposição, as saídas e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 43#^1|Ez 43,1]] e [[Ezequiel 43#^27|Ez 43,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 43#^13|Ez 43,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

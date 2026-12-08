@@ -74,15 +74,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 14#^1|Eclo 14,1]]:** “Bem-aventurado o homem que não cometeu faltas com palavras da sua boca, e que não foi torturado pelos remorsos do pecado.”
+- **Centro — [[Eclesiástico 14#^14|Eclo 14,14]]:** “Não te prives dum bom dia, e não deixes perder nenhuma parcela do bem que te é concedido.”
+- **Fecho — [[Eclesiástico 14#^27|Eclo 14,27]]:** “À sua sombra será defendido do calor, e repousará na sua glória.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Eclesiástico 14#^13|Eclo 14,13]]: “Faze bem ao teu amigo antes da morte, e, estendendo a mão, dá esmola ao pobre, segundo as tuas posses.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Eclesiástico 14#^11|Eclo 14,11]]: “Filho, se tens posses, faze com elas bem a ti mesmo, e oferece a Deus dignas oblações.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiástico 14#^4|Eclo 14,4]]: “O que amontoa riquezas, defraudando-se do necessário com injustiça, ajunta-as para outros, e outrem se regalará com os seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiástico 14#^22|Eclo 14,22]]: “Bem-aventurado o homem que permanece constante na sabedoria. que medita na sua justiça, e que pensa, em seu coração, no…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 14#^1|Eclo 14,1]] e [[Eclesiástico 14#^27|Eclo 14,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 14#^13|Eclo 14,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

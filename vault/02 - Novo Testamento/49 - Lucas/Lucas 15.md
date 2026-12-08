@@ -84,15 +84,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A misericórdia que procura e acolhe.** As parábolas respondem ao escândalo diante da acolhida dos pecadores. O movimento de buscar, encontrar e alegrar-se culmina na tensão entre o pai e os dois filhos; a parábola não se encerra apenas no retorno do mais novo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 15#^1|Lc 15,1]]:** “Aproximavam-se dele os publicanos e os pecadores para o ouvir.”
+- **Centro — [[Lucas 15#^17|Lc 15,17]]:** “Tendo entrado em si, disse: Quantos jornaleiros há em casa de meu pai, que têm pão em abundância, e eu aqui morro de fome!”
+- **Fecho — [[Lucas 15#^32|Lc 15,32]]:** “Era, porém, justo que houvesse banquete e festa, porque este teu irmão estava morto e reviveu; tinha-se perdido e foi encontrado".”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Lucas 15#^7|Lc 15,7]]: “Digo-vos que, do mesmo modo, haverá maior júbilo no céu por um pecador que fizer penitência, que por noventa e nove justos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Lucas 15#^20|Lc 15,20]]: “Levantando-se, foi para seu pai. Quando ele estava ainda longe, seu pai viu-o, ficou movido de compaixão, e, correndo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Ezequiel 34#^11|Ez 34,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 19#^10|Lc 19,10]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Coríntios 5#^20|2Cor 5,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 15#^1|Lc 15,1]] e [[Lucas 15#^32|Lc 15,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A misericórdia que procura e acolhe”, e quais exigem maior aprofundamento?
+- [ ] Em [[Lucas 15#^7|Lc 15,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -72,15 +72,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 45#^1|Is 45,1]]:** “Eis o que diz o Senhor a Ciro, seu ungido, a quem tomou pela mão, para derribar ante a sua face as nações, para desapertar o talabarte dos reis, para abrir diante dele as portas, sem que…”
+- **Centro — [[Isaías 45#^14|Is 45,14]]:** “Eis o que diz o Senhor: O trabalho do Egito, o tráfico da Etiópia e os de Sabaim, homens de grande estatura, passarão para ti, serão teus. Caminharão atrás pagãos, de ti, irão com algemas…”
+- **Fecho — [[Isaías 45#^26|Is 45,26]]:** “No Senhor será justificada e glorificada toda a descendência de Israel.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Isaías 45#^9|Is 45,9]]: “Ai daquele que disputa contra o seu Criador (não sendo mais que um) vaso entre os vasos de terra. Porventura dirá o barro ao…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Isaías 45#^16|Is 45,16]]: “Todos ficam confundidos e envergonhados, todos se vão cobertos de opróbrio, os fabricantes de ídolos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Isaías 45#^22|Is 45,22]]: “Convertei-vos a mim, e sereis salvos, vós todos os povos da terra, porque eu sou Deus, e não há outro.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Isaías 45#^8|Is 45,8]]: “Derramai, ó céus, lá dessas alturas o vosso orvalho, e as nuvens façam chover a justiça! Abra-se a terra e brote a salvação;…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Isaías 45#^4|Is 45,4]]: “Por amor de meu servo Jacob, e de Israel, meu escolhido, te chamei pelo teu nome; designei-te (para esta missão) antes que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Isaías 45#^4|Is 45,4]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Isaías 45#^14|Is 45,14]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 45#^1|Is 45,1]] e [[Isaías 45#^26|Is 45,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 45#^9|Is 45,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

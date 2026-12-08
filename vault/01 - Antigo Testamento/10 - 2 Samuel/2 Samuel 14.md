@@ -86,15 +86,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 14#^1|2Sm 14,1]]:** “Joab, filho de Sarvia, advertindo que o coração do rei estava inclinado para Absalão,”
+- **Centro — [[2 Samuel 14#^17|2Sm 14,17]]:** “A tua serva disse: Que a palavra do rei, meu senhor me tranquilize, porque o rei meu senhor é como um anjo de Deus, para discernir o bem do mal. E, agora, que o Senhor teu Deus seja contigo.”
+- **Fecho — [[2 Samuel 14#^33|2Sm 14,33]]:** “Então Joab, apresentando-se ao rei, contou-lhe tudo. Absalão foi chamado, entrou à presença do rei, prostrou-se com a face por terra diante dele, e o rei beijou Absalão (em sinal de…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[2 Samuel 14#^5|2Sm 14,5]]: “O rei disse-lhe: Que tens? Ela respondeu: Ai! eu sou uma mulher viúva: morreu o meu marido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[2 Samuel 14#^5|2Sm 14,5]]: “O rei disse-lhe: Que tens? Ela respondeu: Ai! eu sou uma mulher viúva: morreu o meu marido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Samuel 14#^22|2Sm 14,22]]: “Joab, prostrando-se por terra sobre o seu rosto, fez uma profunda reverência, abençoou o rei, e disse: Hoje, ó rei meu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Samuel 14#^5|2Sm 14,5]]: “O rei disse-lhe: Que tens? Ela respondeu: Ai! eu sou uma mulher viúva: morreu o meu marido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Samuel 14#^15|2Sm 14,15]]: “Se, agora, vim dizer esta palavra ao rei, foi porque o povo me aterrou. A tua serva disse: Falarei ao rei, a ver se dalgum…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Samuel 14#^23|2Sm 14,23]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 14#^1|2Sm 14,1]] e [[2 Samuel 14#^33|2Sm 14,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 14#^5|2Sm 14,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

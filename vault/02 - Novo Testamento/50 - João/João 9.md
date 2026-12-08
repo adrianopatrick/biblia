@@ -102,15 +102,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O sinal e o discernimento da cegueira.** A cura do homem cego é seguida por investigação, resistência e reconhecimento. O capítulo desloca a questão da deficiência para o modo como as pessoas acolhem ou rejeitam o sinal; não legitima culpa pessoal pela deficiência.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 9#^1|Jo 9,1]]:** “Passando Jesus, viu um homem cego de nascença.”
+- **Centro — [[João 9#^21|Jo 9,21]]:** “mas não sabemos como ele agora vê, ou quem lhe abriu os olhos não sabemos também; perguntai-o a ele mesmo; tem idade, ele mesmo fale de si."”
+- **Fecho — [[João 9#^41|Jo 9,41]]:** “Jesus -: "Se vós fosseis cegos, não teríeis culpa; mas, pelo contrário, vós dizeis: Nós vemos. Fica, pois subsistindo o vosso pecado.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 9#^36|Jo 9,36]]: “Ele respondeu: "Quem é, Senhor, para eu crer nele?"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 9#^2|Jo 9,2]]: “Os seus discípulos perguntaram-lhe: "Mestre, quem pecou, este ou seus pais, para que nascesse cego?"”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 9#^1|Jo 9,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 9#^28|Jo 9,28]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 35#^5|Is 35,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 8#^12|Jo 8,12]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Coríntios 4#^6|2Cor 4,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 44, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 9#^1|Jo 9,1]] e [[João 9#^41|Jo 9,41]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O sinal e o discernimento da cegueira”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 9#^36|Jo 9,36]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

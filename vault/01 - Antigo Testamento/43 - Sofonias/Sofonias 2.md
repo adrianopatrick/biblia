@@ -50,15 +50,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sofonias 2#^1|Sf 2,1]]:** “Vinde todos, Juntai-vos (ó Israelitas), nação despudorada,”
+- **Centro — [[Sofonias 2#^8|Sf 2,8]]:** “Ouvi as afrontas de Moab e os insultos dos filhos de Amon, que ultrajaram o meu povo e se ensoberbeceram com o seu território.”
+- **Fecho — [[Sofonias 2#^15|Sf 2,15]]:** “Esta é aquela cidade alegre, que nada temia, que dizia no seu coração: Eu, e nada mais senão eu! Como se mudou ela num deserto, num covil de feras? Todo o que passar por ela, insultá-la-á…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Sofonias 2#^11|Sf 2,11]]: “O Senhor se mostrará terrível contra eles, e aniquilará todos os deuses da terra. E adorá-lo-ão, cada um no seu país, todos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sofonias 2#^14|Sf 2,14]]: “Rebanhos descansarão no meio dela, e bandos de animais de toda a espécie; o pelicano e o ouriço terão por morada os seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Sofonias 2#^3|Sf 2,3]]: “Buscai o Senhor todos vós, os humildes nesta terra, vós os que guardais os seus preceitos; buscai a justiça, buscai a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Sofonias 2#^3|Sf 2,3]]: “Buscai o Senhor todos vós, os humildes nesta terra, vós os que guardais os seus preceitos; buscai a justiça, buscai a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Nínive|Nínive]] ([[Sofonias 2#^13|Sf 2,13]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sofonias — oráculos do dia do Senhor.
+
+O julgamento alcança infidelidades e povos, enquanto a esperança se concentra num povo humilde.
+
+**Chave de leitura:** Observar a passagem da denúncia à restauração e o modo como o livro descreve o remanescente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Sofonias|Estudo de Sofonias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sofonias 2#^1|Sf 2,1]] e [[Sofonias 2#^15|Sf 2,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Sofonias 2#^11|Sf 2,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Nínive|Nínive]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar a passagem da denúncia à restauração e o modo como o livro descreve o remanescente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

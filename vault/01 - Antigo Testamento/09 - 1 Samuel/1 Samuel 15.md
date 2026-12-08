@@ -90,15 +90,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 15#^1|1Sm 15,1]]:** “Samuel disse a Saul: O Senhor enviou-me para que te ungisse rei sobre o seu povo de Israel. Ouve, agora, a voz do Senhor.”
+- **Centro — [[1 Samuel 15#^18|1Sm 15,18]]:** “o Senhor mandou-te a esta empresa e disse: Vai e mata os pecadores de Amalec, combate-os até ao extermínio.”
+- **Fecho — [[1 Samuel 15#^35|1Sm 15,35]]:** “Samuel não viu mais Saul até ao dia da sua morte. Todavia Samuel chorava Saul, porque o Senhor se tinha arrependido de o ter constituído rei sobre Israel.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Samuel 15#^23|1Sm 15,23]]: “tamanho pecado é a rebelião como a superstição, a resistência como a idolatria. Porque, pois, tu rejeitaste a palavra do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Samuel 15#^12|1Sm 15,12]]: “Tendo-se levantado Samuel, de madrugada, para ir ter com Saul, avisaram Samuel de que Saul tinha ido ao Carmelo, onde tinha…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[1 Samuel 15#^6|1Sm 15,6]]: “Saul disse aos Cineus: Ide-vos, retirai-vos, separai-vos dos Amalecitas, não suceda que eu vos envolva com eles, porque vós…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 15#^1|1Sm 15,1]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 15#^1|1Sm 15,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Samuel 15#^2|1Sm 15,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 15#^1|1Sm 15,1]] e [[1 Samuel 15#^35|1Sm 15,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 15#^23|1Sm 15,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

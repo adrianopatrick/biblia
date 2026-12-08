@@ -96,15 +96,138 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 19#^1|Gn 19,1]]:** “Sobre a tarde chegaram os dois anjos a Sodoma, quando Loth estava assentado às portas da cidade. Ele, tendo-os visto, levantou-se, foi ao seu encontro, prostrou-se por terra,”
+- **Centro — [[Gênesis 19#^20|Gn 19,20]]:** “Eis que está perto uma cidade pequena, para a qual posso fugir, e salvar-me-ei nela. Não é ela pequena, e nela não estará segura a minha vida?”
+- **Fecho — [[Gênesis 19#^38|Gn 19,38]]:** “A mais nova também deu à luz um filho e pôs-lhe o nome de Amon, que quer dizer filho do meu povo: este é o pai dos amonitas, (que existem) até ao dia de hoje.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Gênesis 19#^15|Gn 19,15]]: “Ao amanhecer, instavam os anjos com Loth, dizendo: levanta-te, toma tua mulher e as duas filhas que tens, não suceda que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Gênesis 19#^19|Gn 19,19]]: “visto que o teu servo achou graça diante de ti, e usaste comigo da grande misericórdia de salvar a minha vida, (consideres)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Gênesis 19#^19|Gn 19,19]]: “visto que o teu servo achou graça diante de ti, e usaste comigo da grande misericórdia de salvar a minha vida, (consideres)…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 19#^27|Gn 19,27]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 19,1–11 — A hospitalidade confrontada pela violência
+
+A acolhida dos visitantes é cercada por uma ameaça de violência sexual e humilhação. A oferta das filhas por Ló não se torna moralmente aceitável porque ele tenta proteger hóspedes. O relato expõe uma situação de grave desordem; a dignidade das mulheres não pode ser sacrificada para preservar uma honra masculina ou doméstica.
+
+### Gn 19,12–22 — A saída e a hesitação
+
+O aviso não produz uma fuga imediata e simples. Os parentes não acolhem a mensagem, Ló demora e é conduzido. A preservação aparece como misericórdia que alcança alguém hesitante, não como recompensa por desempenho impecável. A negociação sobre a cidade menor revela medo e apego em meio à urgência.
+
+### Gn 19,23–29 — Juízo e lembrança de Abraão
+
+A destruição pertence à lógica do juízo na narrativa. O olhar da mulher de Ló recebe uma função exemplar na recepção posterior, mas a passagem não autoriza procurar uma causa secreta de calamidades atuais. O texto recorda Abraão ao falar da preservação de Ló, ligando a cena à intercessão anterior.
+
+### Gn 19,30–38 — O fim não idealiza os sobreviventes
+
+A história na caverna inclui embriaguez, incesto e a preocupação com a descendência. A sobrevivência não produz automaticamente uma família moralmente íntegra. A relação genealógica com Moab e Amon deve ser lida como narrativa de origens, sem converter povos inteiros em pessoas culpadas por atos atribuídos a seus antepassados.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Ezequiel 16#^49|Ez 16,49]] — A memória de Sodoma inclui soberba, abundância e abandono do pobre.
+- [[Judas 1#^7|Jd 1,7]] — A recepção apostólica considera também a desordem sexual; a leitura de Ez 16 não elimina essa dimensão.
+- [[Lucas 17#^32|Lc 17,32]] — A mulher de Ló é retomada numa advertência sobre o apego à vida que se perde.
+- [[2 Pedro 2#^7|2Pe 2,7]] — Ló é considerado no horizonte do livramento; isso não transforma em boas todas as suas propostas.
+- [[Rute 1#^4|Rt 1,4]] — A presença de uma moabita na história de Israel impede reduzir origem genealógica a destino moral.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — Ló no debate sobre a moral dos patriarcas
+
+*A cidade de Deus* XVI, 30 é uma remissão ao livramento de Ló. Para o debate sobre suas ações, há também *Contra Fausto* XXII, 41, a conferir no contexto da controvérsia. Uma defesa patrística deve ser identificada como argumento do autor, não norma independente da leitura moral da Igreja.
+
+Fontes primárias: [A cidade de Deus XVI](https://www.newadvent.org/fathers/120116.htm) e [Contra Fausto XXII](https://www.newadvent.org/fathers/140622.htm). Não se usa a leitura figurativa para apagar a violência sofrida pelas mulheres no relato.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A narrativa combina juízo sobre a cidade, preservação de uma casa e origens de povos vizinhos. Os três assuntos não devem ser reduzidos a uma única explicação. A violência dos moradores é um dado da cena; as releituras em Ezequiel e Judas mostram diferentes aspectos de sua recepção canônica.
+
+O texto descreve violência sexual coletiva, que envolve poder e humilhação. Não fornece uma psicologia de pessoas contemporâneas nem legitima hostilidade contra grupos. A genealogia final também não constitui autorização de desprezo étnico. A avaliação moral das propostas de Ló exige distinguir o personagem apresentado do ideal de conduta.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 19#^1|Gn 19,1]] e [[Gênesis 19#^38|Gn 19,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 19#^15|Gn 19,15]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Ler a cena pela perspectiva dos hóspedes e das filhas, distinguindo proteção de instrumentalização.
+- [ ] Comparar os aspectos da memória de Sodoma em Ezequiel, Judas e Lucas.
+- [ ] Examinar como Gn 19,29 retoma a intercessão de Abraão.
+- [ ] Distinguir origem narrativa de povos e imputação de culpa hereditária.
+- [ ] Conferir a seção exata de qualquer defesa patrística antes de citá-la como argumento moral.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

@@ -64,15 +64,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Rute 4#^1|Rt 4,1]]:** “Foi pois Booz à porta (da cidade) e sentou-se ali. Vendo passar o parente de que antes falamos, chamando-o pelo seu nome, disse-lhe: Vem cá por um pouco, e senta-te aqui. Ele foi e…”
+- **Centro — [[Rute 4#^12|Rt 4,12]]:** “Que a tua casa se torne como a casa de Farés, que Tamar deu à luz a Judá, pela posteridade que o Senhor te der desta jovem.”
+- **Fecho — [[Rute 4#^22|Rt 4,22]]:** “Obed gerou Isai, Isai gerou David.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Rute 4#^10|Rt 4,10]]: “e de que recebo por esposa a Rute Moabita, mulher que foi de Maalon, a fim de eu fazer reviver o nome do defunto na sua…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Rute 4#^13|Rt 4,13]]: “Booz pois tomou Rute, e casou com ela. Depois de a ter conhecido, o Senhor fez (a Rute) a graça de conceber e dar à luz um…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Rute|Rute]] ([[Rute 4#^5|Rt 4,5]]); [[03 - Personagens Bíblicos/Noemi|Noemi]] ([[Rute 4#^3|Rt 4,3]]); [[03 - Personagens Bíblicos/Booz|Booz]] ([[Rute 4#^1|Rt 4,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Rute 4#^17|Rt 4,17]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Rute 4#^11|Rt 4,11]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Rute — narrativa familiar.
+
+A lealdade de Rute a Noemi e sua acolhida por Booz ligam vulnerabilidade, parentesco e a linhagem de Davi.
+
+**Chave de leitura:** Acompanhar o lugar da estrangeira e os mecanismos de cuidado familiar, sem confundir costumes antigos com normas universais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Rute|Estudo de Rute]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Rute 4#^1|Rt 4,1]] e [[Rute 4#^22|Rt 4,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Rute 4#^10|Rt 4,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Rute|Rute]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar o lugar da estrangeira e os mecanismos de cuidado familiar, sem confundir costumes antigos com normas universais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

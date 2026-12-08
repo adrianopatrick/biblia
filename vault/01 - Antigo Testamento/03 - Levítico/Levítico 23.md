@@ -108,15 +108,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 23#^1|Lv 23,1]]:** “O Senhor falou a Moisés, dizendo:”
+- **Centro — [[Levítico 23#^23|Lv 23,23]]:** “O Senhor falou a Moisés:”
+- **Fecho — [[Levítico 23#^44|Lv 23,44]]:** “Moisés, pois, falou aos filhos de Israel sobre as festas do Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Levítico 23#^22|Lv 23,22]]: “Quando ceifardes a seara dos vossos campos, não a cortareis até à terra nem enfeixareis as espigas que ficarem, mas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Levítico 23#^5|Lv 23,5]]: “No primeiro mês, no dia catorze do mês, entre as duas luzes (ao findar o dia), é a Páscoa do Senhor:”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Levítico 23#^8|Lv 23,8]]: “Oferecereis um sacrifício pelo fogo ao Senhor durante sete dias: no sétimo dia convocareis uma santa assembleia, e não…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 23#^1|Lv 23,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Levítico 23#^43|Lv 23,43]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 23#^1|Lv 23,1]] e [[Levítico 23#^44|Lv 23,44]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Levítico 23#^22|Lv 23,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -80,15 +80,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Crônicas 29#^1|1Cr 29,1]]:** “O rei disse a toda a assembleia: Deus escolheu um só, o meu filho Salomão, que é jovem e tenro; a empresa é grande, porque não se prepara a morada para um homem, mas para Deus.”
+- **Centro — [[1 Crônicas 29#^16|1Cr 29,16]]:** “Senhor nosso Deus, toda esta riqueza, que juntamos para se edificar uma casa ao teu santo nome, veio da tua mão, e todas as coisas são tuas.”
+- **Fecho — [[1 Crônicas 29#^30|1Cr 29,30]]:** “com tudo o que ocorreu no seu reinado, o seu poder e as vicissitudes por que passou, assim como Israel e todos os reinos da terra.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Crônicas 29#^21|1Cr 29,21]]: “Imolaram vítimas ao Senhor, e, no dia seguinte, ofereceram em holocausto mil touros, mil carneiros, mil cordeiros, com as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 Crônicas 29#^19|1Cr 29,19]]: “Dá também a meu filho Salomão um coração perfeito, para que guarde os teus mandamentos, as tuas leis e as tuas cerimônias,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[1 Crônicas 29#^18|1Cr 29,18]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[1 Crônicas 29#^18|1Cr 29,18]]); [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Crônicas 29#^29|1Cr 29,29]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Crônicas 29#^1|1Cr 29,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Crônicas 29#^27|1Cr 29,27]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Crônicas — genealogias e narrativa teológica.
+
+Genealogias e a história de Davi apresentam a continuidade do povo e a preparação do culto do templo.
+
+**Chave de leitura:** Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Crônicas|Estudo de 1 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Crônicas 29#^1|1Cr 29,1]] e [[1 Crônicas 29#^30|1Cr 29,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Crônicas 29#^21|1Cr 29,21]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -72,15 +72,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 1#^1|At 1,1]]:** “No meu primeiro livro, ó Teófilo, falei de todas as coisas que Jesus fez e ensinou, desde o princípio”
+- **Centro — [[Atos dos Apóstolos 1#^14|At 1,14]]:** “Todos estes perseveravam unânimemente em oração, com as mulheres e com Maria, Mãe de Jesus, e com os irmãos dele.”
+- **Fecho — [[Atos dos Apóstolos 1#^26|At 1,26]]:** “Tiraram os seus nomes à sorte, e caiu a sorte em Matias, o qual foi associado aos onze Apóstolos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Atos dos Apóstolos 1#^5|At 1,5]]: “porque João, na verdade, baptizou em água, mas vós sereis baptizados no Espírito Santo, daqui a poucos dias."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 1#^14|At 1,14]]: “Todos estes perseveravam unânimemente em oração, com as mulheres e com Maria, Mãe de Jesus, e com os irmãos dele.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Atos dos Apóstolos 1#^22|At 1,22]]: “desde o baptismo de João até ao dia em que foi arrebatado (ao céu) dentre nós, um deles seja constituído testemunha connosco…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Atos dos Apóstolos 1#^2|At 1,2]]: “até ao dia em que, tendo dado as suas instruções por meio do Espírito Santo aos Apóstolos, que tinha escolhido, foi…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Atos dos Apóstolos 1#^3|At 1,3]]: “aos quais também se manifestou vivo, depois da sua Paixão, com muitas provas, aparecendo-lhes, durante quarenta dias, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 1#^1|At 1,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 1#^2|At 1,2]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Atos dos Apóstolos 1#^16|At 1,16]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Atos dos Apóstolos 1#^13|At 1,13]]); [[03 - Personagens Bíblicos/Maria, mãe de Jesus|Maria, mãe de Jesus]] ([[Atos dos Apóstolos 1#^14|At 1,14]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 1#^4|At 1,4]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Atos dos Apóstolos 1#^11|At 1,11]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Atos dos Apóstolos 1#^8|At 1,8]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[João 11#^25|Jo 11,25]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 1#^1|At 1,1]] e [[Atos dos Apóstolos 1#^26|At 1,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 1#^5|At 1,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

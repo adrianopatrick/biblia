@@ -88,15 +88,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 13#^1|1Rs 13,1]]:** “Enquanto, porém, Jeroboão estava sobre o altar e lançava o incenso, um homem de Deus, vindo de Judá, chegou a Betel, por ordem do Senhor.”
+- **Centro — [[1 Reis 13#^18|1Rs 13,18]]:** “O outro disse-lhe: Eu também sou profeta como tu, e um anjo falou-me da parte do Senhor, dizendo: Leva-o contigo a tua casa, para que ele com a pão e beba água. Enganou-o,”
+- **Fecho — [[1 Reis 13#^34|1Rs 13,34]]:** “Por esta causa a casa de Jeroboão pecou, e foi destruída e extinta da face da terra.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Reis 13#^1|1Rs 13,1]]: “Enquanto, porém, Jeroboão estava sobre o altar e lançava o incenso, um homem de Deus, vindo de Judá, chegou a Betel, por…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Reis 13#^6|1Rs 13,6]]: “O rei disse ao homem de Deus: Faze oração ao Senhor, teu Deus, e roga-lhe por mim, para que me seja restituída a minha mão.…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[1 Reis 13#^33|1Rs 13,33]]: “Depois destas coisas, Jeroboão não se converteu da sua péssima vida, antes, ao contrário, dentre os homens do povo fez…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 Reis 13#^21|1Rs 13,21]]: “(Este profeta) gritou ao homem de Deus, que tinha vindo de Judá: Eis o que diz o Senhor: Porque não obedeceste à palavra do…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[1 Reis 13#^32|1Rs 13,32]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[1 Reis 13#^1|1Rs 13,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 13#^1|1Rs 13,1]] e [[1 Reis 13#^34|1Rs 13,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Reis 13#^1|1Rs 13,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Samaria|Samaria]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

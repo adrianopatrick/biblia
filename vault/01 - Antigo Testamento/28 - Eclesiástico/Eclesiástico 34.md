@@ -82,15 +82,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 34#^1|Eclo 34,1]]:** “É próprio do homem insensato sustentar-se de vãs esperanças e de mentira, e os sonhos dão asas à fantasia dos imprudentes.”
+- **Centro — [[Eclesiástico 34#^16|Eclo 34,16]]:** “Aquele que teme o Senhor de nada tremerá, e não terá pavor algum, porque ele mesmo é a sua esperança.”
+- **Fecho — [[Eclesiástico 34#^31|Eclo 34,31]]:** “Assim se porta o homem, que jejua pelos seu pecados e que, de novo, os comete: que proveito tira da sua mortificação? Quem ouvirá a sua oração?”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Eclesiástico 34#^24|Eclo 34,24]]: “Aquele que oferece um sacrifício com os haveres dos pobres, é como o que degola um filho na presença de seu pai.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Eclesiástico 34#^21|Eclo 34,21]]: “A oblação daquele que sacrifica dos bens havidos com injustiça, é imunda, e não são agradáveis a Deus os escárnios dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Eclesiástico 34#^31|Eclo 34,31]]: “Assim se porta o homem, que jejua pelos seu pecados e que, de novo, os comete: que proveito tira da sua mortificação? Quem…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiástico 34#^21|Eclo 34,21]]: “A oblação daquele que sacrifica dos bens havidos com injustiça, é imunda, e não são agradáveis a Deus os escárnios dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Eclesiástico 34#^26|Eclo 34,26]]: “Quem tira a alguém o pão que ganhou com o seu suor, é como aquele que mata o seu próximo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 34#^1|Eclo 34,1]] e [[Eclesiástico 34#^31|Eclo 34,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 34#^24|Eclo 34,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

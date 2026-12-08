@@ -80,15 +80,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 18#^1|Lv 18,1]]:** “O Senhor falou a Moisés, dizendo:”
+- **Centro — [[Levítico 18#^16|Lv 18,16]]:** “Não descobrirás a nudez da mulher de teu irmão, porque é nudez de teu irmão.”
+- **Fecho — [[Levítico 18#^30|Lv 18,30]]:** “Guardai os meus mandamentos. Não pratiqueis o que praticaram os que estiveram antes de vós, e não vos mancheis com estas (infâmias). Eu sou o Senhor vosso Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Levítico 18#^14|Lv 18,14]]: “Não descobrirás a nudez de teu tio paterno, nem te aproximarás da sua mulher, a qual é tua parente por afinidade.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Levítico 18#^20|Lv 18,20]]: “Não te unirás com mulher do teu próximo, nem te mancharás com semelhante união.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Levítico 18#^4|Lv 18,4]]: “Praticareis os meus mandamentos, observareis os meus preceitos, andareis neles. Eu Sou o Senhor vosso Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 18#^1|Lv 18,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Levítico 18#^3|Lv 18,3]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 18#^1|Lv 18,1]] e [[Levítico 18#^30|Lv 18,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Levítico 18#^14|Lv 18,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

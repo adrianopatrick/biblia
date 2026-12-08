@@ -68,15 +68,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Esdras 4#^1|Esd 4,1]]:** “Quando os inimigos de Judá e de Benjamim souberam que os filhos do cativeiro edificavam o templo do Senhor Deus de Israel,”
+- **Centro — [[Esdras 4#^13|Esd 4,13]]:** “Agora, pois, seja notório ao rei que, se esta cidade for reedificada e os seus muros restaurados, não pagarão mais os tributos, nem os impostos, nem direito de passagem, e esta perda se…”
+- **Fecho — [[Esdras 4#^24|Esd 4,24]]:** “Então foi interrompida a obra da casa do Senhor em Jerusalém, e não se trabalhou nela até ao segundo ano do reinado de Dario, rei dos Persas.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Josué|Josué]] ([[Esdras 4#^3|Esd 4,3]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Esdras 4#^6|Esd 4,6]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Esdras 4#^10|Esd 4,10]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/15 - Esdras/Esdras 3|Esdras 3]] — unidade anterior.
+- [[01 - Antigo Testamento/15 - Esdras/Esdras 5|Esdras 5]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Esdras — narrativa do retorno e documentos.
+
+O retorno do exílio, a reconstrução do templo e a leitura da Lei reorganizam a comunidade.
+
+**Chave de leitura:** Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Esdras|Estudo de Esdras]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Esdras 4#^1|Esd 4,1]] e [[Esdras 4#^24|Esd 4,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Josué|Josué]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

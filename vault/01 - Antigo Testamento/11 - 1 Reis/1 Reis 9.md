@@ -76,15 +76,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 9#^1|1Rs 9,1]]:** “Quando Salomão acabou de edificar a casa do Senhor, o palácio do rei e tudo o que tinha desejado fazer,”
+- **Centro — [[1 Reis 9#^15|1Rs 9,15]]:** “O motivo que o rei Salomão teve para lançar um tributo (sobre o seu povo) foi a grande despesa que fez para edificar a casa do Senhor, a sua casa, Melo, os muros de Jerusalém, Heser, Magedo…”
+- **Fecho — [[1 Reis 9#^28|1Rs 9,28]]:** “Eles, tendo chegado a Ofir, tomaram lá quatrocentos e vinte talentos de ouro, que levaram ao rei Salomão.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Reis 9#^6|1Rs 9,6]]: “Porém se, obstinadamente, vos desviardes de mim, vós e vossos filhos, não me seguindo nem guardando os preceitos e as ordens…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[1 Reis 9#^26|1Rs 9,26]]: “Equipou também o rei Salomão uma frota em Asiongaber, que é perto de Ailat, na praia do mar Vermelho, na terra da Iduméa.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Reis 9#^25|1Rs 9,25]]: “Oferecia Salomão, três vezes cada ano, holocaustos e vítimas pacíficas, sobre o altar que tinha levantado ao Senhor, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Reis 9#^3|1Rs 9,3]]: “O Senhor disse-lhe: Eu ouvi a tua oração e a súplica, que me dirigiste; santifiquei esta casa, que me edificaste, a fim de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Reis 9#^8|1Rs 9,8]]: “Esta casa (feita em ruínas) servirá de exemplo (da minha justiça); todo o que passar por diante dela, ficará pasmado,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Reis 9#^1|1Rs 9,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Reis 9#^9|1Rs 9,9]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Reis 9#^15|1Rs 9,15]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[1 Reis 9#^11|1Rs 9,11]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 9#^1|1Rs 9,1]] e [[1 Reis 9#^28|1Rs 9,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Reis 9#^6|1Rs 9,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Salomão|Salomão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

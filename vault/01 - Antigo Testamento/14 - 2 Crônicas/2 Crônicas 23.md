@@ -62,15 +62,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 23#^1|2Cr 23,1]]:** “No sétimo ano, Jojada, cheio de intrepidez, tomou consigo os centuriões, a saber; Azarias, filho de Jeroão, Ismael, filho de Joanão, Azarias, filho de Obed, Maasias, filho de Adaia,…”
+- **Centro — [[2 Crônicas 23#^11|2Cr 23,11]]:** “Então trouxeram o filho do rei, puseram-lhe a corôa na cabeça e o testemunho, deram-lhe a lei, para que a tivesse na mão, e proclamaram-no rei. O pontífice Jojada e seus filhos ungiram-no,…”
+- **Fecho — [[2 Crônicas 23#^21|2Cr 23,21]]:** “Todo o povo do país se alegrou e a cidade ficou em paz. Atalia foi morta à espada.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Crônicas 23#^16|2Cr 23,16]]: “Jojada fez aliança entre si e todo o povo e o rei, pela qual seriam o povo do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Crônicas 23#^10|2Cr 23,10]]: “Depois dispôs todo o povo armado de espadas na mão, desde o lado direito do templo até ao lado esquerdo do templo, diante do…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Crônicas 23#^18|2Cr 23,18]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 23#^2|2Cr 23,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 23#^1|2Cr 23,1]] e [[2 Crônicas 23#^21|2Cr 23,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 23#^16|2Cr 23,16]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

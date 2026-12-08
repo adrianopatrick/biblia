@@ -88,15 +88,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 22#^1|Js 22,1]]:** “Neste mesmo tempo Josué chamou os Rubenitas, os Gaditas, e a meia tribo de Manassés,”
+- **Centro — [[Josué 22#^18|Js 22,18]]:** “Vós abandonastes hoje o Senhor, e amanhã cairá a sua ira sobre todo o Israel.”
+- **Fecho — [[Josué 22#^34|Js 22,34]]:** “Os filhos de Ruben e de Gad chamaram ao altar que tinham edificado Ed, porque — (disseram) — é testemunho, para nós, de que Javé é (o verdadeiro) Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Josué 22#^10|Js 22,10]]: “E, tendo chegado aos distritos do Jordão, na terra de Canaan, edificaram junto ao Jordão um altar de imensa grandeza,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Josué 22#^3|Js 22,3]]: “e durante um tão largo tempo até ao dia de hoje não abandonastes os vossos irmãos, observando o mandamento do Senhor vosso…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Josué 22#^2|Js 22,2]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Josué 22#^1|Js 22,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Josué 22#^4|Js 22,4]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 22#^1|Js 22,1]] e [[Josué 22#^34|Js 22,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Josué 22#^10|Js 22,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

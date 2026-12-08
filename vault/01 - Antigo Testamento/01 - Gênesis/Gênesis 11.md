@@ -84,15 +84,127 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 11#^1|Gn 11,1]]:** “Ora toda a terra tinha uma só língua e um mesmo modo de falar.”
+- **Centro — [[Gênesis 11#^17|Gn 11,17]]:** “Depois que gerou Faleg, viveu Heber quatrocentos e trinta anos, e gerou filhos e filhas.”
+- **Fecho — [[Gênesis 11#^32|Gn 11,32]]:** “Taré viveu duzentos e cinco anos, e morreu em Haran.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 11#^26|Gn 11,26]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Gênesis 11#^29|Gn 11,29]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 11,1–4 — Construir um nome e evitar a dispersão
+
+O projeto da cidade e da torre liga capacidade técnica, ambição coletiva e medo de dispersar-se. A torre não é condenada apenas por sua altura. A intenção de produzir para si um nome e concentrar todos num mesmo projeto deve ser lida contra a bênção de povoar a terra.
+
+### Gn 11,5–9 — A descida e a dispersão
+
+A descida do Senhor introduz ironia: a obra que pretende tocar o céu precisa ser “vista” por Deus. A confusão interrompe a pretensão de autossuficiência. O episódio não ordena odiar línguas estrangeiras; a pluralidade humana não se confunde com uma maldade intrínseca de cada cultura.
+
+### Gn 11,10–26 — Da humanidade a uma família
+
+A genealogia de Sem estreita o foco até Taré e Abrão. Sua função é preparar o chamado patriarcal depois dos episódios das origens. Não é uma interrupção arbitrária: muda a escala da narrativa e apresenta a família pela qual a bênção alcançará um horizonte mais amplo.
+
+### Gn 11,27–32 — Uma promessa ainda sem solução visível
+
+A esterilidade de Sarai e a migração incompleta até Harã criam um cenário de limite e expectativa. Quando a palavra de Deus chamar Abrão, o leitor já saberá que descendência e chegada à terra não são resultados garantidos pelos recursos disponíveis. A futura promessa encontrará obstáculos concretos.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 10|Gênesis 10]] — unidade anterior.
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 12|Gênesis 12]] — unidade posterior.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 1#^28|Gn 1,28]] — O mandato de encher a terra ajuda a perceber a tensão do projeto de concentração.
+- [[Gênesis 12#^2|Gn 12,2]] — Deus promete engrandecer o nome de Abrão; contrapor ao nome produzido para si em Babel.
+- [[Atos dos Apóstolos 2#^6|At 2,6]] — Pentecostes permite compreender em diversas línguas; não exige o apagamento delas.
+- [[Lucas 1#^51|Lc 1,51]] — A dispersão dos soberbos oferece uma aproximação temática, não uma citação literal de Babel.
+- [[Apocalipse 7#^9|Ap 7,9]] — A comunhão final reúne a pluralidade dos povos.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — Babel e as línguas
+
+*A cidade de Deus* XVI, 4–6 examina a torre e a confusão das línguas. A referência é específica ao episódio. Sua discussão da linguagem divina pertence à exegese antiga e não deve ser convertida numa teoria linguística moderna.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). A comparação com Pentecostes nesta nota é leitura canônica editorial apoiada em At 2; não é atribuída ao autor sem indicação de uma passagem que a contenha.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A narrativa associa Babel a um jogo de palavras que relaciona o nome à confusão. Esse recurso literário não deve ser tratado automaticamente como etimologia científica. A imagem da construção em tijolos e betume pertence ao cenário narrado, mas o texto não identifica com precisão um monumento arqueológico hoje preservado.
+
+Depois de apresentar a diversidade dos povos em Gn 10, a composição examina a tentativa de unidade construída pela autossuficiência. O relato não condena toda cidade ou toda tecnologia: Jerusalém e a cidade final ocuparão funções positivas em outros textos. A genealogia posterior liga o fracasso da concentração humana à abertura de uma nova história de chamado e bênção.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 11#^1|Gn 11,1]] e [[Gênesis 11#^32|Gn 11,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Comparar a motivação de “fazer um nome” com a promessa do nome a Abrão.
+- [ ] Investigar o papel da ironia na “descida” divina para ver a torre.
+- [ ] Distinguir unidade, uniformidade e comunhão na aproximação entre Babel e Pentecostes.
+- [ ] Explicar por que o relato não constitui condenação de toda técnica ou vida urbana.
+- [ ] Acompanhar como esterilidade e migração preparam Gn 12.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

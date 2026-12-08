@@ -78,15 +78,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 39#^1|Ez 39,1]]:** “Tu, filho do homem, profetiza contra Gog, dize: Assim fala o Senhor Deus: Eis-me aqui contra ti, ó Gog, príncipe soberano de Mosoc e de Tubal;”
+- **Centro — [[Ezequiel 39#^15|Ez 39,15]]:** “Percorrerão todo o país; quando tiverem achado ossos humanos, pôr-lhes-ão ao pé um sinal, até que os enterradores dos mortos os sepultem no Vale de Hamon-Gog.”
+- **Fecho — [[Ezequiel 39#^29|Ez 39,29]]:** “Não lhes esconderei mais a minha face, porque derramarei o meu espírito sobre toda a casa de Israel, diz o Senhor Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Ezequiel 39#^4|Ez 39,4]]: “Cairás sobre os montes de Israel, com todos os teus esquadrões e os povos que estão contigo; entregar-te-ei às aves de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Ezequiel 39#^17|Ez 39,17]]: “E tu, filho de homem (ouve); Assim fala o Senhor Deus: Dize a todo o animal volátil e a todos os animais do campo:…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Ezequiel 39#^25|Ez 39,25]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 39#^1|Ez 39,1]] e [[Ezequiel 39#^29|Ez 39,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 39#^4|Ez 39,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -86,15 +86,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Coríntios 10#^1|1Cor 10,1]]:** “Não quero, pois, Irmãos, que ignoreis que nossos pais estiveram todos debaixo da nuvem, que todos passaram o mar,”
+- **Centro — [[1 Coríntios 10#^17|1Cor 10,17]]:** “Visto que há um só pão, nós, embora muitos, formamos um só corpo, nós todos que participamos do mesmo pão.”
+- **Fecho — [[1 Coríntios 10#^33|1Cor 10,33]]:** “como também eu em tudo procuro agradar a todos, não buscando o meu proveito, mas o do maior número, para que sejam salvos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[1 Coríntios 10#^2|1Cor 10,2]]: “todos foram baptizados em Moisés, na nuvem e no mar,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Coríntios 10#^14|1Cor 10,14]]: “Por isso, meus caríssimos, fugi da idolatria.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Eucaristia|Eucaristia]] — [[1 Coríntios 10#^16|1Cor 10,16]]: “Porventura o cálice de bênção, que benzemos, não é a comunhão do sangue de Cristo? E o pão, que partimos, não é a…”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Coríntios 10#^18|1Cor 10,18]]: “Considerai Israel, segundo a carne: os que comem das vítimas, porventura não têm parte no altar?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Coríntios 10#^12|1Cor 10,12]]: “Aquele, pois, que crê estar de pé (possuindo a graça de Deus), veja, não caia (no pecado).”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Coríntios 10#^4|1Cor 10,4]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[1 Coríntios 10#^2|1Cor 10,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Mateus 26#^26|Mt 26,26]] — Aproximação temática: Eucaristia. Não implica citação direta ou cumprimento profético.
+- [[Lucas 22#^19|Lc 22,19]] — Aproximação temática: Eucaristia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Coríntios — carta apostólica.
+
+Conflitos comunitários levam Paulo a tratar de unidade, moral, culto, carismas e ressurreição.
+
+**Chave de leitura:** Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Coríntios|Estudo de 1 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Eucaristia|CIC - Eucaristia]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Coríntios 10#^1|1Cor 10,1]] e [[1 Coríntios 10#^33|1Cor 10,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Coríntios 10#^2|1Cor 10,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

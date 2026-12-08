@@ -104,15 +104,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 31#^1|Eclo 31,1]]:** “As vigílias para enriquecer consomem as carnes, e a preocupação com isso tira o sono.”
+- **Centro — [[Eclesiástico 31#^22|Eclo 31,22]]:** “Quão pouco vinho é suficiente para um homem regrado! Assim, quando dormires, não te causará desassossego, nem sentirás dor.”
+- **Fecho — [[Eclesiástico 31#^42|Eclo 31,42]]:** “Não lhe digas palavras de censura e não o apertes com qualquer reclamação.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Eclesiástico 31#^35|Eclo 31,35]]: “O vinho desde o princípio foi criado para regozijo, e não para embriaguez.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Eclesiástico 31#^4|Eclo 31,4]]: “Trabalha o pobre para ter que comer, e no fim acha-se (ainda) necessitado.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Eclesiástico 31#^18|Eclo 31,18]]: “Julga das disposições do teu próximo pelas tuas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiástico 31#^7|Eclo 31,7]]: “O ouro é uma pedra de tropeço para os que lhe sacrificam. Ai daqueles que vão atrás dele! Por sua causa perecerá todo o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 31#^1|Eclo 31,1]] e [[Eclesiástico 31#^42|Eclo 31,42]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 31#^35|Eclo 31,35]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

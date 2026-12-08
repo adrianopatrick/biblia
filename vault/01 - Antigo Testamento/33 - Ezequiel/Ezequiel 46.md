@@ -68,15 +68,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 46#^1|Ez 46,1]]:** “Assim fala o Senhor Deus: O pórtico do átrio interior, que olha para o oriente, estará fechado durante os seis dias de trabalho, mas abrir-se-á no dia de sábado, assim como no primeiro dia…”
+- **Centro — [[Ezequiel 46#^13|Ez 46,13]]:** “Oferecerá todos os dias em holocausto ao Senhor um cordeiro dum ano, sem defeito; oferecê-lo-á sempre de manhã.”
+- **Fecho — [[Ezequiel 46#^24|Ez 46,24]]:** “E disse-me: Estas são as cozinhas nas quais os ministros da casa do Senhor cozerão as vítimas oferecidas pelo povo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Ezequiel 46#^2|Ez 46,2]]: “O príncipe, vindo de fora para o vestíbulo do pórtico, parará no limiar da porta; os sacerdotes oferecerão então o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 46#^1|Ez 46,1]] e [[Ezequiel 46#^24|Ez 46,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 46#^2|Ez 46,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

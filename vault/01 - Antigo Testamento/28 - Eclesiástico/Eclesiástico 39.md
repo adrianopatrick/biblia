@@ -102,15 +102,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 39#^1|Eclo 39,1]]:** “Outrotanto não sucede com o que aplica o seu espírito à lei do Altíssimo e nela medita. Investiga a sabedoria de todos os antigos, e dedica-se ao estudo dos profetas.”
+- **Centro — [[Eclesiástico 39#^21|Eclo 39,21]]:** “Todas as obras do Senhor são muito boas.”
+- **Fecho — [[Eclesiástico 39#^41|Eclo 39,41]]:** “E agora, de todo o coração e com a boca, louvai, e bem-dizei o nome do Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Eclesiástico 39#^6|Eclo 39,6]]: “Aplica o seu coração a velar de madrugada, ante o Senhor que o criou, e na presença do Altíssimo faz a sua oração.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Eclesiástico 39#^11|Eclo 39,11]]: “Exporá publicamente a doutrina que aprendeu e fará consistir a sua glória na lei da aliança do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Eclesiástico 39#^6|Eclo 39,6]]: “Aplica o seu coração a velar de madrugada, ante o Senhor que o criou, e na presença do Altíssimo faz a sua oração.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Eclesiástico 39#^29|Eclo 39,29]]: “Assim como ele converteu as águas em secura, e a terra ficou enxuta, e os seus caminhos são dirigidos aos caminhos deles,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Eclesiástico 39#^7|Eclo 39,7]]: “Abre a sua boca para orar, e pede perdão de seus pecados.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 39#^1|Eclo 39,1]] e [[Eclesiástico 39#^41|Eclo 39,41]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 39#^6|Eclo 39,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

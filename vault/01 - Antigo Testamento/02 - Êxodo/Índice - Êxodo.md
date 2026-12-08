@@ -45,3 +45,9 @@
 
 ## Anotações sobre o livro
 
+
+
+<!-- CATALOGO-ESTUDOS:v1 -->
+## Apoio ao estudo
+
+[[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]]

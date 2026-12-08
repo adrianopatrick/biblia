@@ -62,15 +62,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Reis 11#^1|2Rs 11,1]]:** “Atalia, mãe de Ocozias, vendo morto seu filho, resolveu matar toda a descendência real.”
+- **Centro — [[2 Reis 11#^11|2Rs 11,11]]:** “Puseram-se, pois, cada um com as armas na mão em volta do rei, desde o lado direito do templo até ao lado esquerdo do altar e do templo.”
+- **Fecho — [[2 Reis 11#^21|2Rs 11,21]]:** “Joás tinha sete anos quando começou a reinar.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Reis 11#^17|2Rs 11,17]]: “Jojada fez entre o Senhor, o rei e o povo, a aliança pela qual o povo devia ser o povo do Senhor; (fez também aliança) entre…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Reis 11#^11|2Rs 11,11]]: “Puseram-se, pois, cada um com as armas na mão em volta do rei, desde o lado direito do templo até ao lado esquerdo do altar…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Reis — narrativa monárquica e profética.
+
+A atuação de Eliseu e a história dos reinos conduzem às quedas de Samaria e Jerusalém.
+
+**Chave de leitura:** Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Reis|Estudo de 2 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Reis 11#^1|2Rs 11,1]] e [[2 Reis 11#^21|2Rs 11,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Reis 11#^17|2Rs 11,17]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

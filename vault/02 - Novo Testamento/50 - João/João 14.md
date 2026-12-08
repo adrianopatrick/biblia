@@ -82,15 +82,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A comunhão com o Pai e a promessa do Paráclito.** A despedida é orientada pela promessa de comunhão e pela relação de Jesus com o Pai. A promessa do Espírito se liga à memória e à compreensão do ensinamento, não a uma autorização de contrariá-lo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 14#^1|Jo 14,1]]:** “Não se turbe o vosso coração. Credes em Deus, crede também em mim.”
+- **Centro — [[João 14#^16|Jo 14,16]]:** “e eu rogarei ao Pai, e ele vos dará um outro Paráclito, para que fique eternamente convosco,”
+- **Fecho — [[João 14#^31|Jo 14,31]]:** “mas é preciso que o mundo conheça que amo o Pai e que faço como ele me ordenou. Levantai-vos, vamo-nos daqui.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] — [[João 14#^26|Jo 14,26]]: “Mas o Paráclito, o Espírito Santo, a quem o Pai enviará em meu nome, ele vos ensinará todas as coisas, e vos recordará tudo…”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[João 14#^18|Jo 14,18]]: “Não vos deixarei órfãos; voltarei a vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 14#^12|Jo 14,12]]: “Crede-o ao menos por causa das mesmas obras. Em verdade, em verdade, vos digo, que aquele que crê em mim fará também as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[João 14#^18|Jo 14,18]]: “Não vos deixarei órfãos; voltarei a vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[João 14#^15|Jo 14,15]]: “Se me amais, observareis os meus mandamentos;”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 14#^6|Jo 14,6]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[João 14#^26|Jo 14,26]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 1#^18|Jo 1,18]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 16#^13|Jo 16,13]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Romanos 8#^15|Rm 8,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Santíssima Trindade. Não implica citação direta ou cumprimento profético.
+- [[2 Coríntios 13#^13|2Cor 13,13]] — Aproximação temática: Santíssima Trindade. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 67, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Santíssima Trindade|CIC - Santíssima Trindade]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 14#^1|Jo 14,1]] e [[João 14#^31|Jo 14,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A comunhão com o Pai e a promessa do Paráclito”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 14#^26|Jo 14,26]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

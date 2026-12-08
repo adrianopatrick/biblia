@@ -74,15 +74,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Salmos 43#^1|Sl 43,1]]:** “Ao mestre do coro. Dos filhos de Coré. Maskil.”
+- **Centro — [[Salmos 43#^14|Sl 43,14]]:** “Tornaste-nos o opróbrio dos nossos vizinhos; um objecto de escárnio a zombaria para aqueles que estão ao redor de nós.”
+- **Fecho — [[Salmos 43#^27|Sl 43,27]]:** “Levanta-te, Senhor, em nosso auxílio, e livra-nos pela tua misericórdia.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Salmos 43#^19|Sl 43,19]]: “nem o nosso coração tornou atrás (para seguir os falsos deuses), nem se desviaram os nossos passos do teu caminho,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Salmos 43#^18|Sl 43,18]]: “Todas estas coisas vieram sobre nós, e, ainda assim, não nos temos esquecido de ti, nem violámos o teu pacto,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Salmos 43#^27|Sl 43,27]]: “Levanta-te, Senhor, em nosso auxílio, e livra-nos pela tua misericórdia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Salmos 43#^23|Sl 43,23]]: “Mas, por amor de ti, somos entregues à morte todos os dias, somos considerados como ovelhas para o matadouro.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Salmos 43#^5|Sl 43,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Obra para consulta:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Exposições dos Salmos*. Procurar no [catálogo inglês](https://www.newadvent.org/fathers/1801.htm) o título **Psalm 44** para o Salmo 43 desta fonte.
+
+A correspondência de numeração é explicitada em [[07 - Patrística/Agostinho - Exposições dos Salmos|Agostinho - Exposições dos Salmos]]. Esta indicação não atribui ao autor um resumo ainda não conferido.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Salmos — poesia e oração.
+
+Louvor, lamento, confiança, súplica e memória da aliança constituem uma escola de oração.
+
+**Chave de leitura:** Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Salmos|Estudo de Salmos]].
+
+A numeração bíblica desta página é a do JSON fixado; não substituir pelo título inglês da exposição patrística.
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Salmos 43#^1|Sl 43,1]] e [[Salmos 43#^27|Sl 43,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Salmos 43#^19|Sl 43,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

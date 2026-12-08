@@ -70,15 +70,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 45#^1|Ez 45,1]]:** “Quando começardes a dividir a terra por sortes (entre as famílias) separai, como oferta reservada ao Senhor, um pedaço da terra, que será sagrado. Terá vinte e cinco mil medidas (ou…”
+- **Centro — [[Ezequiel 45#^13|Ez 45,13]]:** “Eis as primícias que vós oferecereis. A sexta parte dum efa, de cada homer de trigo, e a sexta parte dum efa, de cada homer de cevada.”
+- **Fecho — [[Ezequiel 45#^25|Ez 45,25]]:** “No sétimo mês, aos quinze do mês, em que se celebra a solenidade (dos Tabernáculos) fará durante sete dias contínuos as mesmas coisas que se disseram acima, tanto pela expiação do pecado…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Ezequiel 45#^21|Ez 45,21]]: “No primeiro mês, a quatorze do mês, celebrareis a solenidade da páscoa, comendo pães ázimos durante sete dias.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Ezequiel 45#^15|Ez 45,15]]: “(Oferecereis) um carneiro de cada rebanho de duzentas cabeças das pastagens de Israel, para a oblação, para os holocaustos e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Ezequiel 45#^9|Ez 45,9]]: “Isto diz o Senhor Deus; Baste-vos, ó príncipes de Israel, (o que tendes feito)! Cessai de cometer a violência e as rapinas,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 45#^1|Ez 45,1]] e [[Ezequiel 45#^25|Ez 45,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 45#^21|Ez 45,21]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

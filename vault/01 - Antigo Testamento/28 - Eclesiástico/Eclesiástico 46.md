@@ -66,15 +66,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 46#^1|Eclo 46,1]]:** “Josué, filho de Nun, valente na guerra, sucedeu a Moisés na missão de profeta; foi grande, grande como denota o seu nome,”
+- **Centro — [[Eclesiástico 46#^12|Eclo 46,12]]:** “para que todos os filhos de Israel vissem que é bom obedecer ao Deus santo.”
+- **Fecho — [[Eclesiástico 46#^23|Eclo 46,23]]:** “Depois disto, Samuel morreu e apareceu ao rei (Saul), predizendo-lhe o fim da sua vida; levantou a sua voz de debaixo da terra, profetizando, para destruir a impiedade do povo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Eclesiástico 46#^9|Eclo 46,9]]: “e nos dias de Moisés fez uma acção de misericórdia, ele e Caleb, filho de Jefone, resolvendo fazer frente ao inimigo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Eclesiástico 46#^1|Eclo 46,1]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Eclesiástico 46#^17|Eclo 46,17]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Eclesiástico 46#^1|Eclo 46,1]]); [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[Eclesiástico 46#^16|Eclo 46,16]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[Eclesiástico 46#^23|Eclo 46,23]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 46#^1|Eclo 46,1]] e [[Eclesiástico 46#^23|Eclo 46,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 46#^9|Eclo 46,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

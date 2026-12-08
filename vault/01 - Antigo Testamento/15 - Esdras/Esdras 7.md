@@ -76,15 +76,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Esdras 7#^1|Esd 7,1]]:** “Depois destas coisas, no reinado de Artaxerxes, rei dos Persas, Esdras, filho de Saraias, filho de Azarias, filho de Helcias,”
+- **Centro — [[Esdras 7#^15|Esd 7,15]]:** “e a levar a prata e o ouro, que o rei e os seus conselheiros ofereceram espontaneamente ao Deus de Israel, cujo tabernáculo está em Jerusalém.”
+- **Fecho — [[Esdras 7#^28|Esd 7,28]]:** “e que inclinou para mim a benevolência do rei, dos seus conselheiros e de todos os príncipes poderosos da corte do rei. Eu, confortado pela mão do Senhor meu Deus, que estava sobre mim,…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Esdras 7#^17|Esd 7,17]]: “recebe-o com liberdade; cuida de comprar com este dinheiro novilhos, carneiros, cordeiros, assim como o necessário para as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Esdras 7#^10|Esd 7,10]]: “Esdras tinha efectivamente preparado o seu coração para buscar a lei do Senhor e para cumprir e ensinar em Israel os seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Esdras 7#^25|Esd 7,25]]: “E tu, Esdras, segundo a sabedoria que recebeste do teu Deus, estabelece juízes e presidentes, que julguem todo o povo que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Esdras 7#^6|Esd 7,6]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Esdras 7#^5|Esd 7,5]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Esdras 7#^7|Esd 7,7]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Esdras 7#^6|Esd 7,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Esdras — narrativa do retorno e documentos.
+
+O retorno do exílio, a reconstrução do templo e a leitura da Lei reorganizam a comunidade.
+
+**Chave de leitura:** Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Esdras|Estudo de Esdras]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Esdras 7#^1|Esd 7,1]] e [[Esdras 7#^28|Esd 7,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Esdras 7#^17|Esd 7,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

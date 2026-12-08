@@ -64,15 +64,129 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 48#^1|Gn 48,1]]:** “Passadas assim estas coisas, foi anunciado a José que seu pai estava doente, e ele, tomando consigo os dois filhos, Manassés e Efraim, foi vê-lo.”
+- **Centro — [[Gênesis 48#^12|Gn 48,12]]:** “José, tendo-os tirado de entre os joelhos do pai, inclinou-se profundamente por terra.”
+- **Fecho — [[Gênesis 48#^22|Gn 48,22]]:** “Eu te dou, de mais que a teus irmãos, aquela parte que ganhei da mão dos Amorreus, com a espada e com o meu arco.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 48#^15|Gn 48,15]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gênesis 48#^15|Gn 48,15]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 48#^9|Gn 48,9]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 48#^1|Gn 48,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Gênesis 48#^5|Gn 48,5]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Gênesis 48#^7|Gn 48,7]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 48,1–7 — Uma geração é recebida na memória da promessa
+
+Na doença de Jacó, José apresenta seus filhos. O patriarca recorda a manifestação divina e recebe Efraim e Manassés numa posição que lhes dá lugar entre os filhos. A lembrança de Raquel integra o passado da família à decisão sobre o futuro; bênção e luto continuam ligados.
+
+### Gn 48,8–16 — Ver pouco e reconhecer muito
+
+A fragilidade dos olhos reapresenta um motivo da história de Isaac, mas a cena não repetirá o mesmo engano. Jacó reconhece a dádiva de ver José e sua descendência e invoca o cuidado divino como quem faz memória de uma vida inteira. A bênção nasce dessa gratidão, não de uma capacidade de controlar o destino.
+
+### Gn 48,17–20 — A inversão é consciente
+
+José procura corrigir as mãos cruzadas, mas Jacó afirma saber o que faz. A precedência do mais novo retoma o tema que atravessa Gênesis. A bênção dos dois permanece; a diferença de posição não retira dignidade ao mais velho nem estabelece que toda preferência humana seja revelação divina.
+
+### Gn 48,21–22 — O futuro ultrapassa a morte
+
+Jacó anuncia que Deus acompanhará os descendentes e os fará voltar. A transmissão não se encerra nos bens distribuídos: inclui memória, relação com a terra e esperança. A linguagem sobre a porção concedida deve ser estudada no conjunto das referências à posse, sem completar uma história militar não narrada aqui.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 47|Gênesis 47]] — unidade anterior.
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 49|Gênesis 49]] — unidade posterior.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 27#^1|Gn 27,1]] — Comparar a limitação visual de Isaac com a situação de Jacó.
+- [[Gênesis 35#^11|Gn 35,11]] — A promessa em Betel é evocada na memória do patriarca.
+- [[Hebreus 11#^21|Hb 11,21]] — A bênção dos filhos de José é recebida como ato de fé.
+- [[Jeremias 31#^9|Jr 31,9]] — A memória de Efraim será desenvolvida em outro horizonte profético.
+- [[Gênesis 50#^24|Gn 50,24]] — A esperança do retorno à terra será conservada por José.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — As mãos cruzadas na leitura figurativa
+
+*A cidade de Deus* XVI, 42 é uma referência específica à bênção dos filhos de José. O autor emprega o episódio numa leitura tipológica. Ao estudá-la, distinguir a figura antiga de qualquer argumento que pretenda retirar a dignidade de Israel ou impor desprezo ao povo judeu.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). A leitura católica não autoriza transformar uma inversão narrativa de precedência em hierarquia racial ou culpa coletiva.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A bênção explica a posição dos filhos de José na memória tribal e retoma o motivo do mais novo. O episódio é construído sobre uma correção rejeitada: José supõe erro, Jacó afirma intenção. Essa diferença ajuda a compará-lo com a bênção obtida por engano em Gn 27.
+
+A imagem do Deus que acompanha a vida dá à bênção uma dimensão autobiográfica. O texto não fornece um ritual para prever o destino de crianças por posição das mãos. A esperança de retorno expressa a continuidade da promessa em meio à instalação no Egito.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 48#^1|Gn 48,1]] e [[Gênesis 48#^22|Gn 48,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Identificar como a lembrança de Raquel participa da decisão sobre a geração seguinte.
+- [ ] Comparar visão física e discernimento nas histórias de Isaac e Jacó.
+- [ ] Distinguir a inversão intencional de Gn 48 do engano de Gn 27.
+- [ ] Ler Hb 11,21 e conferir diferenças de formulação entre traduções sem alterar o Vault.
+- [ ] Examinar a tipologia de Agostinho sem usar o texto para depreciar um povo.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

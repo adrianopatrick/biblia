@@ -66,15 +66,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Colossenses 2#^1|Cl 2,1]]:** “Quero, pois, que saibais qual o combate que sustento por vós e por aqueles que estão em Laodiceia, pelas e por todos os que não viram a minha face na carne,”
+- **Centro — [[Colossenses 2#^12|Cl 2,12]]:** “Tendo sido sepultados (para o pecado) com ele no batismo, com ele também ressuscitastes (para a vida da graça) mediante a fé na ação de Deus, que o ressuscitou dos mortos.”
+- **Fecho — [[Colossenses 2#^23|Cl 2,23]]:** “Tudo isso tem na verdade uma aparência de sabedoria no culto voluntário (supersticioso dos anjos), na humildade (afetada) e no mau tratamento do corpo, mas tudo isto é sem honra e só para…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Colossenses 2#^12|Cl 2,12]]: “Tendo sido sepultados (para o pecado) com ele no batismo, com ele também ressuscitastes (para a vida da graça) mediante a fé…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Colossenses 2#^5|Cl 2,5]]: “porque, posto que ausente quanto Cristo, ao corpo, estou todavia convosco em espírito, regozijando-me por ver a vossa boa…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Colossenses 2#^2|Cl 2,2]]: “a fim de que os seus corações sejam consolados, e eles estejam unidos na caridade e na abundância de uma perfeita…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Colossenses 2#^10|Cl 2,10]]: “e vós estais cheios (de graça e de ciência) nele, que é a cabeça de todo o principado e potestade;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Colossenses 2#^12|Cl 2,12]]: “Tendo sido sepultados (para o pecado) com ele no batismo, com ele também ressuscitastes (para a vida da graça) mediante a fé…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Colossenses 2#^2|Cl 2,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Colossenses — carta apostólica.
+
+A primazia de Cristo fundamenta a firmeza da fé e a renovação das relações.
+
+**Chave de leitura:** Distinguir a apresentação de Cristo das práticas combatidas e das instruções comunitárias.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Colossenses|Estudo de Colossenses]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Colossenses 2#^1|Cl 2,1]] e [[Colossenses 2#^23|Cl 2,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Colossenses 2#^12|Cl 2,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a apresentação de Cristo das práticas combatidas e das instruções comunitárias. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -54,15 +54,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ester 4#^1|Est 4,1]]:** “Mardoqueu, tendo sabido isto, rasgou as suas vestes, vestiu-se de saco, cobrindo a cabeça de cinza; depois percorreu a cidade, soltando grandes grilos de dor.”
+- **Centro — [[Ester 4#^9|Est 4,9]]:** “Atac veio referir a Ester tudo o que Mardoqueu lhe tinha dito.”
+- **Fecho — [[Ester 4#^17|Est 4,17]]:** “Foi, pois, Mardoqueu, e executou tudo o que Ester lhe tinha ordenado.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Ester|Ester]] ([[Ester 4#^4|Est 4,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/19 - Ester/Ester 3|Ester 3]] — unidade anterior.
+- [[01 - Antigo Testamento/19 - Ester/Ester 5|Ester 5]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ester — narrativa da preservação do povo.
+
+A posição de Ester na corte e a ação de Mardoqueu enfrentam uma ameaça contra o povo judeu.
+
+**Chave de leitura:** Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ester|Estudo de Ester]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ester 4#^1|Est 4,1]] e [[Ester 4#^17|Est 4,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Ester|Ester]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

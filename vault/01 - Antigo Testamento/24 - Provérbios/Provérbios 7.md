@@ -74,15 +74,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Provérbios 7#^1|Pr 7,1]]:** “Meu filho, guarda as minhas palavras, esconde no teu coração os meus preceitos.”
+- **Centro — [[Provérbios 7#^14|Pr 7,14]]:** “Eu devia oferecer um sacrifício, hoje cumpri os meus votos;”
+- **Fecho — [[Provérbios 7#^27|Pr 7,27]]:** “A sua casa é o caminho da sepultura, o qual penetra até às entranhas da morte.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Provérbios 7#^19|Pr 7,19]]: “porque o meu marido não está em casa; foi fazer uma jornada muito longa.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Provérbios 7#^14|Pr 7,14]]: “Eu devia oferecer um sacrifício, hoje cumpri os meus votos;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Provérbios 7#^18|Pr 7,18]]: “Vem, embriaguemo-nos de amor, gozemos as delícias da sensualidade até que amanheça o dia,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Provérbios 7#^1|Pr 7,1]]: “Meu filho, guarda as minhas palavras, esconde no teu coração os meus preceitos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Provérbios 7#^4|Pr 7,4]]: “Dize à sabedoria: Tu és minha irmã; e chama à inteligência tua amiga,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Provérbios 7#^16|Pr 7,16]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Provérbios — coleção de provérbios e instruções.
+
+A formação para uma vida justa reúne instruções, ditos breves e contrastes entre sabedoria e insensatez.
+
+**Chave de leitura:** Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Provérbios|Estudo de Provérbios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Provérbios 7#^1|Pr 7,1]] e [[Provérbios 7#^27|Pr 7,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Provérbios 7#^19|Pr 7,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

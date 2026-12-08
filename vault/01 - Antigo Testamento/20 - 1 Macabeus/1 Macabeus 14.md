@@ -118,15 +118,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 14#^1|1Mc 14,1]]:** “No ano cento e setenta e dois juntou o rei Demétrio o seu exército e foi à Média, para procurar ali socorros, a fim de fazer guerra a Trifão.”
+- **Centro — [[1 Macabeus 14#^25|1Mc 14,25]]:** “Quando o povo ouviu estas coisas, disse: Que sinal de reconhecimento daremos a Simão e a seus filhos?”
+- **Fecho — [[1 Macabeus 14#^49|1Mc 14,49]]:** “e em que se arquivasse uma cópia de tudo no tesouro (do templo), à disposição de Simão e de seus filhos.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Macabeus 14#^18|1Mc 14,18]]: “escreveram-lhe em tábuas de bronze para renovarem a amizade e a aliança, que estabeleceram com Judas e com Jónatas, seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Macabeus 14#^35|1Mc 14,35]]: “O povo, vendo os feitos de Simão e a glória que queria dar á sua raça, constituiu-o seu chefe e sumo pontífice, pelo motivo…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 14#^19|1Mc 14,19]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Macabeus 14#^26|1Mc 14,26]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[1 Macabeus 14#^16|1Mc 14,16]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 14#^1|1Mc 14,1]] e [[1 Macabeus 14#^49|1Mc 14,49]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 14#^18|1Mc 14,18]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

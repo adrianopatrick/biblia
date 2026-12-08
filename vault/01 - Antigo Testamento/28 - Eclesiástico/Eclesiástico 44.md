@@ -74,15 +74,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 44#^1|Eclo 44,1]]:** “Louvemos os varões ilustres, nossos maiores, a cuja geração pertencemos.”
+- **Centro — [[Eclesiástico 44#^14|Eclo 44,14]]:** “Os seus corpos foram sepultados em paz, e o seu nome vive de geração em geração.”
+- **Fecho — [[Eclesiástico 44#^27|Eclo 44,27]]:** “E conservou-lhe homens de misericórdia, que fossem amados por todas as gentes.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Eclesiástico 44#^12|Eclo 44,12]]: “os seus netos são uma santa herança, a sua posteridade manteve-se (fiel) na aliança (de Deus).”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Eclesiástico 44#^16|Eclo 44,16]]: “Henoch agradou a Deus; foi transportado ao paraíso, para excitar as nações à penitência.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Eclesiástico 44#^10|Eclo 44,10]]: “Porém aqueles foram varões de misericórdia, cujas obras de piedade não foram esquecidas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Eclesiástico 44#^24|Eclo 44,24]]: “Com Isaac procedeu do mesmo modo, por amor de Abraão, seu pai.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiástico 44#^3|Eclo 44,3]]: “Eles governaram os seus estados, foram homens grandes em poder e dotados de prudência; as predições que anunciaram…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Eclesiástico 44#^20|Eclo 44,20]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Eclesiástico 44#^24|Eclo 44,24]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Eclesiástico 44#^25|Eclo 44,25]]); [[03 - Personagens Bíblicos/Noé|Noé]] ([[Eclesiástico 44#^17|Eclo 44,17]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 44#^1|Eclo 44,1]] e [[Eclesiástico 44#^27|Eclo 44,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 44#^12|Eclo 44,12]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

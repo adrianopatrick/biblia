@@ -76,15 +76,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 44#^1|Is 44,1]]:** “Agora ouve-me tu, ó Jacob, meu servo, e tu, ó Israel, a quem escolhi.”
+- **Centro — [[Isaías 44#^15|Is 44,15]]:** “Esta madeira serve ao homem para queimar; toma parte dela e aquece-se, queima-a também para cozer pão; disso faz também um deus e adora-o, faz uma estátua prostra-se diante dela.”
+- **Fecho — [[Isaías 44#^28|Is 44,28]]:** “Digo a Ciro: Tu és o pastor do meu rebanho, cumprirás em tudo a minha vontade. Digo a Jerusalém; Serás reedificada! E ao templo: Serás fundado.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Isaías 44#^2|Is 44,2]]: “Eis o que diz o Senhor que te criou, que te formou desde o ventre de tua mãe e foi teu auxiliador: Não temas, servo meu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Isaías 44#^9|Is 44,9]]: “Todos os fabricantes de ídolos são nada, as suas obras tão prezadas para nada servem; as suas testemunhas, para sua…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Isaías 44#^10|Is 44,10]]: “Quem (a não ser um insensato) forma um deus, funde uma estátua que para nada serve?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Isaías 44#^1|Is 44,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Isaías 44#^26|Is 44,26]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 44#^1|Is 44,1]] e [[Isaías 44#^28|Is 44,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 44#^2|Is 44,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

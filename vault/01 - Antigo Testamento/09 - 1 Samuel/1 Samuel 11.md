@@ -50,15 +50,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 11#^1|1Sm 11,1]]:** “Aconteceu que, quase um mês depois, Naás Amonita pôs-se em campanha e começou a combater contra Jabes de Galaad. Todos os habitantes de Jabes disseram a Naás: Toma-nos como aliados, e nós…”
+- **Centro — [[1 Samuel 11#^8|1Sm 11,8]]:** “(Saul) passou-lhes revista em Bezec, e encontraram-se trezentos mil homens de Israel, e, dos homens (da tribo) de Judá, trinta mil.”
+- **Fecho — [[1 Samuel 11#^15|1Sm 11,15]]:** “Partiu, pois, todo o povo para Galgala, e aclamaram ali rei a Saul na presença do Senhor em Galgala, e imolaram ali vítimas pacíficas na presença do Senhor. E Saul e todos os Israelitas…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Samuel 11#^2|1Sm 11,2]]: “Naás Amonita respondeu-lhes: Farei convosco aliança com a condição de vos tirar a todos o olho direito, e fazer isso como…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 11#^7|1Sm 11,7]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 11#^4|1Sm 11,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 11#^1|1Sm 11,1]] e [[1 Samuel 11#^15|1Sm 11,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 11#^2|1Sm 11,2]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

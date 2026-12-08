@@ -86,15 +86,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 23#^1|Ex 23,1]]:** “Não admitirás palavra de mentira (contra o próximo) nem cederás a tua mão para dizeres um falso testemunho a favor do ímpio.”
+- **Centro — [[Êxodo 23#^17|Ex 23,17]]:** “Três vezes no ano todos os varões comparecerão diante do Senhor teu Deus.”
+- **Fecho — [[Êxodo 23#^33|Ex 23,33]]:** “Não habitem na tua terra, para que te não façam pecar contra mim, servindo os seus deuses: o que certamente seria para ti causa de queda.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Êxodo 23#^13|Ex 23,13]]: “Observai tudo o que vos tenho dito. Não jurareis pelo nome de deuses estrangeiros, nem (o nome deles) se ouça da vossa boca.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Êxodo 23#^3|Ex 23,3]]: “Não terás também compaixão do pobre (até ao ponto de faltares à verdade) em juízo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Êxodo 23#^11|Ex 23,11]]: “mas, no sétimo ano, a deixarás e a farás descansar, para que os pobres do teu povo comam (os frutos espontâneos dela), e os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Êxodo 23#^32|Ex 23,32]]: “Não farás aliança com eles, nem com os seus deuses.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Êxodo 23#^31|Ex 23,31]]: “Fixarei os teus limites desde o mar Vermelho até ao mar dos Filisteus, e desde o deserto até ao rio: entregarei nas tuas…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 23#^9|Ex 23,9]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 23#^1|Ex 23,1]] e [[Êxodo 23#^33|Ex 23,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 23#^13|Ex 23,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

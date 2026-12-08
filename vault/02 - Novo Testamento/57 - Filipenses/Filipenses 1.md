@@ -80,15 +80,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Filipenses 1#^1|Fl 1,1]]:** “Paulo e Timóteo, servos de Jesus Cristo, a todos os santos em Jesus Cristo, que estão em Filipos, e aos bispos e diáconos:”
+- **Centro — [[Filipenses 1#^16|Fl 1,16]]:** “Estes operam por caridade, sabendo que fui constituído para defesa do Evangelho.”
+- **Fecho — [[Filipenses 1#^30|Fl 1,30]]:** “sustentando o mesmo combate que vistes em mim e que ainda agora ouvistes de mim.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Filipenses 1#^4|Fl 1,4]]: “fazendo sempre com alegria súplicas por todos vós em todas as minhas orações,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Filipenses 1#^25|Fl 1,25]]: “E, persuadido disto, sei que ficarei e que permanecerei com todos vós, para vosso proveito e gozo da vossa fé,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Filipenses 1#^11|Fl 1,11]]: “cheios de frutos de justiça por Jesus Cristo, para glória e louvor de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Filipenses 1#^9|Fl 1,9]]: “E o que lhe peço é que a vossa caridade cresça mais e mais em compreensão e plena inteligência,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Filipenses 1#^2|Fl 1,2]]: “graça a vós e paz da parte de Deus nosso Pai e do Senhor Jesus Cristo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Filipenses 1#^1|Fl 1,1]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Filipenses 1#^1|Fl 1,1]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Filipenses 1#^1|Fl 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Filipenses — carta apostólica.
+
+Comunhão, alegria e perseverança se articulam ao exemplo de humildade de Cristo.
+
+**Chave de leitura:** Ler alegria e confiança no contexto das tribulações e da vida compartilhada da comunidade.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Filipenses|Estudo de Filipenses]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Filipenses 1#^1|Fl 1,1]] e [[Filipenses 1#^30|Fl 1,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Filipenses 1#^4|Fl 1,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler alegria e confiança no contexto das tribulações e da vida compartilhada da comunidade. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

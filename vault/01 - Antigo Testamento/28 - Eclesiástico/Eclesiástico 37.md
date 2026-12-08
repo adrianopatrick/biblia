@@ -88,15 +88,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 37#^1|Eclo 37,1]]:** “Todo o amigo dirá: Eu também contraí amizade contigo. Porém há amigos que o são somente de nome. Não causa isto uma dor que se avizinha da morte.”
+- **Centro — [[Eclesiástico 37#^18|Eclo 37,18]]:** “A alma dum homem santo descobre algumas vezes melhor a verdade, do que sete sentinelas postadas num lugar elevado para atalaiar.”
+- **Fecho — [[Eclesiástico 37#^34|Eclo 37,34]]:** “Por causa da intemperança morrem muitos; porém o homem sábio prolonga a sua vida.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiástico 37#^12|Eclo 37,12]]: “Consulta sobre santidade um homem sem religião, um injusto sobre justiça, uma mulher sobre outra de quem ela tem ciúme, um…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Eclesiástico 37#^24|Eclo 37,24]]: “Não lhe foi dada a graça pelo Senhor, porque carece de toda a sabedoria.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiástico 37#^24|Eclo 37,24]]: “Não lhe foi dada a graça pelo Senhor, porque carece de toda a sabedoria.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 37#^1|Eclo 37,1]] e [[Eclesiástico 37#^34|Eclo 37,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 37#^12|Eclo 37,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Justiça|Justiça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

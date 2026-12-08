@@ -106,15 +106,136 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 30#^1|Gn 30,1]]:** “Ora Raquel, vendo-se infecunda, teve inveja da sua irmã e disse a seu marido: Dá-me filhos, senão morrerei.”
+- **Centro — [[Gênesis 30#^22|Gn 30,22]]:** “O Senhor lembrou-se também de Raquel, ouviu-a e tornou-a fecunda.”
+- **Fecho — [[Gênesis 30#^43|Gn 30,43]]:** “Assim tornou-se extraordinàriamente rico, teve muitos rebanhos, escravas e escravos, camelos e jumentos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Gênesis 30#^1|Gn 30,1]]: “Ora Raquel, vendo-se infecunda, teve inveja da sua irmã e disse a seu marido: Dá-me filhos, senão morrerei.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Gênesis 30#^33|Gn 30,33]]: “E amanhã me dará testemunho a minha justiça, quando chegar o tempo combinado entre nós; tudo o que não for de cores…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Gênesis 30#^27|Gn 30,27]]: “Labão disse-lhe; ache eu graça diante de teus olhos. Reconheci, por experiência, que Deus me abençoou por causa de ti.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 30#^2|Gn 30,2]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 30#^24|Gn 30,24]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 30,1–13 — A rivalidade alcança as servas
+
+A angústia pela fecundidade transforma filhos e servas em meios de disputa. As mulheres subordinadas participam da história por decisões tomadas acima delas. A continuidade das tribos não elimina essa desigualdade; a leitura responsável não mede o valor de uma pessoa apenas por sua capacidade de gerar.
+
+### Gn 30,14–24 — Negociação, nomes e escuta
+
+O episódio das mandrágoras mostra tentativas de controlar a fecundidade por recursos disponíveis no mundo narrado. O texto, porém, atribui a Deus a escuta e a abertura do futuro de Raquel. Descrição de uma crença ou prática antiga não é recomendação de um tratamento médico ou de um rito de fertilidade.
+
+### Gn 30,25–36 — Salário e dependência
+
+Jacó procura constituir bens próprios, mas negocia com quem controla a estrutura do trabalho. A definição do rebanho que lhe caberá não é apenas detalhe pastoral: determina sua possibilidade de sair com a família. O problema da remuneração prepara a acusação de exploração no capítulo seguinte.
+
+### Gn 30,37–43 — Prosperidade e explicações narradas
+
+As varas e a reprodução dos animais aparecem ligadas ao crescimento do rebanho. O capítulo não deve ser tomado como manual de genética ou técnica comprovada de criação. A releitura de Jacó em Gn 31 atribuirá a mudança de sua condição à proteção de Deus; é importante comparar essas perspectivas no conjunto.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 16#^3|Gn 16,3]] — O uso de uma serva para obter descendência já havia produzido conflito.
+- [[Gênesis 29#^31|Gn 29,31]] — A atenção divina à mulher preterida prepara a rivalidade posterior.
+- [[Gênesis 31#^7|Gn 31,7]] — Jacó descreve a instabilidade do salário e sua relação com Labão.
+- [[Gênesis 35#^23|Gn 35,23]] — A lista posterior reúne os filhos por suas mães.
+- [[Tiago 5#^4|Tg 5,4]] — Aproximação ética sobre remuneração e injustiça; não uma citação da negociação de Jacó.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Uma referência de conjunto, não um comentário técnico
+
+*A cidade de Deus* XVI, 38 menciona as mulheres e a descendência de Jacó no percurso da promessa. Essa seção não é uma fonte para validar cientificamente as varas ou as mandrágoras. O alcance limitado da remissão precisa permanecer explícito.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). O estudo não atribui ao autor um parecer médico ou zootécnico e não apresenta esses recursos como meios sacramentais.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O capítulo reúne a formação da descendência e a formação de patrimônio. Em ambos os eixos, desejo, competição e dependência se tornam concretos. Os nomes das crianças mantêm a memória de experiências e conflitos, sem fornecer um diagnóstico psicológico completo de cada mãe.
+
+As práticas de fecundidade e reprodução devem ser lidas no contexto da narrativa antiga. Seu registro na Bíblia não as transforma automaticamente em conhecimento científico válido. Da mesma forma, o sucesso patrimonial de Jacó não garante que toda forma de enriquecimento seja justa ou que a fé produza lucro inevitável.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 30#^1|Gn 30,1]] e [[Gênesis 30#^43|Gn 30,43]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 30#^1|Gn 30,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Identificar quem decide e quem tem menor voz nas estratégias de descendência.
+- [ ] Comparar a função dos nomes com as experiências das mães.
+- [ ] Distinguir prática antiga narrada e recomendação médica ou técnica atual.
+- [ ] Ler a negociação do rebanho junto com a queixa salarial de Gn 31.
+- [ ] Examinar como o conjunto diferencia recursos humanos e releitura da providência.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

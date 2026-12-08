@@ -56,15 +56,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 41#^1|Jr 41,1]]:** “No mês sétimo, Ismael, filho de Natanias, filho de Elisama, de linhagem real, um dos grandes do rei, e mais dez homens, foram ter com Godolias filho de Aicão, a Masfa, e comeram juntos.”
+- **Centro — [[Jeremias 41#^10|Jr 41,10]]:** “Ismael levou presos todos os que do povo tinham ficado em Masfa, as filhas do rei e todo o povo que tinha ficado em Masfa, e que Nabuzardan, chefe da guarda, havia confiado a Godolias,…”
+- **Fecho — [[Jeremias 41#^18|Jr 41,18]]:** “com medo dos Caldeus, que temiam por causa de Ismael, filho de Natanias, ter assassinado Godolias, filho de Aicão, que o rei de Babilônia tinha constituído governador da terra de Judá.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 41#^17|Jr 41,17]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Jeremias 41#^17|Jr 41,17]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 41#^2|Jr 41,2]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Jeremias 41#^5|Jr 41,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/30 - Jeremias/Jeremias 40|Jeremias 40]] — unidade anterior.
+- [[01 - Antigo Testamento/30 - Jeremias/Jeremias 42|Jeremias 42]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 41#^1|Jr 41,1]] e [[Jeremias 41#^18|Jr 41,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

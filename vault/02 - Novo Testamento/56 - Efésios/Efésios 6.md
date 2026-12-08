@@ -68,15 +68,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Efésios 6#^1|Ef 6,1]]:** “Filhos, obedecei a vossos pais no Senhor, porque isto é justo.”
+- **Centro — [[Efésios 6#^13|Ef 6,13]]:** “Portanto, tomai a armadura de Deus, para que possais resistir no dia mau e ficar de pé depois de ter vencido tudo.”
+- **Fecho — [[Efésios 6#^24|Ef 6,24]]:** “A graça seja com todos os que amam a Nosso Senhor Jesus Cristo de um modo inalterável.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Efésios 6#^18|Ef 6,18]]: “Fazei continuamente pelo Espírito toda a sorte de orações e de súplicas. Ocupai-vos nisto mesmo com toda a perseverança,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Efésios 6#^16|Ef 6,16]]: “sobretudo tomai o escudo da fé, com que possais apagar todos os dardos inflamados do (espírito) maligno;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Efésios 6#^14|Ef 6,14]]: “Estai, pois, firmes, tendo cingido os vossos rins com a verdade, vestindo a couraça da justiça,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Efésios 6#^23|Ef 6,23]]: “Paz aos irmãos, caridade e fé, da parte de Deus Pai e da do Senhor Jesus Cristo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Efésios 6#^24|Ef 6,24]]: “A graça seja com todos os que amam a Nosso Senhor Jesus Cristo de um modo inalterável.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Efésios 6#^5|Ef 6,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Efésios — carta apostólica.
+
+A unidade em Cristo reúne o desígnio de Deus, a Igreja e a renovação da vida comunitária.
+
+**Chave de leitura:** Relacionar as exortações à reconciliação em Cristo; contextualizar as relações domésticas antigas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Efésios|Estudo de Efésios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Efésios 6#^1|Ef 6,1]] e [[Efésios 6#^24|Ef 6,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Efésios 6#^18|Ef 6,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar as exortações à reconciliação em Cristo; contextualizar as relações domésticas antigas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

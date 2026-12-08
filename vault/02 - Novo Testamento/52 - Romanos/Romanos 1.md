@@ -84,15 +84,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Romanos 1#^1|Rm 1,1]]:** “Paulo, servo de Jesus Cristo, chamado ao apostolado, escolhido para (anunciar) o Evangelho de Deus,”
+- **Centro — [[Romanos 1#^17|Rm 1,17]]:** “A justiça de Deus manifesta-se nele, indo da fé para a fé, como está escrito: O justo vive da fé (Hc. 2, 4).”
+- **Fecho — [[Romanos 1#^32|Rm 1,32]]:** “Os quais, conhecedores da justiça de Deus, sabendo que os que fazem tais coisas são dignos de morte, não somente as fazem mas também aprovam aqueles que as fazem.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Romanos 1#^20|Rm 1,20]]: “De fato, as coisas invisíveis dele, isto é, o seu poder eterno e a sua divindade, depois da criação do mundo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Romanos 1#^10|Rm 1,10]]: “rogando-lhe sempre nas minhas orações que se abra enfim, alguma vez, querendo Deus, um caminho favorável para ir ter…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Romanos 1#^5|Rm 1,5]]: “pelo qual recebemos a graça e o apostolado, para que obedeçam em seu nome à fé todos os gentios,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Romanos 1#^17|Rm 1,17]]: “A justiça de Deus manifesta-se nele, indo da fé para a fé, como está escrito: O justo vive da fé (Hc. 2, 4).”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Romanos 1#^31|Rm 1,31]]: “insensatos, sem lealdade, sem afeto, sem lei, sem misericórdia.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Romanos 1#^1|Rm 1,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Romanos 1#^3|Rm 1,3]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Romanos 1#^1|Rm 1,1]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[Romanos 1#^7|Rm 1,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Romanos — carta apostólica.
+
+Paulo desenvolve a relação entre pecado, fé, graça, Israel e vida nova em Cristo.
+
+**Chave de leitura:** Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Romanos|Estudo de Romanos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Romanos 1#^1|Rm 1,1]] e [[Romanos 1#^32|Rm 1,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Romanos 1#^20|Rm 1,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

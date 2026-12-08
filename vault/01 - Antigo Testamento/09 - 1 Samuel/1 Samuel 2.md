@@ -92,15 +92,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 2#^1|1Sm 2,1]]:** “O meu coração exulta no Senhor, e a minha força foi exaltada pelo meu Deus; a minha boca abriu-se para responder aos meus inimigos, porque me alegrei na salvação que recebi de ti.”
+- **Centro — [[1 Samuel 2#^19|1Sm 2,19]]:** “Sua mãe fazia-lhe uma pequena túnica, que lhe levava, de ano a ano, quando ia com seu marido oferecer o sacrifício anual.”
+- **Fecho — [[1 Samuel 2#^36|1Sm 2,36]]:** “Então acontecerá que todo aquele que restar da tua casa, virá prostrar-se diante dele, para ter uma moeda de prata e uma torta de pão, e dirá: Rogo-te que me admitas a alguma função…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[1 Samuel 2#^19|1Sm 2,19]]: “Sua mãe fazia-lhe uma pequena túnica, que lhe levava, de ano a ano, quando ia com seu marido oferecer o sacrifício anual.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[1 Samuel 2#^8|1Sm 2,8]]: “Levanta o pobre do pó, e do esterco eleva o indigente, para que se sente com os príncipes, e ocupe um trono de glória.…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Samuel 2#^17|1Sm 2,17]]: “Era pois muito grande o pecado destes jovens diante do Senhor, porque retraiam os homens do sacrifício do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 2#^18|1Sm 2,18]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Samuel 2#^27|1Sm 2,27]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 2#^1|1Sm 2,1]] e [[1 Samuel 2#^36|1Sm 2,36]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 2#^19|1Sm 2,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

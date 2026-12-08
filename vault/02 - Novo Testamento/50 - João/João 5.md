@@ -114,15 +114,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Cura, vida e testemunho.** A cura no sábado desencadeia um discurso sobre a ação do Filho e sua relação com o Pai. As referências ao testemunho devem ser lidas em sequência, e não como afirmações isoladas sem seus interlocutores.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 5#^1|Jo 5,1]]:** “Depois disto, houve uma festa dos Judeus e Jesus subiu a Jerusalém.”
+- **Centro — [[João 5#^24|Jo 5,24]]:** “Em verdade, em verdade vos digo que quem ouve a minha palavra e crê naquele que me enviou, tem a vida eterna e não incorre na sentença da condenação, mas passou da morte para vida.”
+- **Fecho — [[João 5#^47|Jo 5,47]]:** “Porém, se não dais crédito aos seus escritos, como haveis de dar crédito às minhas palavras?"”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 5#^24|Jo 5,24]]: “Em verdade, em verdade vos digo que quem ouve a minha palavra e crê naquele que me enviou, tem a vida eterna e não incorre…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[João 5#^42|Jo 5,42]]: “mas sei que não tendes em vós o amor de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 5#^21|Jo 5,21]]: “Porque assim como o Pai ressuscita os mortos e lhes dá vida, assim também o Filho dá vida àqueles que quer”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[João 5#^24|Jo 5,24]]: “Em verdade, em verdade vos digo que quem ouve a minha palavra e crê naquele que me enviou, tem a vida eterna e não incorre…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 5#^1|Jo 5,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 5#^45|Jo 5,45]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 5#^1|Jo 5,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 10#^30|Jo 10,30]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Deuteronômio 19#^15|Dt 19,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 11#^25|Jo 11,25]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 17, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 5#^1|Jo 5,1]] e [[João 5#^47|Jo 5,47]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Cura, vida e testemunho”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 5#^24|Jo 5,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

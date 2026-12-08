@@ -84,15 +84,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Joel 2#^1|Jl 2,1]]:** “Tocai a trombeta em Sião, soltai gritos sobre o meu santo monte! Estremeçam todos os habitantes da terra, porque se aproxima o dia do Senhor, está perto,”
+- **Centro — [[Joel 2#^17|Jl 2,17]]:** “Chorem os sacerdotes, ministros do Senhor, postos entre o pórtico e o altar, e digam; Perdoa, Senhor, ao teu povo, e não deixes cair a tua herança em opróbrio, de sorte que as nações a…”
+- **Fecho — [[Joel 2#^32|Jl 2,32]]:** “Todo o que invocar o nome do Senhor será salvo, porque um resto escapado se achará, como o Senhor disse, sobre o monte Sião e em Jerusalém; e entre os sobreviventes, estarão os que o Senhor…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Joel 2#^16|Jl 2,16]]: “fazei vir o povo, determinai uma santa reunião, juntai os velhos, congregai os pequeninos e os meninos de peito; saia o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Joel 2#^22|Jl 2,22]]: “Não temais, animais do campo, porque as pastagens do deserto reverdecerão, porque toda a árvore dará o seu fruto, a figueira…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Joel 2#^17|Jl 2,17]]: “Chorem os sacerdotes, ministros do Senhor, postos entre o pórtico e o altar, e digam; Perdoa, Senhor, ao teu povo, e não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Joel 2#^12|Jl 2,12]]: “Mas agora ainda, diz o Senhor, convertei-vos a mim de todo o vosso coração, com jejuns, com lágrimas e com gemidos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Joel 2#^13|Jl 2,13]]: “Rasgai os vossos corações, e não as vossas vestes, e (contritos no vosso inferior) convertei-vos ao Senhor vosso Deus,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Joel 2#^32|Jl 2,32]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Joel 2#^1|Jl 2,1]]); [[04 - Lugares Bíblicos/Éden|Éden]] ([[Joel 2#^3|Jl 2,3]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Joel — profecia e apelo à conversão.
+
+A calamidade e o dia do Senhor dão lugar ao apelo comunitário e à promessa do Espírito.
+
+**Chave de leitura:** Conferir a numeração própria de Joel nesta fonte antes de seguir referências de edições com quatro capítulos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Joel|Estudo de Joel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Joel 2#^1|Jl 2,1]] e [[Joel 2#^32|Jl 2,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Joel 2#^16|Jl 2,16]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Conferir a numeração própria de Joel nesta fonte antes de seguir referências de edições com quatro capítulos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

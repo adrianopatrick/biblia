@@ -62,15 +62,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 31#^1|2Cr 31,1]]:** “Feitas estas coisas segundo o rito, todos os Israelitas, que se encontravam nas cidades de Judá, saíram e despedaçaram os ídolos, talaram os ascheras, demoliram os lugares altos e…”
+- **Centro — [[2 Crônicas 31#^11|2Cr 31,11]]:** “Mandou, então, Ezequias que se preparassem celeiros na casa do Senhor. Tendo-se feito isto,”
+- **Fecho — [[2 Crônicas 31#^21|2Cr 31,21]]:** “Em tudo o que dizia respeito ao serviço da casa do Senhor, à lei e aos mandamentos, agiu sempre desejoso de buscar o seu Deus de todo o seu coração; assim o fez, e foi bem sucedido.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Crônicas 31#^1|2Cr 31,1]]: “Feitas estas coisas segundo o rito, todos os Israelitas, que se encontravam nas cidades de Judá, saíram e despedaçaram os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Crônicas 31#^2|2Cr 31,2]]: “Ezequias restabeleceu as classes dos sacerdotes e Levitas, segundo as suas divisões, cada um no seu próprio ofício, tanto…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Crônicas 31#^21|2Cr 31,21]]: “Em tudo o que dizia respeito ao serviço da casa do Senhor, à lei e aos mandamentos, agiu sempre desejoso de buscar o seu…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Crônicas 31#^3|2Cr 31,3]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[2 Crônicas 31#^19|2Cr 31,19]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 31#^4|2Cr 31,4]]); [[04 - Lugares Bíblicos/Éden|Éden]] ([[2 Crônicas 31#^15|2Cr 31,15]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 31#^1|2Cr 31,1]] e [[2 Crônicas 31#^21|2Cr 31,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 31#^1|2Cr 31,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

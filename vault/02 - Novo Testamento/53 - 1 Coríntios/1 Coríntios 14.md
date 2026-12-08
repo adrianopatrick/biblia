@@ -100,15 +100,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Coríntios 14#^1|1Cor 14,1]]:** “Procurai a caridade, aspirai aos dons espituais e, sobre todos, ao da profecia.”
+- **Centro — [[1 Coríntios 14#^21|1Cor 14,21]]:** “Na lei está escrito: Por outras línguas e por outros lábios falarei a este povo, e nem ainda assim me ouvirão, diz o Senhor (Is 28, 11-12).”
+- **Fecho — [[1 Coríntios 14#^40|1Cor 14,40]]:** “Mas faça-se tudo decentemente e com ordem.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Coríntios 14#^37|1Cor 14,37]]: “Se algum crê ser profeta ou rico em dons espirituais, reconheça que as coisas que vos escrevo são mandamentos do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[1 Coríntios 14#^1|1Cor 14,1]]: “Procurai a caridade, aspirai aos dons espituais e, sobre todos, ao da profecia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[1 Coríntios 14#^4|1Cor 14,4]]: “O que fala uma língua (desconhecida), edifica-se a si mesmo; o que profetiza, edifica a Igreja de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 Coríntios 14#^37|1Cor 14,37]]: “Se algum crê ser profeta ou rico em dons espirituais, reconheça que as coisas que vos escrevo são mandamentos do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Coríntios — carta apostólica.
+
+Conflitos comunitários levam Paulo a tratar de unidade, moral, culto, carismas e ressurreição.
+
+**Chave de leitura:** Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Coríntios|Estudo de 1 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Coríntios 14#^1|1Cor 14,1]] e [[1 Coríntios 14#^40|1Cor 14,40]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Coríntios 14#^37|1Cor 14,37]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -64,15 +64,64 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 10#^1|Ez 10,1]]:** “E olhei, e eis que no firmamento, que estava sobre a cabeça dos querubins, havia uma espécie de pedra de safira, à semelhança dum trono, sobre eles.”
+- **Centro — [[Ezequiel 10#^12|Ez 10,12]]:** “Todo o corpo (dos querubins), o seu dorso, as suas mãos e asas, bem como as rodas, estavam cheios de olhos em toda a volta: cada um dos quatro tinha uma roda.”
+- **Fecho — [[Ezequiel 10#^22|Ez 10,22]]:** “As suas faces eram semelhantes às que eu tinha visto do rio Cobar. Cada um caminhava direito para a frente.”
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/33 - Ezequiel/Ezequiel 9|Ezequiel 9]] — unidade anterior.
+- [[01 - Antigo Testamento/33 - Ezequiel/Ezequiel 11|Ezequiel 11]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 10#^1|Ez 10,1]] e [[Ezequiel 10#^22|Ez 10,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

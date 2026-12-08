@@ -62,15 +62,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 10#^1|Dn 10,1]]:** “No terceiro ano de Ciro, rei dos Persas, foi revelada a Daniel, chamado Baltasar, uma palavra verdadeira e anunciadora de grandes lutas. Ele entendeu a palavra e teve inteligência da visão.”
+- **Centro — [[Daniel 10#^11|Dn 10,11]]:** “Depois disse-me: Daniel, homem predilecto (de Deus), entende as palavras que te venho dizer, e põ-te de pé, porque fui agora enviado a ti. Quando proferiu estas palavras, pus-me de pé,…”
+- **Fecho — [[Daniel 10#^21|Dn 10,21]]:** “Mas (antes disso) anunciar-te-ei o que está expresso no seguir, livro da verdade. Em todas estas coisas ninguém me ajuda senão Miguel, que é o vosso príncipe.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Daniel 10#^2|Dn 10,2]]: “Naqueles dias, eu, Daniel, fiz penitência durante três semanas:”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Daniel 10#^1|Dn 10,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 10#^1|Dn 10,1]] e [[Daniel 10#^21|Dn 10,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Daniel 10#^2|Dn 10,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Daniel|Daniel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

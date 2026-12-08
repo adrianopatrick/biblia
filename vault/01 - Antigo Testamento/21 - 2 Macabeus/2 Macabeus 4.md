@@ -120,15 +120,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 4#^1|2Mc 4,1]]:** “O (acima) dito Simão, que tinha denunciado o dinheiro e se havia declarado contra a sua pátria, caluniava Onias, como se ele tivesse maltratado Heliodoro e fosse a causa de todo o seu mal:”
+- **Centro — [[2 Macabeus 4#^26|2Mc 4,26]]:** “Assim Jasão, que havia sido de seu próprio irmão suplantador, foi por sua vez suplantado e forçado a exilar-se no pais dos Amonitas.”
+- **Fecho — [[2 Macabeus 4#^50|2Mc 4,50]]:** “Entretanto Menelau mantinha-se na autoridade, por causa da sede de dinheiro dos governantes, crescendo em malícia e tornando-se o pior inimigo dos seus compatriotas.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Macabeus 4#^11|2Mc 4,11]]: “Abolidos todos os privilégios que os reis, por um efeito da sua humanidade, tinham concedido aos Judeus por meio de João,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Macabeus 4#^14|2Mc 4,14]]: “que os sacerdotes perdendo o zelo pelas funções do altar, desprezando o templo, descuidados dos sacrifícios, corriam aos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Macabeus 4#^34|2Mc 4,34]]: “Por esta causa, indo Menelau ter particularmente com Andronico, rogava-lhe que matasse Onias. Foi, pois, Andronico visitar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Macabeus 4#^37|2Mc 4,37]]: “Antíoco ficou penetrado de tristeza no fundo do seu coração, por causa da morte de Onias, e, movido a compaixão, derramou…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[2 Macabeus 4#^37|2Mc 4,37]]: “Antíoco ficou penetrado de tristeza no fundo do seu coração, por causa da morte de Onias, e, movido a compaixão, derramou…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Macabeus 4#^21|2Mc 4,21]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 4#^9|2Mc 4,9]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[2 Macabeus 4#^9|2Mc 4,9]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 4#^1|2Mc 4,1]] e [[2 Macabeus 4#^50|2Mc 4,50]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 4#^11|2Mc 4,11]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -86,15 +86,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 34#^1|2Cr 34,1]]:** “Josias tinha oito anos, quando começou a reinar, e reinou trinta e um anos em Jerusalém.”
+- **Centro — [[2 Crônicas 34#^17|2Cr 34,17]]:** “Recolheram o dinheiro encontrado na casa do Senhor, e deram-no aos encarregados dos trabalhos e aos operários.”
+- **Fecho — [[2 Crônicas 34#^33|2Cr 34,33]]:** “Tirou Josias todas as abominações de todas as terras dos filhos de Israel e obrigou todos os que restavam em Israel a servir ao Senhor seu Deus. Enquanto ele viveu, não se separaram do…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Crônicas 34#^4|2Cr 34,4]]: “Na sua presença Foram destruídos os altares de Baal, e quebrados os ídolos que tinham sido colocados em cima, mandou cortar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Crônicas 34#^31|2Cr 34,31]]: “e, posto em pé no seu estrado, fez aliança com o Senhor, que caminharia após ele, que guardaria os seus preceitos, as suas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Crônicas 34#^25|2Cr 34,25]]: “porque eles me abandonaram e ofereceram sacrifícios aos deuses estranhos, provocando-me à ira por todas as obras das suas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Crônicas 34#^26|2Cr 34,26]]: “Quanto ao rei de Judá, que vos enviou para implorardes a misericórdia do Senhor, assim lhe direis: Eis o que diz o Senhor…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Crônicas 34#^31|2Cr 34,31]]: “e, posto em pé no seu estrado, fez aliança com o Senhor, que caminharia após ele, que guardaria os seus preceitos, as suas…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Crônicas 34#^14|2Cr 34,14]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Crônicas 34#^2|2Cr 34,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 34#^1|2Cr 34,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 34#^1|2Cr 34,1]] e [[2 Crônicas 34#^33|2Cr 34,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 34#^4|2Cr 34,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -96,15 +96,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 9#^1|Ne 9,1]]:** “No dia vinte e quatro do mesmo mês, juntaram-se os filhos de Israel para um jejum, vestidos de saco, e com pó sobre (a cabeça).”
+- **Centro — [[Neemias 9#^20|Ne 9,20]]:** “Deste-lhes o teu bom espírito, que os ensinasse, e não retiraste o teu maná da sua boca, e deste-lhes água na sua sede.”
+- **Fecho — [[Neemias 9#^38|Ne 9,38]]:** “Em atenção a todas estas coisas, nós mesmos celebramos uma aliança, que escrevemos e que é assinada pelos nossos príncipes, pelos nossos Levitas e pelos nossos sacerdotes.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Neemias 9#^37|Ne 9,37]]: “Os seus frutos multiplicam-se para os reis que tu puseste sobre nós, por causa dos nossos pecados, e que dominam sobre os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Neemias 9#^8|Ne 9,8]]: “Achaste o seu coração fiel aos teus olhos e fizeste aliança com ele de que lhe darias a terra dos Cananeus, dos Heteus, dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Neemias 9#^9|Ne 9,9]]: “Viste a aflição de nossos pais no Egipto, ouviste os seus clamores perto do mar vermelho,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Neemias 9#^17|Ne 9,17]]: “Não quiseram ouvir, não se lembraram das tuas maravilhas, que tinhas operado em seu favor. Endureceram as suas cervizes e,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Neemias 9#^13|Ne 9,13]]: “Deceste ao monte Sinai, do céu falaste com eles, e lhes deste ordenações justas, leis de verdade, preceitos e mandamentos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Neemias 9#^14|Ne 9,14]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Neemias 9#^7|Ne 9,7]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Neemias 9#^4|Ne 9,4]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Neemias 9#^9|Ne 9,9]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Neemias 9#^13|Ne 9,13]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 9#^1|Ne 9,1]] e [[Neemias 9#^38|Ne 9,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 9#^37|Ne 9,37]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

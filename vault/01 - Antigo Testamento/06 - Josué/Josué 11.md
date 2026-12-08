@@ -66,15 +66,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 11#^1|Js 11,1]]:** “Tendo Jabin, rei de Asor, ouvido estas coisas, enviou (mensageiros) a Jobab, rei de Madon, ao rei de Semeron e ao rei de Acsaf,”
+- **Centro — [[Josué 11#^12|Js 11,12]]:** “Tomou, feriu e devastou as cidades circunvizinhas, e os seus reis, como lhe tinha ordenado Moisés, servo do Senhor.”
+- **Fecho — [[Josué 11#^23|Js 11,23]]:** “Conquistou pois Josué todo o país, conforme o Senhor tinha dito a Moisés, e entregou a sua posse aos filhos de Israel por porções segundo as suas tribos. E cessou a guerra no país.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Josué 11#^20|Js 11,20]]: “Era desígnio do Senhor que os seus corações se endurecessem, e que combatessem contra Israel, para que Israel os derrotasse,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Josué 11#^15|Js 11,15]]: “Como o Senhor tinha ordenado a Moisés seu servo, assim Moisés ordenou a Josué, e este cumpriu tudo; não omitiu nem uma só…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Josué 11#^12|Js 11,12]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Josué 11#^6|Js 11,6]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 11#^1|Js 11,1]] e [[Josué 11#^23|Js 11,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Josué 11#^20|Js 11,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

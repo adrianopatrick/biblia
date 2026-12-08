@@ -140,15 +140,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 3#^1|1Mc 3,1]]:** “Levantou-se em lugar dele seu filho Judas, que tinha o sobrenome de Macabeu.”
+- **Centro — [[1 Macabeus 3#^31|1Mc 3,31]]:** “Consternado em extremo no seu interior, resolveu ir à Pérsia, a recolher os tributos daquelas províncias e ajuntar muito dinheiro.”
+- **Fecho — [[1 Macabeus 3#^60|1Mc 3,60]]:** “Mas cumpra-se o que for vontade (de Deus) no céu.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Macabeus 3#^41|1Mc 3,41]]: “Quando os mercadores das províncias vizinhas ouviram a notícia da chegada deles, tomaram muita prata, muito ouro e criados,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Macabeus 3#^48|1Mc 3,48]]: “Abriram o livro da lei, para o consultar, assim como fazem os gentios com as imagens dos seus falsos deuses.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Macabeus 3#^44|1Mc 3,44]]: “Fez-se a convocação de toda a gente, a fim de se prepararem para a peleja e a fim de fazerem oração (ao Senhor) e implorarem…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Macabeus 3#^34|1Mc 3,34]]: “Confiou-lhe metade do exército, com os elefantes, e deu-lhe as suas ordens acerca de tudo, particularmente sobre o que dizia…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[1 Macabeus 3#^44|1Mc 3,44]]: “Fez-se a convocação de toda a gente, a fim de se prepararem para a peleja e a fim de fazerem oração (ao Senhor) e implorarem…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[1 Macabeus 3#^7|1Mc 3,7]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Macabeus 3#^32|1Mc 3,32]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 3#^34|1Mc 3,34]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[1 Macabeus 3#^10|1Mc 3,10]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[1 Macabeus 3#^37|1Mc 3,37]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 3#^1|1Mc 3,1]] e [[1 Macabeus 3#^60|1Mc 3,60]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 3#^41|1Mc 3,41]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

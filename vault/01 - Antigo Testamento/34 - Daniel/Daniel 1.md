@@ -62,15 +62,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 1#^1|Dn 1,1]]:** “No ano terceiro do reinado de Joaquim, rei de Judá, veio Nabucodonosor rei de Babilônia, contra Jerusalém, e sitiou-a.”
+- **Centro — [[Daniel 1#^11|Dn 1,11]]:** “Daniel respondeu ao oficial, a quem o eunuco-mor tinha ordenado que tivesse cuidado de Daniel, de Ananias, de Misael e de Azarias;”
+- **Fecho — [[Daniel 1#^21|Dn 1,21]]:** “Daniel permaneceu (ao serviço do rei) até ao primeiro ano do rei Ciro.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Daniel 1#^9|Dn 1,9]]: “Deus fez que Daniel achasse graça e benevolência diante do eunuco-mor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Daniel 1#^4|Dn 1,4]]: “alguns meninos em que não houvesse defeito algum, de gentil presença, hábeis para toda a sabedoria, versados nas ciências e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Daniel 1#^6|Dn 1,6]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Daniel 1#^1|Dn 1,1]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Daniel 1#^1|Dn 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 1#^1|Dn 1,1]] e [[Daniel 1#^21|Dn 1,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Daniel 1#^9|Dn 1,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Daniel|Daniel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

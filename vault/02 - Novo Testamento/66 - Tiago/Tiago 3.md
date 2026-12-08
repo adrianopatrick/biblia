@@ -56,15 +56,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Tiago 3#^1|Tg 3,1]]:** “Não sejais, irmãos meus, muitos de vós a fazer-vos mestres, sabendo que vos expondes a um juízo mais severo,”
+- **Centro — [[Tiago 3#^10|Tg 3,10]]:** “Da mesma boca procede a bênção e a maldição. Não convém, meus irmãos, que isto seja assim.”
+- **Fecho — [[Tiago 3#^18|Tg 3,18]]:** “Ora o fruto da justiça é semeado na paz por aqueles que praticam a paz.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Tiago 3#^9|Tg 3,9]]: “Com ela bendizemos o Senhor nosso Pai, e com ela amaldiçoamos os homens, que foram feitos à semelhança de Deus.”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Tiago 3#^7|Tg 3,7]]: “Todas as espécies de animais selvagens, de aves, de répteis e de animais marinhos se domam, têm sido domadas pelo homem,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Tiago 3#^18|Tg 3,18]]: “Ora o fruto da justiça é semeado na paz por aqueles que praticam a paz.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Tiago 3#^17|Tg 3,17]]: “A sabedoria, porém, que vem do alto, primeiramente é pura, depois pacífica, indulgente, condescendente, cheia de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Tiago 3#^13|Tg 3,13]]: “Quem é entre vós sábio e inteligente? Mostre mediante uma boa vida as suas obras feitas com mansidão e sabedoria.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Tiago — exortação sapiencial apostólica.
+
+A fé é examinada por suas consequências na linguagem, no cuidado dos pobres, na justiça e na oração.
+
+**Chave de leitura:** Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Tiago|Estudo de Tiago]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Tiago 3#^1|Tg 3,1]] e [[Tiago 3#^18|Tg 3,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Tiago 3#^9|Tg 3,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

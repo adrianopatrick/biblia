@@ -68,15 +68,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 12#^1|Js 12,1]]:** “Estes são os reis que os filhos de Israel derrotaram, e cujas terras possuíram da banda de além do Jordão, para o nascente, desde a torrente de Arnon até ao monte Hermon, e toda a região…”
+- **Centro — [[Josué 12#^13|Js 12,13]]:** “um rei de Dabir; um rei de Gader;”
+- **Fecho — [[Josué 12#^24|Js 12,24]]:** “um rei de Tersa. Ao todo, trinta e um reis.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Josué 12#^6|Js 12,6]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Josué 12#^7|Js 12,7]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Josué 12#^10|Js 12,10]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Josué 12#^1|Js 12,1]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Josué 12#^9|Js 12,9]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Josué 12#^9|Js 12,9]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/06 - Josué/Josué 11|Josué 11]] — unidade anterior.
+- [[01 - Antigo Testamento/06 - Josué/Josué 13|Josué 13]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 12#^1|Js 12,1]] e [[Josué 12#^24|Js 12,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

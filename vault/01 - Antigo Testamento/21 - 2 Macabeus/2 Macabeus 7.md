@@ -104,15 +104,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A fidelidade e a esperança na ressurreição.** A resistência dos irmãos e de sua mãe se sustenta na confiança no Criador e na vida que ele pode restituir. A afirmação sobre a criação sem matéria preexistente aparece em 7,28.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 7#^1|2Mc 7,1]]:** “Aconteceu também que, tendo sido presos sete irmãos com sua mãe, o rei os queria obrigar a comer carnes de porco contra a lei, atormentando-os para isso com açoutes que lhes davam com…”
+- **Centro — [[2 Macabeus 7#^22|2Mc 7,22]]:** “Dizia-lhes; Não sei como fostes formados no meu ventre; não fui eu que vos dei o espírito e a vida, ou que formei os membros do vosso corpo.”
+- **Fecho — [[2 Macabeus 7#^42|2Mc 7,42]]:** “Mas, acerca de banquetes rituais (pagãos) e de crueldades excessivas, já é bastante o que temos dito.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Macabeus 7#^23|2Mc 7,23]]: “O Criador do mundo, que formou o homem no seu nascimento e deu a origem a todas as coisas, vos tornará a dar o espírito e a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Macabeus 7#^36|2Mc 7,36]]: “Meus irmãos, depois de terem suportado agora uma dor transitória, entraram já na aliança da vida eterna; tu, porém, tens de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Macabeus 7#^23|2Mc 7,23]]: “O Criador do mundo, que formou o homem no seu nascimento e deu a origem a todas as coisas, vos tornará a dar o espírito e a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Macabeus 7#^23|2Mc 7,23]]: “O Criador do mundo, que formou o homem no seu nascimento e deu a origem a todas as coisas, vos tornará a dar o espírito e a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[2 Macabeus 7#^9|2Mc 7,9]]: “Estando já para dar o último suspiro, disse desta maneira: Tu, ó malvado, fazes-nos perder a vida presente, mas (Deus) o Rei…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Macabeus 7#^6|2Mc 7,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Sabedoria 3#^1|Sb 3,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 11#^35|Hb 11,35]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 11#^25|Jo 11,25]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 7#^1|2Mc 7,1]] e [[2 Macabeus 7#^42|2Mc 7,42]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A fidelidade e a esperança na ressurreição”, e quais exigem maior aprofundamento?
+- [ ] Em [[2 Macabeus 7#^23|2Mc 7,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

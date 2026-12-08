@@ -20,3 +20,9 @@
 
 ## Anotações sobre o livro
 
+
+
+<!-- CATALOGO-ESTUDOS:v1 -->
+## Apoio ao estudo
+
+[[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]]

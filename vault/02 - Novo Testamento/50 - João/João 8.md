@@ -138,15 +138,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A luz, a verdade e a liberdade.** Os diálogos colocam em disputa a identidade de Jesus, a pertença a Abraão e o sentido da liberdade. A linguagem de conflito deve ser situada nos interlocutores do relato, sem atribuir culpa coletiva ao povo judeu.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 8#^1|Jo 8,1]]:** “Jesus foi para o monte das Oliveiras.”
+- **Centro — [[João 8#^30|Jo 8,30]]:** “Dizendo ele estas coisas, muitos creram nele.”
+- **Fecho — [[João 8#^59|Jo 8,59]]:** “Então pegaram em pedras para lhe atirarem; mas Jesus encobriu-se e saiu do templo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[João 8#^3|Jo 8,3]]: “Então os escribas e os fariseus trouxeram-lhe uma mulher apanhada em adultério; puseram-na no meio,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 8#^17|Jo 8,17]]: “Na vossa lei está escrito que o testemunho de duas pessoas é digno de fé.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[João 8#^50|Jo 8,50]]: “Eu não busco a minha glória; há quem tome cuidado dela, e quem fará justiça.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 8#^31|Jo 8,31]]: “Jesus disse então aos Judeus que creram nele: "Se vós permanecerdes na minha palavra, sereis verdadeiramente meus discípulos,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 8#^1|Jo 8,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 8#^5|Jo 8,5]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[João 8#^33|Jo 8,33]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 1#^4|Jo 1,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gálatas 5#^1|Gl 5,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 34, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 8#^1|Jo 8,1]] e [[João 8#^59|Jo 8,59]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A luz, a verdade e a liberdade”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 8#^3|Jo 8,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -166,15 +166,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 9#^1|1Mc 9,1]]:** “Entretanto Demétrio, logo que soube que Nicanor e o seu exército tinham perecido no combate, mandou novamente Báquides e Alcimo para a Judeia, com a ala direita (ou o melhor) do seu…”
+- **Centro — [[1 Macabeus 9#^37|1Mc 9,37]]:** “Algum tempo depois, vieram dizer a Jónatas e a Simão, seu irmão, que os filhos de Jambri celebravam uma grande boda e traziam de Madaba com muita pompa a noiva, que era filha dum dos…”
+- **Fecho — [[1 Macabeus 9#^73|1Mc 9,73]]:** “Assim repousou a espada em Israel. Jónatas fixou residência em Macmas; ali começou a julgar o povo e exterminou os ímpios do meio de Israel.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 9#^3|1Mc 9,3]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[1 Macabeus 9#^34|1Mc 9,34]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[1 Macabeus 9#^50|1Mc 9,50]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[1 Macabeus 9#^50|1Mc 9,50]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Macabeus 9#^52|1Mc 9,52]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/20 - 1 Macabeus/1 Macabeus 8|1 Macabeus 8]] — unidade anterior.
+- [[01 - Antigo Testamento/20 - 1 Macabeus/1 Macabeus 10|1 Macabeus 10]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 9#^1|1Mc 9,1]] e [[1 Macabeus 9#^73|1Mc 9,73]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

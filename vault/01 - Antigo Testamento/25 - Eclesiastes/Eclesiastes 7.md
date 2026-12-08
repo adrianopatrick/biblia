@@ -80,15 +80,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiastes 7#^1|Ecl 7,1]]:** “Quem sabe o que é bom para o homem na vida. durante os dias da sua vida de vaidade, que passa como a sombra? Ou quem lhe poderá mostrar o que está para suceder depois dele debaixo do sol?”
+- **Centro — [[Eclesiastes 7#^16|Ecl 7,16]]:** “Eu também vi isto nos dias da minha vaidade: um justo que perece na sua justiça, e um ímpio que vive muito tempo na sua malícia.”
+- **Fecho — [[Eclesiastes 7#^30|Ecl 7,30]]:** “O que eu únicamente achei foi que Deus criou o homem recto, e que ele mesmo se meteu em infinitas questões (perigos). Quem é como o sábio? E quem conhece a explicação das coisas?”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Eclesiastes 7#^30|Ecl 7,30]]: “O que eu únicamente achei foi que Deus criou o homem recto, e que ele mesmo se meteu em infinitas questões (perigos). Quem é…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiastes 7#^16|Ecl 7,16]]: “Eu também vi isto nos dias da minha vaidade: um justo que perece na sua justiça, e um ímpio que vive muito tempo na sua…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiastes 7#^5|Ecl 7,5]]: “(assim) o coração dos sábios está na casa de luto, e o coração dos insensatos na casa de alegria (frívola)”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiastes — reflexão sapiencial.
+
+A investigação sobre trabalho, tempo, morte e limites humanos questiona a pretensão de dominar o sentido da vida.
+
+**Chave de leitura:** Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiastes|Estudo de Eclesiastes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiastes 7#^1|Ecl 7,1]] e [[Eclesiastes 7#^30|Ecl 7,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiastes 7#^30|Ecl 7,30]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

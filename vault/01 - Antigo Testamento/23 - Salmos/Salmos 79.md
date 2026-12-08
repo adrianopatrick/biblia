@@ -60,15 +60,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Salmos 79#^1|Sl 79,1]]:** “Ao mestre do coro. Segundo a melodia de "o lírio da lei..." De Asaf. Salmo.”
+- **Centro — [[Salmos 79#^11|Sl 79,11]]:** “A sua sombra cobriu os montes, e os seus sarmentos os cedros de Deus.”
+- **Fecho — [[Salmos 79#^20|Sl 79,20]]:** “Senhor, Deus dos exércitos, restaura-nos e mostra-nos sereno o teu rosto, para que sejamos salvos.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Salmos 79#^9|Sl 79,9]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/23 - Salmos/Salmos 78|Salmos 78]] — unidade anterior.
+- [[01 - Antigo Testamento/23 - Salmos/Salmos 80|Salmos 80]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Obra para consulta:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Exposições dos Salmos*. Procurar no [catálogo inglês](https://www.newadvent.org/fathers/1801.htm) o título **Psalm 80** para o Salmo 79 desta fonte.
+
+A correspondência de numeração é explicitada em [[07 - Patrística/Agostinho - Exposições dos Salmos|Agostinho - Exposições dos Salmos]]. Esta indicação não atribui ao autor um resumo ainda não conferido.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Salmos — poesia e oração.
+
+Louvor, lamento, confiança, súplica e memória da aliança constituem uma escola de oração.
+
+**Chave de leitura:** Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Salmos|Estudo de Salmos]].
+
+A numeração bíblica desta página é a do JSON fixado; não substituir pelo título inglês da exposição patrística.
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Salmos 79#^1|Sl 79,1]] e [[Salmos 79#^20|Sl 79,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

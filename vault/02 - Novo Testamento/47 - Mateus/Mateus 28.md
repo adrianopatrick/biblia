@@ -60,15 +60,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A ressurreição e a missão.** O anúncio pascal conduz ao encontro e ao envio dos discípulos. A missão de ensinar e batizar é acompanhada pela promessa da presença de Jesus, não pela garantia de ausência de dificuldades.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 28#^1|Mt 28,1]]:** “Passado o sábado, ao amanhecer o primeiro dia da semana, foi Maria Madalena e a outra Maria visitar o sepulcro.”
+- **Centro — [[Mateus 28#^11|Mt 28,11]]:** “Enquanto elas iam a caminho, foram à cidade alguns dos guardas, e noticiaram aos príncipes dos sacerdotes tudo o que tinha sucedido.”
+- **Fecho — [[Mateus 28#^20|Mt 28,20]]:** “ensinando-as a observar todas as coisas que vos mandei. Eu estarei convosco todos os dias, até ao fim do mundo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] — [[Mateus 28#^19|Mt 28,19]]: “Ide, pois, ensinai todas as gentes, baptizando-as em nome do Pai, e do Filho, e do Espírito Santo,”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Mateus 28#^19|Mt 28,19]]: “Ide, pois, ensinai todas as gentes, baptizando-as em nome do Pai, e do Filho, e do Espírito Santo,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Mateus 28#^6|Mt 28,6]]: “Ele já aqui não está, ressuscitou como tinha dito. Vinde e vede o lugar, onde o Senhor esteve depositado.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 28#^7|Mt 28,7]]: “Ide já dizer aos seus discípulos que ele ressuscitou; e eis que vai adiante de vós para a Galileia; lá o vereis. Eis que eu…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 28#^5|Mt 28,5]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Mateus 28#^19|Mt 28,19]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Mateus 28#^7|Mt 28,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 24#^46|Lc 24,46]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 15#^4|1Cor 15,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Coríntios 13#^13|2Cor 13,13]] — Aproximação temática: Santíssima Trindade. Não implica citação direta ou cumprimento profético.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Santíssima Trindade|CIC - Santíssima Trindade]]; [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 28#^1|Mt 28,1]] e [[Mateus 28#^20|Mt 28,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A ressurreição e a missão”, e quais exigem maior aprofundamento?
+- [ ] Em [[Mateus 28#^19|Mt 28,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

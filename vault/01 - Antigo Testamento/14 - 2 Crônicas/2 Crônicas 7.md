@@ -64,15 +64,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 7#^1|2Cr 7,1]]:** “Quando Salomão terminou a sua oração, desceu fogo do céu e consumiu os holocaustos e as vítimas, e a majestade do Senhor encheu a casa.”
+- **Centro — [[2 Crônicas 7#^12|2Cr 7,12]]:** “O Senhor apareceu-lhe, de noite, e disse: Ouvi a tua oração e escolhi para mim este lugar para casa de sacrifício.”
+- **Fecho — [[2 Crônicas 7#^22|2Cr 7,22]]:** “Responder-lhes-ão: Porque deixaram o Senhor Deus de seus pais, que os tinha tirado da terra do Egito, e porque tomaram deuses estranhos e os adoraram e reverenciaram; por isso vieram sobre…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Crônicas 7#^19|2Cr 7,19]]: “Mas, se vos desviardes (de mim) e deixardes as leis e os mandamentos que vos propus, para servirdes os deuses estranhos e os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Crônicas 7#^1|2Cr 7,1]]: “Quando Salomão terminou a sua oração, desceu fogo do céu e consumiu os holocaustos e as vítimas, e a majestade do Senhor…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Crônicas 7#^1|2Cr 7,1]]: “Quando Salomão terminou a sua oração, desceu fogo do céu e consumiu os holocaustos e as vítimas, e a majestade do Senhor…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[2 Crônicas 7#^14|2Cr 7,14]]: “se o meu povo, sobre que foi invocado o meu nome, convertendo-se, me rogar e buscar a minha face, e fizer penitência dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Crônicas 7#^3|2Cr 7,3]]: “Todos os filhos de Israel viram descer o fogo e a glória do Senhor, sobre o templo, e, prostrados com o rosto em terra sobre…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[2 Crônicas 7#^1|2Cr 7,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Crônicas 7#^8|2Cr 7,8]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 7#^1|2Cr 7,1]] e [[2 Crônicas 7#^22|2Cr 7,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 7#^19|2Cr 7,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Salomão|Salomão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

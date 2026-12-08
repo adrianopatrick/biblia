@@ -66,15 +66,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 24#^1|Lv 24,1]]:** “O Senhor falou a Moisés, dizendo;”
+- **Centro — [[Levítico 24#^12|Lv 24,12]]:** “e puseram-no em prisão, até saberem o que o Senhor ordenaria.”
+- **Fecho — [[Levítico 24#^23|Lv 24,23]]:** “Quando Moisés falou aos filhos de Israel, tiraram o que tinha blasfemado para fora dos acampamentos, e apedrejaram-no. Os filhos de Israel fizeram como o Senhor tinha ordenado a Moisés.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Levítico 24#^8|Lv 24,8]]: “Cada sábado se mudarão estes pães diante do Senhor, depois de terem sido recebidos dos filhos de Israel; é uma aliança…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Levítico 24#^22|Lv 24,22]]: “Seja entre vós igual a justiça, quer delinquisse o forasteiro, quer o indígena. Eu sou o Senhor vosso Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 24#^1|Lv 24,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Levítico 24#^3|Lv 24,3]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 24#^1|Lv 24,1]] e [[Levítico 24#^23|Lv 24,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Levítico 24#^8|Lv 24,8]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

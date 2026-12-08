@@ -114,15 +114,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 48#^1|Jr 48,1]]:** “Isto diz contra Moab o Senhor dos exércitos, o Deus de Israel: Ai de Nebo, porque foi devastada! Cariataim foi tomada e coberta de vergonha: a (cidade) forte confundiu-se e abateu-se.”
+- **Centro — [[Jeremias 48#^24|Jr 48,24]]:** “sobre Cariot, sobre Bosra e sobre todas as cidades da terra de Moab, as que estão longe e as que estão perto.”
+- **Fecho — [[Jeremias 48#^47|Jr 48,47]]:** “Mas farei voltar os cativos de Moab no fim dos dias, diz o Senhor. Até aqui o julgamento (do Senhor) contra Moab.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 48#^13|Jr 48,13]]: “E Moab se envergonhará, por causa de Camos, como se envergonhou a casa de Israel por causa (dos ídolos) de Betel, em que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Betel|Betel]] ([[Jeremias 48#^13|Jr 48,13]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 48#^1|Jr 48,1]] e [[Jeremias 48#^47|Jr 48,47]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 48#^13|Jr 48,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Betel|Betel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -100,15 +100,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A prisão e o testemunho diante do poder.** A entrega de Jesus é narrada entre o jardim, os interrogatórios e a negação de Pedro. O diálogo sobre a realeza não reduz sua missão a um projeto de domínio sustentado pela força.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 18#^1|Jo 18,1]]:** “Tendo Jesus dito estas palavras, saiu com os seus discípulos para a outra banda da torrente do Cedron, onde havia um horto, no qual entrou com os seus discípulos.”
+- **Centro — [[João 18#^21|Jo 18,21]]:** “Por que me interrogas? Interroga aqueles que ouviram o que eu lhes disse; eles sabem o que tenho dito."”
+- **Fecho — [[João 18#^40|Jo 18,40]]:** “Então gritaram todos novamente: "Não este, mas Barrabás!" Ora Barrabás era um salteador.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 18#^28|Jo 18,28]]: “Levaram então Jesus da casa de Caifás ao Pretório. Era de manhã. Não entraram no Pretório para se não contaminarem, a fim de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 18#^1|Jo 18,1]]: “Tendo Jesus dito estas palavras, saiu com os seus discípulos para a outra banda da torrente do Cedron, onde havia um horto,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 18#^1|Jo 18,1]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[João 18#^10|Jo 18,10]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[João 18#^5|Jo 18,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Lucas 22#^54|Lc 22,54]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 6#^15|Jo 6,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Timóteo 6#^13|1Tm 6,13]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 112, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 18#^1|Jo 18,1]] e [[João 18#^40|Jo 18,40]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A prisão e o testemunho diante do poder”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 18#^28|Jo 18,28]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

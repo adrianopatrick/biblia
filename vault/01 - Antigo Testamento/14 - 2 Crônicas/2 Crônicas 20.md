@@ -94,15 +94,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 20#^1|2Cr 20,1]]:** “Depois disto coligaram-se os filhos de Moab e os filhos de Amon, e com eles alguns Maonitas, contra Josafat para lhe fazerem guerra.”
+- **Centro — [[2 Crônicas 20#^19|2Cr 20,19]]:** “Os Levitas da família de Caat e da de Coré cantaram louvores ao Senhor Deus de Israel em voz forte e alta.”
+- **Fecho — [[2 Crônicas 20#^37|2Cr 20,37]]:** “Eliezer, porém, filho de Dodau de Maresa, profetizou a Josafat, dizendo: Visto que fizeste aliança com Ocozias, o Senhor destruiu a tua obra. Com efeito, despedaçaram-se as naus, e não…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Crônicas 20#^37|2Cr 20,37]]: “Eliezer, porém, filho de Dodau de Maresa, profetizou a Josafat, dizendo: Visto que fizeste aliança com Ocozias, o Senhor…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Crônicas 20#^21|2Cr 20,21]]: “Fez depois as suas advertências ao povo e estabeleceu os cantores do Senhor, para o louvarem por suas turmas, para marcharem…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[2 Crônicas 20#^7|2Cr 20,7]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Crônicas 20#^10|2Cr 20,10]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 20#^5|2Cr 20,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 20#^1|2Cr 20,1]] e [[2 Crônicas 20#^37|2Cr 20,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 20#^37|2Cr 20,37]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

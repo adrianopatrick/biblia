@@ -56,15 +56,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sofonias 1#^1|Sf 1,1]]:** “Palavra do Senhor, que foi dirigida a Sofonias, filho de Cusi, filho de Godolias, filho de Amarias, filho de Bzequias, no tempo de Josias, filho de Amon, rei de Judá.”
+- **Centro — [[Sofonias 1#^10|Sf 1,10]]:** “Naquele dia haverá, diz o Senhor, muitos clamores à Porta dos Peixes, gemidos das bandas da cidade nova, grande tumulto do lado das colinas.”
+- **Fecho — [[Sofonias 1#^18|Sf 1,18]]:** “Nem a sua prata, nem o seu ouro os poderão livrar no dia da ira do Senhor; no fogo do seu zelo será devorada toda a terra, porque ele se apressará a exterminar completamente todos os…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Sofonias 1#^4|Sf 1,4]]: “Estenderei a minha mão contra Judá e contra todos os habitantes de Jerusalém; exterminarei deste lugar os restos (da…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sofonias 1#^3|Sf 1,3]]: “destruirei os homens e os animais, destruirei as aves do céu e os peixes do mar; farei desaparecer os escândalos com os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Sofonias 1#^7|Sf 1,7]]: “Silêncio diante da face do Senhor Deus, porque o dia (terrível) do Senhor está perto, porque o Senhor preparou um…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Sofonias 1#^14|Sf 1,14]]: “O dia grande do Senhor está próximo; está próximo, vai chegando com velocidade! Tremendo é o ruído do dia do Senhor; o forte…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Sofonias 1#^14|Sf 1,14]]: “O dia grande do Senhor está próximo; está próximo, vai chegando com velocidade! Tremendo é o ruído do dia do Senhor; o forte…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Sofonias 1#^4|Sf 1,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sofonias — oráculos do dia do Senhor.
+
+O julgamento alcança infidelidades e povos, enquanto a esperança se concentra num povo humilde.
+
+**Chave de leitura:** Observar a passagem da denúncia à restauração e o modo como o livro descreve o remanescente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Sofonias|Estudo de Sofonias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sofonias 1#^1|Sf 1,1]] e [[Sofonias 1#^18|Sf 1,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Sofonias 1#^4|Sf 1,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar a passagem da denúncia à restauração e o modo como o livro descreve o remanescente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -74,15 +74,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Provérbios 4#^1|Pr 4,1]]:** “Ouvi, filhos, as instruções de um pai, e estai atentos para conhecerdes a prudência.”
+- **Centro — [[Provérbios 4#^14|Pr 4,14]]:** “Não te metas nas veredas dos ímpios, não vás pelo caminho dos maus.”
+- **Fecho — [[Provérbios 4#^27|Pr 4,27]]:** “Nao declines nem para a direita nem para a esquerda; retira o teu pe do mal, porque o Senhor conhece os caminhos que estao a direita; porem os que estao a esquerda, sao caminhos de…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Provérbios 4#^9|Pr 4,9]]: “Ela porá sobre a tua cabeça uma coroa de graça, cingir-te-á dum magnífico diadema.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Provérbios 4#^4|Pr 4,4]]: “Ele me ensinava, dizendo-me: O teu coração receba as minhas palavras; guarda os meus preceitos, e viverás.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Provérbios 4#^1|Pr 4,1]]: “Ouvi, filhos, as instruções de um pai, e estai atentos para conhecerdes a prudência.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Provérbios — coleção de provérbios e instruções.
+
+A formação para uma vida justa reúne instruções, ditos breves e contrastes entre sabedoria e insensatez.
+
+**Chave de leitura:** Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Provérbios|Estudo de Provérbios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Provérbios 4#^1|Pr 4,1]] e [[Provérbios 4#^27|Pr 4,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Provérbios 4#^9|Pr 4,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

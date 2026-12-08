@@ -54,15 +54,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ester 8#^1|Est 8,1]]:** “No mesmo dia doou o rei Assuero à rainha Ester a casa de Aman, inimigo dos Judeus, e Mardoqueu foi apresentado ao rei, porque Ester lhe tinha confessado que ele era seu tio paterno.”
+- **Centro — [[Ester 8#^9|Est 8,9]]:** “Chamados os secretários e escrivães do rei, correndo o terceiro mês, chamado Siban, aos vinte e três do mesmo mês, foram escritas as cartas, da maneira que quis Mardoqueu, e dirigidas aos…”
+- **Fecho — [[Ester 8#^17|Est 8,17]]:** “Em todos os povos, cidades e províncias, onde chegaram as ordens do rei, havia, entre os Judeus, uma alegria extraordinária, banquetes e festas, de tal sorte que muitos, dos outros povos e…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Ester 8#^3|Est 8,3]]: “Não contente com isto, ela lançou-se aos pés do rei, e com lágrimas suplicou-lhe que frustrasse o mau desígnio de Aman,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Ester 8#^5|Est 8,5]]: “e disse: Se assim apraz ao rei, se encontrei graça aos seus olhos, e não lhe parece ser injusto o meu pedido, suplico que,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Ester|Ester]] ([[Ester 8#^1|Est 8,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ester — narrativa da preservação do povo.
+
+A posição de Ester na corte e a ação de Mardoqueu enfrentam uma ameaça contra o povo judeu.
+
+**Chave de leitura:** Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ester|Estudo de Ester]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ester 8#^1|Est 8,1]] e [[Ester 8#^17|Est 8,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ester 8#^3|Est 8,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Ester|Ester]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -96,15 +96,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 30#^1|Ex 30,1]]:** “Farás também um altar de madeira de acácia para queimar os perfumes,”
+- **Centro — [[Êxodo 30#^20|Ex 30,20]]:** “quando tiverem de entrar no tabernáculo do testemunho, e quando tiverem de se aproximar do altar para obedecer os perfumes ao Senhor,”
+- **Fecho — [[Êxodo 30#^38|Ex 30,38]]:** “Todo o homem que fizer uma (composição) semelhante para gozar do seu cheiro, será eliminado do seio do seu povo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Êxodo 30#^15|Ex 30,15]]: “O rico não dará mais de meio siclo, e o pobre não dará menos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Êxodo 30#^1|Ex 30,1]]: “Farás também um altar de madeira de acácia para queimar os perfumes,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 30#^11|Ex 30,11]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Êxodo 30#^7|Ex 30,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 30#^1|Ex 30,1]] e [[Êxodo 30#^38|Ex 30,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 30#^15|Ex 30,15]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

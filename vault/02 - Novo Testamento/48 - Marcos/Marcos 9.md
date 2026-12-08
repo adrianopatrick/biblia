@@ -118,15 +118,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 9#^1|Mc 9,1]]:** “Seis dias depois, tomou Jesus consigo Pedro, Tiago e João, e conduziu-os sós, aparte, a um alto monte, e transfigurou-se diante deles.”
+- **Centro — [[Marcos 9#^25|Mc 9,25]]:** “Então, dando gritos e agitando-o com violência, saiu dele, e o menino ficou como morto, de sorte que muitos diziam: "Está morto."”
+- **Fecho — [[Marcos 9#^49|Mc 9,49]]:** “O sal é uma coisa boa, porém, se se tornar insípido, com que haveis de lhe dar o sabor? Tende sal em vós, e tende paz uns com os outros."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Marcos 9#^28|Mc 9,28]]: “Respondeu-lhes: "Esta casta de demônios não se pode expelir, senão mediante a oração e o jejum."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Marcos 9#^22|Mc 9,22]]: “Jesus disse-lhe: "Se podes... tudo é possível ao que crê."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Marcos 9#^21|Mc 9,21]]: “O demônio tem-no lançado muitas vezes no fogo e na água, para o matar; porém tu, se podes alguma coisa, vale-nos, tem…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Marcos 9#^8|Mc 9,8]]: “Ao descerem do monte, ordenou-lhes que a ninguém contassem o que tinham visto, senão quando o Filho do homem tivesse…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Marcos 9#^42|Mc 9,42]]: “Se a tua mão é para ti ocasião de queda, corta-a; melhor te é entrar na vida eterna manco, do que, tendo duas mãos, ir para…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 9#^1|Mc 9,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Marcos 9#^3|Mc 9,3]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Marcos 9#^3|Mc 9,3]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Marcos 9#^1|Mc 9,1]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Marcos 9#^29|Mc 9,29]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[Marcos 9#^32|Mc 9,32]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 9#^1|Mc 9,1]] e [[Marcos 9#^49|Mc 9,49]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Marcos 9#^28|Mc 9,28]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

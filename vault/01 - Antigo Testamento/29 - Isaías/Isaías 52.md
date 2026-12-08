@@ -50,15 +50,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 52#^1|Is 52,1]]:** “Levanta-te, ó Sião, levanta-te, reveste-te da tua fortaleza; reveste-te das tuas roupagens festivas, Jerusalém, cidade santa, porque não tornarão daqui em diante, a passar pelo meio de ti,…”
+- **Centro — [[Isaías 52#^8|Is 52,8]]:** “A voz das tuas sentinelas! Elas levantam a voz, juntamente cantam de alegria porque vêem com os seus próprios olhos como o Senhor volta a Sião.”
+- **Fecho — [[Isaías 52#^15|Is 52,15]]:** “assim o admirarão muitas nações, e diante dele os reis taparão a boca, porque verão o que nunca lhes tinha sido contado, observarão um prodígio inaudito.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Isaías 52#^4|Is 52,4]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Isaías 52#^1|Is 52,1]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Isaías 52#^1|Is 52,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/29 - Isaías/Isaías 51|Isaías 51]] — unidade anterior.
+- [[01 - Antigo Testamento/29 - Isaías/Isaías 53|Isaías 53]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 52#^1|Is 52,1]] e [[Isaías 52#^15|Is 52,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

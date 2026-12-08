@@ -98,15 +98,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A vida no Espírito e a esperança da criação.** A liberdade do Espírito, a filiação e a esperança atravessam a experiência de sofrimento. O gemido da criação amplia o horizonte da salvação, sem transformar a esperança em negação da dor presente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Romanos 8#^1|Rm 8,1]]:** “Não há, pois, agora nenhuma condenação para os que estão em Jesus Cristo.”
+- **Centro — [[Romanos 8#^20|Rm 8,20]]:** “De facto, o mundo foi sujeito à vaidade, não por seu querer, mas pelo daquele que o sujeitou com a esperança”
+- **Fecho — [[Romanos 8#^39|Rm 8,39]]:** “nem a altura, nem a profundidade, nem nenhuma outra criatura nos poderá separar do amor que Deus nos manifesta em Jesus Cristo Nosso Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Romanos 8#^22|Rm 8,22]]: “Porque sabemos que todas as criaturas gemem e estão como que com dores de parto até agora.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Romanos 8#^4|Rm 8,4]]: “para que a justiça prescrita pela lei fosse cumprida em nós, que não andamos segundo a carne, mas segundo o espírito.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Romanos 8#^35|Rm 8,35]]: “Quem nos separará, pois, do amor de Cristo? (Será) a tribulação? a angústia? a perseguição? a fome? a nudez? o perigo? a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Romanos 8#^13|Rm 8,13]]: “Efectivamente, se viverdes segundo a carne, morrereis (para a vida da graça), mas se, pelo espírito, fizerdes morrer as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Romanos 8#^11|Rm 8,11]]: “E, se o Espírito daquele que ressuscitou a Jesus dos mortos, habita em vós, ele, que ressuscitou a Jesus Cristo dos mortos,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Romanos 8#^1|Rm 8,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Romanos 8#^9|Rm 8,9]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gálatas 4#^6|Gl 4,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Coríntios 5#^17|2Cor 5,17]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Apocalipse 21#^4|Ap 21,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Romanos — carta apostólica.
+
+Paulo desenvolve a relação entre pecado, fé, graça, Israel e vida nova em Cristo.
+
+**Chave de leitura:** Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Romanos|Estudo de Romanos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Romanos 8#^1|Rm 8,1]] e [[Romanos 8#^39|Rm 8,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A vida no Espírito e a esperança da criação”, e quais exigem maior aprofundamento?
+- [ ] Em [[Romanos 8#^22|Rm 8,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

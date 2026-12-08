@@ -78,15 +78,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A primazia de Cristo e a reconciliação.** A apresentação de Cristo como imagem e primogênito associa criação e reconciliação. A primazia não o reduz a mais uma criatura; o texto afirma que tudo foi criado por meio dele e para ele.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Colossenses 1#^1|Cl 1,1]]:** “Paulo, Apóstolo de Jesus Cristo pela vontade de Deus, e Timóteo, seu irmão,”
+- **Centro — [[Colossenses 1#^15|Cl 1,15]]:** “Ele é a imagem do Deus invisível, o primogênito de toda a criatura,”
+- **Fecho — [[Colossenses 1#^29|Cl 1,29]]:** “É para isso que eu trabalho, combatendo segundo a força que ele me dá, a qual opera poderosamente em mim.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Colossenses 1#^16|Cl 1,16]]: “porque nele foram criadas todas as coisas nos céus e na terra, as visíveis e as invisíveis, os tronos, as dominações, os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Colossenses 1#^23|Cl 1,23]]: “se perseverardes fundados e firmes na fé, e inabaláveis na esperança que vos dá o Evangelho que ouvistes e que foi pregado a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Colossenses 1#^3|Cl 1,3]]: “Damos graças a Deus, Pai de Nosso Senhor Jesus Cristo, orando sempre por vós,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Colossenses 1#^4|Cl 1,4]]: “conhecedores da vossa fé em Jesus Cristo e da caridade que tendes para com todos os santos,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Colossenses 1#^4|Cl 1,4]]: “conhecedores da vossa fé em Jesus Cristo e da caridade que tendes para com todos os santos,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Colossenses 1#^1|Cl 1,1]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Colossenses 1#^1|Cl 1,1]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Colossenses 1#^1|Cl 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 1#^3|Jo 1,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 1#^3|Hb 1,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Coríntios 5#^18|2Cor 5,18]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Colossenses — carta apostólica.
+
+A primazia de Cristo fundamenta a firmeza da fé e a renovação das relações.
+
+**Chave de leitura:** Distinguir a apresentação de Cristo das práticas combatidas e das instruções comunitárias.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Colossenses|Estudo de Colossenses]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Colossenses 1#^1|Cl 1,1]] e [[Colossenses 1#^29|Cl 1,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A primazia de Cristo e a reconciliação”, e quais exigem maior aprofundamento?
+- [ ] Em [[Colossenses 1#^16|Cl 1,16]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a apresentação de Cristo das práticas combatidas e das instruções comunitárias. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

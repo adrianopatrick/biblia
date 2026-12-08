@@ -98,15 +98,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 13#^1|2Sm 13,1]]:** “Aconteceu, depois disto, que Amnon, filho de Davide, se enamorou de Tamar, Irmã de Absalão filho de Davide, a qual era duma rara beleza.”
+- **Centro — [[2 Samuel 13#^20|2Sm 13,20]]:** “Absalão, seu irmão, disse-lhe: Porventura teu irmão Amnon abusou de ti? Agora, porém, ó minha irmã, cala-te; ele é teu irmão; não se angustie o teu coração por isso. Ficou Tamar, desolada,…”
+- **Fecho — [[2 Samuel 13#^39|2Sm 13,39]]:** “E o rei Davide deixou de perseguir Absalão, porque já se tinha consolado da morte de Amnon.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Samuel 13#^17|2Sm 13,17]]: “antes, chamando um criado que o servia, disse-lhe: Deita-a fora daqui, e fecha a porta nas suas costas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[2 Samuel 13#^13|2Sm 13,13]]: “Eu não poderei sofrer o meu opróbrio, e tu passarás em Israel por um insensato; mais vale que fales ao rei (para me tomar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Samuel 13#^2|2Sm 13,2]]: “Apaixonou-se de tal modo por ela que, por causa do seu amor, caiu doente, pois sendo ela virgem, parecia-lhe difícil fazer…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[2 Samuel 13#^13|2Sm 13,13]]: “Eu não poderei sofrer o meu opróbrio, e tu passarás em Israel por um insensato; mais vale que fales ao rei (para me tomar…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 13#^1|2Sm 13,1]] e [[2 Samuel 13#^39|2Sm 13,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 13#^17|2Sm 13,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -112,15 +112,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 12#^1|Ne 12,1]]:** “Estes são os sacerdotes e os Levitas que voltaram com Zorobabel, filho de Salatiel, e com Josué: Saraias, Jeremias, Esdras,”
+- **Centro — [[Neemias 12#^24|Ne 12,24]]:** “Os chefes dos Levitas eram: Hesebias, Serebías e Josué, filho de Cedmiel, encarregados com seus irmãos, pelas suas classes, de louvarem e darem glória (a Deus), segundo o preceito de David,…”
+- **Fecho — [[Neemias 12#^46|Ne 12,46]]:** “Todo o Israel, no tempo de Zorobabel e no tempo de Neemias, dava aos cantores e aos porteiros as suas porções diárias; apresentava-se a oblação santa (dos dízimos) aos Levitas, e os Levitas…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Neemias 12#^42|Ne 12,42]]: “Naquele dia, ofereceram grandes sacrifícios e alegraram-se, porque Deus tinha dado ao povo um grande motivo de alegria.…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Neemias 12#^24|Ne 12,24]]: “Os chefes dos Levitas eram: Hesebias, Serebías e Josué, filho de Cedmiel, encarregados com seus irmãos, pelas suas classes,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Neemias 12#^46|Ne 12,46]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Neemias 12#^1|Ne 12,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Neemias 12#^24|Ne 12,24]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Neemias 12#^44|Ne 12,44]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Neemias 12#^1|Ne 12,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Neemias 12#^27|Ne 12,27]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 12#^1|Ne 12,1]] e [[Neemias 12#^46|Ne 12,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 12#^42|Ne 12,42]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Aarão|Aarão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

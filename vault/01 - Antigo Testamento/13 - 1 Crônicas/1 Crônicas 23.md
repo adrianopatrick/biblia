@@ -84,15 +84,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Crônicas 23#^1|1Cr 23,1]]:** “Achando-se, pois, Davide velho, cheio de dias, constituiu rei sobre Israel a seu filho Salomão.”
+- **Centro — [[1 Crônicas 23#^17|1Cr 23,17]]:** “O filho de Eliezer foi Roobia, o chefe. Eliezer não teve outros filhos, mas os filhos de Roobia multiplicaram-se muito.”
+- **Fecho — [[1 Crônicas 23#^32|1Cr 23,32]]:** “Deviam observar cuidadosamente as disposições que dizem respeito ao tabernáculo da reunião, ao culto do santuário e à obediência dos filhos de Aarão, seus irmãos, para exercerem as suas…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Crônicas 23#^29|1Cr 23,29]]: “Além disso tinham a intendência sobre os pães da proposição, sobre o sacrifício da flor de farinha, sobre os pães ázimos,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[1 Crônicas 23#^13|1Cr 23,13]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[1 Crônicas 23#^13|1Cr 23,13]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Crônicas 23#^1|1Cr 23,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Crônicas 23#^25|1Cr 23,25]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Crônicas — genealogias e narrativa teológica.
+
+Genealogias e a história de Davi apresentam a continuidade do povo e a preparação do culto do templo.
+
+**Chave de leitura:** Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Crônicas|Estudo de 1 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Crônicas 23#^1|1Cr 23,1]] e [[1 Crônicas 23#^32|1Cr 23,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Crônicas 23#^29|1Cr 23,29]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -70,15 +70,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judite 7#^1|Jt 7,1]]:** “No dia seguinte Holofernes mandou marchar as suas tropas contra Betúlia”
+- **Centro — [[Judite 7#^13|Jt 7,13]]:** “lhe disseram: Deus seja juiz entre nós e ti, porque tu nos trouxestes estes males, não querendo tratar a paz com os Assírios; por isso nos entregou Deus nas suas mãos.”
+- **Fecho — [[Judite 7#^25|Jt 7,25]]:** “Mas se, passados estes cinco dias, nos não vier socorro, faremos o que vós dissestes.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Judite 7#^4|Jt 7,4]]: “Os filhos de Israel, quando viram aquela multidão, lançaram-se por terra, cobrindo as suas cabeças de cinza, pedindo…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judite — narrativa de libertação.
+
+Judite assume o risco de intervir na crise de sua cidade, enquanto a narrativa destaca oração, coragem e libertação.
+
+**Chave de leitura:** Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Judite|Estudo de Judite]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judite 7#^1|Jt 7,1]] e [[Judite 7#^25|Jt 7,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judite 7#^4|Jt 7,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

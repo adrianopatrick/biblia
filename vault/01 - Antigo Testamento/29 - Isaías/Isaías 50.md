@@ -42,15 +42,64 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 50#^1|Is 50,1]]:** “Eis o que diz o Senhor: Onde está o libelo de repúdio de vossa mãe, pelo qual me divorciei dela? Ou quem é esse meu credor, a quem vos vendi? Por causa das vossas iniquidades fostes…”
+- **Centro — [[Isaías 50#^6|Is 50,6]]:** “Entreguei o meu dorso aos que me feriam, e a minha face aos que me arrancavam a barba; não desviei o meu rosto dos que me injuriavam e cuspiam.”
+- **Fecho — [[Isaías 50#^11|Is 50,11]]:** “Mas vós todos, que estais acendendo o fogo, que vos armais de setas abrasadas, caminhai nas chamas do vosso fogo, por entre as setas que inflamastes. Da minha mão é que vos virá isto:…”
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/29 - Isaías/Isaías 49|Isaías 49]] — unidade anterior.
+- [[01 - Antigo Testamento/29 - Isaías/Isaías 51|Isaías 51]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 50#^1|Is 50,1]] e [[Isaías 50#^11|Is 50,11]] se relacionam no desenvolvimento do capítulo?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

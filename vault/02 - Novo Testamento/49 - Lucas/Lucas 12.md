@@ -138,15 +138,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 12#^1|Lc 12,1]]:** “Tendo-se juntado à roda de Jesus milhares e milhares de pessoas, de sorte que se atropelavam uns aos outros, começou ele a dizer aos seus discípulos: "Guardai-vos do fermento dos fariseus,…”
+- **Centro — [[Lucas 12#^30|Lc 12,30]]:** “Porque são as nações deste mundo que buscam com excessivo cuidado todas estas coisas. Mas o vosso Pai sabe que tendes necessidade delas.”
+- **Fecho — [[Lucas 12#^59|Lc 12,59]]:** “Digo-te que não sairás de lá, enquanto não pagares até ao último ceitil."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Lucas 12#^45|Lc 12,45]]: “Porém, se aquele servo disser no seu coração: "O meu senhor tarda em vir; e começar a espancar os criados e as criadas, a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Lucas 12#^50|Lc 12,50]]: “Eu tenho de receber um baptismo; e quão grande é a minha ansiedade, até que ele se conclua!”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Lucas 12#^28|Lc 12,28]]: “Se, pois, a erva, que hoje está no campo, e amanhã se lança no forno. Deus a veste assim, quanto mais a vós, homens de pouca…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Lucas 12#^31|Lc 12,31]]: “Buscai, pois, em primeiro lugar, o reino de Deus e a sua justiça, e todas essas coisas vos serão dadas por acréscimo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Lucas 12#^10|Lc 12,10]]: “Todo o que falar contra o Filho do homem, ser-lhe-á dado perdão; mas àquele que blasfemar contra o Espírito Santo, não lhe…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 12#^1|Lc 12,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Lucas 12#^10|Lc 12,10]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Lucas 12#^27|Lc 12,27]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Lucas 12#^41|Lc 12,41]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 12#^1|Lc 12,1]] e [[Lucas 12#^59|Lc 12,59]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lucas 12#^45|Lc 12,45]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

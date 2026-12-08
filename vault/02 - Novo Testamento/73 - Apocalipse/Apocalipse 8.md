@@ -46,15 +46,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Apocalipse 8#^1|Ap 8,1]]:** “Tendo (o Cordeiro) aberto o sétimo selo, fez-se silêncio no céu, quase por meia hora.”
+- **Centro — [[Apocalipse 8#^7|Ap 8,7]]:** “O primeiro (anjo) tocou a trombeta, e houve granizo e fogo, de mistura com sangue, que foram atirados sobre a terra. Foi abrasada a terça parte da terra, foi queimada a terça parte das…”
+- **Fecho — [[Apocalipse 8#^13|Ap 8,13]]:** “E vi: Ouvi a voz de uma águia, que voava para o zênite, a qual dizia em alta voz: "Ai, aí, aí dos habitantes da terra, por causa dos restantes toques de trombeta, que os três anjos estão…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Apocalipse 8#^9|Ap 8,9]]: “e a terça parte das criaturas que viviam no mar morreu, e a terça parte das naus foi destruída.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Apocalipse 8#^3|Ap 8,3]]: “Depois veio outro anjo e parou, de pé, diante do altar, com um turíbulo de ouro; e foram-lhe dados muitos perfumes, a fim de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Apocalipse 8#^3|Ap 8,3]]: “Depois veio outro anjo e parou, de pé, diante do altar, com um turíbulo de ouro; e foram-lhe dados muitos perfumes, a fim de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Apocalipse 8#^8|Ap 8,8]]: “O segundo anjo tocou a trombeta, e foi lançado no mar como que um grande monte ardendo em fogo. Converteu-se em sangue a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Apocalipse — profecia em linguagem apocalíptica.
+
+Visões, cartas e liturgia celeste sustentam o testemunho de Cristo e a esperança na nova criação.
+
+**Chave de leitura:** Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Apocalipse|Estudo de Apocalipse]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Apocalipse 8#^1|Ap 8,1]] e [[Apocalipse 8#^13|Ap 8,13]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Apocalipse 8#^9|Ap 8,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -72,15 +72,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 3#^1|At 3,1]]:** “Pedro e João subiam (um dia) ao templo para a oração da hora nona.”
+- **Centro — [[Atos dos Apóstolos 3#^14|At 3,14]]:** “Negastes o Santo e o Justo, e pedistes o perdão para um homicida,”
+- **Fecho — [[Atos dos Apóstolos 3#^26|At 3,26]]:** “Foi primeiramente para vós que Deus suscitou o seu servo e o enviou para vos abençoar, a fim de que cada um se desvie da sua iniquidade."”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Atos dos Apóstolos 3#^25|At 3,25]]: “Vós sois os filhos dos profetas e da aliança que Deus estabeleceu com vossos pais, dizendo a Abraão: Na tua posteridade…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 3#^1|At 3,1]]: “Pedro e João subiam (um dia) ao templo para a oração da hora nona.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 3#^16|At 3,16]]: “Mediante a fé em seu nome, é que o seu mesmo nome deu firmeza a este que vós vedes e conheceis; e a fé que vem dele foi que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Atos dos Apóstolos 3#^19|At 3,19]]: “Arrependei-vos, pois, e convertei-vos, para que os vossos pecados sejam perdoados,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Atos dos Apóstolos 3#^14|At 3,14]]: “Negastes o Santo e o Justo, e pedistes o perdão para um homicida,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 3#^6|At 3,6]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Atos dos Apóstolos 3#^22|At 3,22]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Atos dos Apóstolos 3#^13|At 3,13]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Atos dos Apóstolos 3#^13|At 3,13]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Atos dos Apóstolos 3#^13|At 3,13]]); [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[Atos dos Apóstolos 3#^24|At 3,24]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Atos dos Apóstolos 3#^11|At 3,11]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Atos dos Apóstolos 3#^1|At 3,1]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[Atos dos Apóstolos 3#^6|At 3,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 3#^1|At 3,1]] e [[Atos dos Apóstolos 3#^26|At 3,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 3#^25|At 3,25]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

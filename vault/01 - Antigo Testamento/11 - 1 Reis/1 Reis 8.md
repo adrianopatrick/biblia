@@ -152,15 +152,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 8#^1|1Rs 8,1]]:** “Então todos os anciães de Israel com os príncipes das tribos e os chefes das famílias dos filhos de Israel, reuniram-se junto do rei Salomão em Jerusalém, para trasladarem a arca da aliança…”
+- **Centro — [[1 Reis 8#^34|1Rs 8,34]]:** “ouve-os do céu, perdoa o pecado do teu povo de Israel, e torna-os a levar à terra que deste a seus pais.”
+- **Fecho — [[1 Reis 8#^66|1Rs 8,66]]:** “Ao dia oitavo (desta última festa), despediu os povos, os quais abençoando o rei, voltaram para suas tendas, alegres, com o coração contente, por todos os bens que o Senhor tinha feito a…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Reis 8#^1|1Rs 8,1]]: “Então todos os anciães de Israel com os príncipes das tribos e os chefes das famílias dos filhos de Israel, reuniram-se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Reis 8#^22|1Rs 8,22]]: “Depois pôs-se Salomão diante do altar do Senhor, à vista do ajuntamento de Israel, estendeu as suas mãos para o céu”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Reis 8#^28|1Rs 8,28]]: “Todavia atende. Senhor Deus meu, à oração do teu servo e às suas súplicas; ouve o hino e a oração que o teu servo faz hoje…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[1 Reis 8#^33|1Rs 8,33]]: “Quando o teu povo de Israel fugir diante dos seus inimigos, (como castigo) por haver pecado contra ti, se, fazendo…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Reis 8#^32|1Rs 8,32]]: “tu o ouvirás do céu e farás Justiça a teus servos, condenando o ímpio, fazendo recair a sua perfídia sobre a sua cabeça, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[1 Reis 8#^9|1Rs 8,9]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Reis 8#^1|1Rs 8,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Reis 8#^9|1Rs 8,9]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Reis 8#^1|1Rs 8,1]]); [[04 - Lugares Bíblicos/Horeb|Horeb]] ([[1 Reis 8#^9|1Rs 8,9]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Reis 8#^1|1Rs 8,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 8#^1|1Rs 8,1]] e [[1 Reis 8#^66|1Rs 8,66]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Reis 8#^1|1Rs 8,1]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

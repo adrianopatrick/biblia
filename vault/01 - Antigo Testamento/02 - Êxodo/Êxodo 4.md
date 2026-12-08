@@ -82,15 +82,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 4#^1|Ex 4,1]]:** “Respondendo Moisés, disse: Não me darão crédito, nem ouvirão a minha voz, mas dirão: O Senhor não te apareceu.”
+- **Centro — [[Êxodo 4#^16|Ex 4,16]]:** “Ele falará por ti ao povo, e será a tua boca: tu, junto dele, farás as vezes de Deus”
+- **Fecho — [[Êxodo 4#^31|Ex 4,31]]:** “e o povo acreditou. Compreenderam que o Senhor visitava os filhos de Israel e que tinha visto a sua aflição, e, prostrados, o adoraram.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Êxodo 4#^20|Ex 4,20]]: “Tomou, pois, Moisés sua mulher e os seus filhos, pô-los sobre um jumento e voltou para o Egipto, levando na mão a vara de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Êxodo 4#^3|Ex 4,3]]: “O Senhor disse: Deita-a ao chão. Deitou-a, e ela converteu-se numa serpente, de sorte que Moisés fugiu.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Êxodo 4#^10|Ex 4,10]]: “Moisés disse: Perdoa, Senhor, eu não sou de palavra fácil desde ontem e desde ante-ontem, e, desde que falaste ao teu Servo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 4#^1|Ex 4,1]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Êxodo 4#^5|Ex 4,5]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Êxodo 4#^5|Ex 4,5]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Êxodo 4#^5|Ex 4,5]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Êxodo 4#^14|Ex 4,14]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 4#^18|Ex 4,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 4#^1|Ex 4,1]] e [[Êxodo 4#^31|Ex 4,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 4#^20|Ex 4,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

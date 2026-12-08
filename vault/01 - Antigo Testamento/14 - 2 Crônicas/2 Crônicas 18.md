@@ -88,15 +88,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 18#^1|2Cr 18,1]]:** “Foi Josafat muito rico e muito ilustre, e ligou-se, por laços de família, com Acab (visto o seu filho Jorão ter casado com Atalia, filha deste).”
+- **Centro — [[2 Crônicas 18#^18|2Cr 18,18]]:** “Miqueias prosseguiu: Ouvi a palavra do Senhor: Eu vi o Senhor sentado no seu trono e todo o exército do céu que o circundava à direita e à esquerda.”
+- **Fecho — [[2 Crônicas 18#^34|2Cr 18,34]]:** “Tornou-se tão violenta a batalha naquele dia que o rei de Israel ficou de pé no seu coche, até à tarde, em frente dos Sírios. Morreu ao pôr do sol.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[2 Crônicas 18#^2|2Cr 18,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/14 - 2 Crônicas/2 Crônicas 17|2 Crônicas 17]] — unidade anterior.
+- [[01 - Antigo Testamento/14 - 2 Crônicas/2 Crônicas 19|2 Crônicas 19]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 18#^1|2Cr 18,1]] e [[2 Crônicas 18#^34|2Cr 18,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Samaria|Samaria]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

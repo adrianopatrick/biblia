@@ -150,15 +150,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 26#^1|Nm 26,1]]:** “Depois que foi derramado sangue dos culpados, o Senhor disse a Moisés e ao sacerdote Eleázaro, filho de Aarão:”
+- **Centro — [[Números 26#^33|Nm 26,33]]:** “Hefer foi pai de Salfaad, que não teve filhos, mas somente filhas, cujos nomes são estes: Malala, Noa, Hegla, Melca e Tensa.”
+- **Fecho — [[Números 26#^65|Nm 26,65]]:** “porque o Senhor tinha predito que todos eles morreriam no deserto. Não ficou nenhum deles, excepto Caleb, filho de Jefone, e Josué, filho de Nun.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Números 26#^59|Nm 26,59]]: “o qual teve por mulher a Jocabed, filha de Levi, a qual lhe nasceu no Egito: esta teve de Amram, seu marido, os filhos Aarão…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 26#^1|Nm 26,1]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Números 26#^46|Nm 26,46]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Números 26#^1|Nm 26,1]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 26#^65|Nm 26,65]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[Números 26#^13|Nm 26,13]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 26#^59|Nm 26,59]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Números 26#^3|Nm 26,3]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Números 26#^64|Nm 26,64]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Números 26#^3|Nm 26,3]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 26#^1|Nm 26,1]] e [[Números 26#^65|Nm 26,65]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Números 26#^59|Nm 26,59]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

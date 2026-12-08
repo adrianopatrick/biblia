@@ -54,15 +54,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 34#^1|Is 34,1]]:** “Vinde cá, ó nações, e ouvi; povos, estai atentos; ouça a terra, e o que ela contém; o mundo, e tudo o que ele produz!”
+- **Centro — [[Isaías 34#^9|Is 34,9]]:** “Converter-se-á em pez as torrentes (da Idumeia), e o seu chão em enxofre; a sua terra tornar-se-á pez ardente,”
+- **Fecho — [[Isaías 34#^17|Is 34,17]]:** “Foi ele que lhes determinou a sua porção, foi a sua mão que lhes repartiu a terra com cordel; desde então para sempre a possuirão; de geração em geração habitarão nela.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Isaías 34#^6|Is 34,6]]: “A espada do Senhor está cheia de sangue, coberta de gordura, de sangue dos cordeiros e dos bodes, de gordura dos rins dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Isaías 34#^5|Is 34,5]]: “A minha espada se embriagou nos céus; eis que ela vai agora descarregar sobre a Idumeia, sobre um povo que eu destinei ao…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Sião|Sião]] ([[Isaías 34#^8|Is 34,8]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 34#^1|Is 34,1]] e [[Isaías 34#^17|Is 34,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 34#^6|Is 34,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Sião|Sião]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

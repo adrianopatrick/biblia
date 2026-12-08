@@ -134,15 +134,130 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 41#^1|Gn 41,1]]:** “Dois anos depois Faraó teve um sonho. Parecia-lhe que estava na margem do rio,”
+- **Centro — [[Gênesis 41#^29|Gn 41,29]]:** “virão sete anos de grande fertilidade por toda a terra do Egito,”
+- **Fecho — [[Gênesis 41#^57|Gn 41,57]]:** “De todas as partes vinham ao Egito, para comprar de comer porque a fome era grande em toda a terra.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Gênesis 41#^8|Gn 41,8]]: “de manhã, cheio de pavor, mandou chamar todos os adivinhos do Egito e todos os sábios; estando reunidos, contou-lhes o sonho…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Gênesis 41#^38|Gn 41,38]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 41#^9|Gn 41,9]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Gênesis 41#^8|Gn 41,8]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 41,1–16 — A oportunidade chega depois da espera
+
+Os sonhos de Faraó fazem o copeiro recordar José. A passagem da prisão à corte depende de uma ocasião que José não controlou. Diante do rei, ele recusa a pretensão de ser a origem da resposta. O reconhecimento de Deus não elimina sua participação concreta e responsável.
+
+### Gn 41,17–32 — Abundância e crise precisam ser lidas juntas
+
+A duplicação dos sonhos é interpretada como confirmação de um anúncio. Os anos de abundância não constituem uma situação definitiva. O relato ensina a olhar para além da impressão imediata de segurança, sem oferecer uma técnica moderna de previsão econômica ou climática.
+
+### Gn 41,33–49 — A interpretação se torna planejamento
+
+José propõe administração, recolhimento e reserva. A resposta à palavra recebida inclui organização material e escolha de responsáveis. A sabedoria não é apenas perceber o perigo, mas preparar meios para atravessá-lo. O poder concedido passa a envolver responsabilidade por muitas vidas.
+
+### Gn 41,50–57 — Uma nova casa no lugar da aflição
+
+Os nomes dos filhos expressam uma releitura de sua história e da fecundidade no estrangeiro. O “esquecimento” não significa apagamento moral do passado, pois o encontro com os irmãos ainda ocorrerá. A fome que alcança outros povos fará a história particular de José tornar-se condição de preservação mais ampla.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 40#^23|Gn 40,23]] — O esquecimento anterior dá peso à recordação do copeiro.
+- [[Daniel 2#^28|Dn 2,28]] — Comparação sobre revelação e limites da capacidade humana.
+- [[Atos dos Apóstolos 7#^10|At 7,10]] — O favor e a sabedoria de José na corte são retomados por Estêvão.
+- [[Provérbios 6#^6|Pr 6,6]] — Aproximação sapiencial sobre preparação e responsabilidade, sem identidade com o programa de José.
+- [[Gênesis 47#^20|Gn 47,20]] — A avaliação do governo precisa acompanhar também suas consequências posteriores.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Crisóstomo — A honra recebida no estrangeiro
+
+A *Homilia XVI sobre Atos* acompanha a passagem de José da rejeição pelos irmãos à posição de favor diante de Faraó, ao comentar At 7,9–10. O argumento deve ser lido no conjunto de sua reflexão sobre promessa e provação.
+
+Fonte: [Crisóstomo, Homilia XVI](https://www.newadvent.org/fathers/210116.htm). O registro central em [[Crisóstomo - José na Homilia XVI sobre Atos]] conserva a síntese; não se atribui à homilia uma avaliação de cada mecanismo econômico do capítulo.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A unidade combina sonho, interpretação, conselho e execução. Ela não separa capacidade de discernir e capacidade de administrar. A mudança de roupa, os sinais de autoridade e a formação de uma casa tornam visível a transformação de posição social.
+
+O êxito de José deve ser acompanhado até Gn 47, onde aparecem concentração de bens e dependência da população. Um personagem apresentado como instrumento de preservação não dispensa a análise das medidas narradas. O capítulo tampouco promete que todo injustiçado receberá um cargo de governo se esperar o bastante.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 41#^1|Gn 41,1]] e [[Gênesis 41#^57|Gn 41,57]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 41#^8|Gn 41,8]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Distinguir a interpretação dos sonhos e o conselho administrativo que a segue.
+- [ ] Examinar os sinais públicos da nova autoridade de José.
+- [ ] Ler os nomes dos filhos dentro da memória de aflição e fecundidade.
+- [ ] Acompanhar a administração até Gn 47 antes de formular um juízo de conjunto.
+- [ ] Separar uma história particular de uma promessa de ascensão social automática.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

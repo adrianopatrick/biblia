@@ -100,15 +100,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 19#^1|At 19,1]]:** “Ora aconteceu que, estando Apolo em Corinto, Paulo, depois de ter atravessado as províncias superiores (da Ásia), chegou a Éfeso, onde encontrou alguns discípulos.”
+- **Centro — [[Atos dos Apóstolos 19#^21|At 19,21]]:** “Concluídas estas coisas, Paulo concebeu o projecto de ir a Jerusalém, atravessando a Macedônia e a Acaia, dizendo: "Depois de ir lá, é necessário que veja também Roma."”
+- **Fecho — [[Atos dos Apóstolos 19#^40|At 19,40]]:** “Com efeito, até corremos risco de ser arguidos de sedição pelo que hoje se passou, não havendo nenhum motivo com que possamos justificar este ajuntamento tumultuoso." Tendo dito isto,…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Atos dos Apóstolos 19#^3|At 19,3]]: “Ele replicou: "Em que baptismo, pois, fostes baptizados?" Responderam: "No baptismo de João."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Atos dos Apóstolos 19#^26|At 19,26]]: “Ora vedes e ouvis dizer que não só em Éfeso, mas em quase toda a Ásia, este Paulo, com as suas persuasões seduziu e afastou…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 19#^2|At 19,2]]: “Disse-lhes: "Vós recebestes o Espírito Santo, quando abraçastes a fé? "Responderam-lhe: "Nem sequer ouvimos dizer que há…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Atos dos Apóstolos 19#^4|At 19,4]]: “Então disse Paulo: "João baptizou o povo com baptismo de penitência, dizendo que cressem naquele que havia de vir depois…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Atos dos Apóstolos 19#^1|At 19,1]]: “Ora aconteceu que, estando Apolo em Corinto, Paulo, depois de ter atravessado as províncias superiores (da Ásia), chegou a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 19#^4|At 19,4]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 19#^2|At 19,2]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 19#^1|At 19,1]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Atos dos Apóstolos 19#^22|At 19,22]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 19#^21|At 19,21]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[Atos dos Apóstolos 19#^21|At 19,21]]); [[04 - Lugares Bíblicos/Corinto|Corinto]] ([[Atos dos Apóstolos 19#^1|At 19,1]]); [[04 - Lugares Bíblicos/Éfeso|Éfeso]] ([[Atos dos Apóstolos 19#^1|At 19,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 19#^1|At 19,1]] e [[Atos dos Apóstolos 19#^40|At 19,40]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 19#^3|At 19,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

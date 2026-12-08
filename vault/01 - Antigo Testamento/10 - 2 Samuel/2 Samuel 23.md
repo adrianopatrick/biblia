@@ -98,15 +98,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 23#^1|2Sm 23,1]]:** “Estas são as últimas palavras de Davide: Oráculo de Davide, filho de Isaí, oráculo do homem posto nas alturas, do ungido do Deus de Jacob, do doce cantor de Israel.”
+- **Centro — [[2 Samuel 23#^20|2Sm 23,20]]:** “Banaias de Cabseel, filho de Jojada, que foi um homem valentíssimo, e de grandes feitos, matou os dois filhos de Ariel de Moab, e ele mesmo desceu e matou um leão no meio duma cisterna, em…”
+- **Fecho — [[2 Samuel 23#^39|2Sm 23,39]]:** “Urias Heteu. Ao todo trinta e sete.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Samuel 23#^5|2Sm 23,5]]: “A minha casa não era tal diante de Deus, que ele devesse fazer comigo uma aliança eterna, firme em tudo e imutável. Toda a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[2 Samuel 23#^1|2Sm 23,1]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[2 Samuel 23#^14|2Sm 23,14]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 23#^1|2Sm 23,1]] e [[2 Samuel 23#^39|2Sm 23,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 23#^5|2Sm 23,5]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

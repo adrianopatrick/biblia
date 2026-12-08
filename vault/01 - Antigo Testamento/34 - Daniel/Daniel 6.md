@@ -76,15 +76,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 6#^1|Dn 6,1]]:** “Aprouver a Dario estabelecer para o governo do reino cento e vinte sátrapas (ou governadores) repartidos por todo o reino.”
+- **Centro — [[Daniel 6#^15|Dn 6,15]]:** “Mas aqueles homens, voltando todos pressurosos ao rei disseram-lhe: Sabe, ó rei, que, segundo a lei dos Medos e dos Persas, é imutável todo o decreto que o rei passar.”
+- **Fecho — [[Daniel 6#^28|Dn 6,28]]:** “E Daniel prosperou sempre durante o reinado de Dario e o reinado de Ciro o Persa.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Daniel 6#^12|Dn 6,12]]: “Indo ter com o rei, falaram-lhe acerca do decreto dizendo: Ó rei, não ordenaste que, durante o espaço de trinta dias, todo o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Daniel 6#^11|Dn 6,11]]: “Então aqueles homens vieram todos e encontraram Daniel orando e fazendo súplicas ao seu Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Daniel 6#^23|Dn 6,23]]: “Então o rei ficou sobremaneira cheio de alegria e mandou que Daniel fosse tirado da cova. Daniel foi tirado da cova, e não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Daniel 6#^22|Dn 6,22]]: “O meu Deus enviou o seu anjo e fechou a boca aos leões, que não me fizeram mal algum, porque foi achada em mim justiça…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Daniel 6#^2|Dn 6,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Daniel 6#^10|Dn 6,10]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 6#^1|Dn 6,1]] e [[Daniel 6#^28|Dn 6,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Daniel 6#^12|Dn 6,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Daniel|Daniel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -130,15 +130,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 25#^1|Lv 25,1]]:** “O Senhor falou a Moisés no monte Sinai, dizendo:”
+- **Centro — [[Levítico 25#^28|Lv 25,28]]:** “Se não achar meio para dar o preço, ficará o comprador com o que comprou até ao ano do jubileu; então, neste ano, tudo o que se tiver vendido, voltará ao seu primeiro dono e antigo…”
+- **Fecho — [[Levítico 25#^55|Lv 25,55]]:** “Com efeito, os filhos de Israel são meus servos, que eu tirei da terra do Egipto. Eu sou o Senhor vosso Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Levítico 25#^35|Lv 25,35]]: “Se teu irmão se tornou pobre e cair em indigência, a teu lado, e tu o recolheres como estrangeiro e peregrino, e viver…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Levítico 25#^7|Lv 25,7]]: “tudo o que nascer servirá de alimento também aos teus animais e aos da terra.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Levítico 25#^25|Lv 25,25]]: “Se o teu irmão empobrecido vender a sua pequena propriedade, e o parente mais próximo quiser, pode remir o que o outro…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Levítico 25#^18|Lv 25,18]]: “Executai os meus preceitos, guardai as minhas ordens, cumpri-as, para que possais habitar na terra sem medo algum,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 25#^1|Lv 25,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Levítico 25#^38|Lv 25,38]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Levítico 25#^1|Lv 25,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 25#^1|Lv 25,1]] e [[Levítico 25#^55|Lv 25,55]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Levítico 25#^35|Lv 25,35]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

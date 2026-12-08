@@ -64,15 +64,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 10#^1|Dt 10,1]]:** “Naquele tempo o Senhor disse-me: Corta duas tábuas de pedra iguais às primeiras, e sobe a mim ao monte; faze também uma arca de madeira.”
+- **Centro — [[Deuteronômio 10#^12|Dt 10,12]]:** “E agora, ó Israel, que é o que o Senhor teu Deus pede de ti, senão que temas o Senhor teu Deus, andando nos seus caminhos, amando e servindo o Senhor teu Deus de todo o teu coração e de…”
+- **Fecho — [[Deuteronômio 10#^22|Dt 10,22]]:** “Em número de setenta pessoas, os teus pais desceram ao Egipto, e agora o Senhor teu Deus multiplicou-te como as estrelas de céu.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 10#^17|Dt 10,17]]: “porque o Senhor vosso Deus é o Deus dos deuses, o Senhor dos senhores, o Deus grande, poderoso, e terrível, que não faz…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Deuteronômio 10#^18|Dt 10,18]]: “Ele faz justiça ao órfão e à viúva, ama o peregrino e dá-lhe o sustento e vestuário.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Deuteronômio 10#^8|Dt 10,8]]: “Naquele tempo (o Senhor) separou a tribo de Levi, para levar a arca da aliança do Senhor, para estar na sua presença, para o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Deuteronômio 10#^18|Dt 10,18]]: “Ele faz justiça ao órfão e à viúva, ama o peregrino e dá-lhe o sustento e vestuário.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Deuteronômio 10#^15|Dt 10,15]]: “Não obstante isto, o Senhor uniu-se estreitamente a teus pais e amou-os, e escolheu a sua linhagem depois deles, isto é, a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Deuteronômio 10#^6|Dt 10,6]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 10#^19|Dt 10,19]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 10#^1|Dt 10,1]] e [[Deuteronômio 10#^22|Dt 10,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 10#^17|Dt 10,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Aarão|Aarão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

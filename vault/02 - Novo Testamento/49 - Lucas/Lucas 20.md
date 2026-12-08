@@ -114,15 +114,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 20#^1|Lc 20,1]]:** “Num daqueles dias, estando Jesus no templo ensinando o povo e anunciando a boa nova, juntaram-se os príncipes dos sacerdotes e os escribas com os de Jesus, anciães,”
+- **Centro — [[Lucas 20#^24|Lc 20,24]]:** “"Mostrai-me um dinheiro. De quem é a imagem e a inscrição que tem?" Responderam: "De César."”
+- **Fecho — [[Lucas 20#^47|Lc 20,47]]:** “que devoram as casas das viúvas, a pretexto de longas orações. Estes receberão uma condenação mais severa."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Lucas 20#^4|Lc 20,4]]: “O baptismo de João era do céu ou dos homens?"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Lucas 20#^30|Lc 20,30]]: “Casou também o segundo com a viúva, e morreu sem filhos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Lucas 20#^47|Lc 20,47]]: “que devoram as casas das viúvas, a pretexto de longas orações. Estes receberão uma condenação mais severa."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Lucas 20#^30|Lc 20,30]]: “Casou também o segundo com a viúva, e morreu sem filhos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Lucas 20#^27|Lc 20,27]]: “Aproximaram-se depois alguns saduceus, que negam a ressurreição, e fizeram-lhe a seguinte pergunta:”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 20#^1|Lc 20,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Lucas 20#^28|Lc 20,28]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Lucas 20#^37|Lc 20,37]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Lucas 20#^37|Lc 20,37]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Lucas 20#^37|Lc 20,37]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Lucas 20#^41|Lc 20,41]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 20#^1|Lc 20,1]] e [[Lucas 20#^47|Lc 20,47]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lucas 20#^4|Lc 20,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

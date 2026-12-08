@@ -70,15 +70,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Hebreus 13#^1|Hb 13,1]]:** “Permaneça entre vós a caridade fraterna.”
+- **Centro — [[Hebreus 13#^13|Hb 13,13]]:** “Saiamos, pois, a ele fora dos arraiais, (sigamos-lhes as pisadas), levando o seu opróbrio,”
+- **Fecho — [[Hebreus 13#^25|Hb 13,25]]:** “A graça seja com todos vós.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Hebreus 13#^4|Hb 13,4]]: “Seja por todos honrado o matrimônio, e o leito conjugal sem mácula, porque Deus julgará os impudicos e os adúlteros.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Hebreus 13#^11|Hb 13,11]]: “Os corpos daqueles animais, cujo sangue é levado pelo pontífice ao santuário, para expiação do pecado, são queimados fora…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Hebreus 13#^20|Hb 13,20]]: “O Deus da paz, que ressuscitou dentre os mortos, aquele que, pelo sangue da aliança eterna, se tornou o grande Pastor das…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Hebreus 13#^10|Hb 13,10]]: “Nós (os cristãos) temos um altar, do qual os (sacerdotes judeus) que servem ao tabernáculo não têm faculdade de comer.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Hebreus 13#^3|Hb 13,3]]: “Lembrai-vos dos que estão presos (por causa da fé), como se estivésseis presos juntamente com eles, e dos aflitos,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Hebreus 13#^8|Hb 13,8]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Hebreus 13#^2|Hb 13,2]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Hebreus 13#^23|Hb 13,23]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Hebreus 13#^12|Hb 13,12]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Hebreus — homilia e exortação.
+
+O sacerdócio e a entrega de Cristo fundamentam a nova aliança e o apelo à perseverança.
+
+**Chave de leitura:** Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Hebreus|Estudo de Hebreus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Hebreus 13#^1|Hb 13,1]] e [[Hebreus 13#^25|Hb 13,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Hebreus 13#^4|Hb 13,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

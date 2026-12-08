@@ -106,15 +106,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 20#^1|1Sm 20,1]]:** “Entretanto Davide fugiu de Naiot, que está em Rama, e, tendo ido, disse diante de Jónatas: Que fiz eu? Que iniquidade é a minha, que pecado é o meu contra teu pai, que procura a minha vida?”
+- **Centro — [[1 Samuel 20#^22|1Sm 20,22]]:** “Se eu disser ao criado: Olha que as setas estão para cá de ti; levanta-as tu então vem ter comigo, porque a paz está contigo e não há mal algum a temer. O Senhor vive! Todavia, se eu disser…”
+- **Fecho — [[1 Samuel 20#^43|1Sm 20,43]]:** “Davide levantou-se e partiu. Jónatas voltou para a cidade.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Samuel 20#^21|1Sm 20,21]]: “Mandarei também um criado e lhe direi: Vai e traze-me as setas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Samuel 20#^8|1Sm 20,8]]: “Usa, pois, de misericórdia com o teu servo, já que quiseste que eu, teu servo, fizesse contigo aliança (de amizade) no…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Samuel 20#^6|1Sm 20,6]]: “Se o teu pai, reparando, perguntar por mim, tu lhe responderás: Davide pediu-me permissão de ir com presteza a Belém, sua…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[1 Samuel 20#^8|1Sm 20,8]]: “Usa, pois, de misericórdia com o teu servo, já que quiseste que eu, teu servo, fizesse contigo aliança (de amizade) no…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[1 Samuel 20#^17|1Sm 20,17]]: “Jónatas fez a Davide este novo juramento, pelo amor que lhe tinha, porque o amava como a sua própria alma.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 20#^25|1Sm 20,25]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[1 Samuel 20#^6|1Sm 20,6]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 20#^1|1Sm 20,1]] e [[1 Samuel 20#^43|1Sm 20,43]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 20#^21|1Sm 20,21]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Saul|Saul]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

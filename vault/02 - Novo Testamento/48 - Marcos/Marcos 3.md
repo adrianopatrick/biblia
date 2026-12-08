@@ -90,15 +90,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 3#^1|Mc 3,1]]:** “Outra vez Jesus entrou na sinagoga, e encontrava-se lá um homem, que tinha uma das mãos seca.”
+- **Centro — [[Marcos 3#^18|Mc 3,18]]:** “André, Filipe, Bartolomeu, Mateus, Tomé, Tiago, filho de Alfeu, Tadeu, Simão o Cananeu”
+- **Fecho — [[Marcos 3#^35|Mc 3,35]]:** “Porque o que fizer a vontade de Deus, esse é meu irmão, minha irmã, e minha mãe."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Marcos 3#^29|Mc 3,29]]: “porém, o que blasfemar contra o Espírito Santo, jamais terá perdão; mas será réu de eterno pecado."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Marcos 3#^7|Mc 3,7]]: “Jesus retirou-se com os seus discípulos para a banda do mar, e seguiu-o uma grande multidão de povo da Galileia, da Judeia,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 3#^1|Mc 3,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Marcos 3#^29|Mc 3,29]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Marcos 3#^16|Mc 3,16]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Marcos 3#^8|Mc 3,8]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Marcos 3#^7|Mc 3,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 3#^1|Mc 3,1]] e [[Marcos 3#^35|Mc 3,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Marcos 3#^29|Mc 3,29]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -56,15 +56,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Malaquias 3#^1|Ml 3,1]]:** “Eis que mando o meu anjo, o qual preparará o caminho diante da minha face. E imediatamente virá ao seu templo o Senhor que vós buscai, o anjo do testamento que desejais. Ei-lo, aí vem, diz…”
+- **Centro — [[Malaquias 3#^10|Ml 3,10]]:** “Levai todos os vossos dízimos ao (meu) celeiro, para que haja alimento na minha casa! Desta maneira ponde-me à prova, diz o Senhor, (ver eis) se não vos abro as cataratas do céu e se não…”
+- **Fecho — [[Malaquias 3#^18|Ml 3,18]]:** “Mudareis então de parecer e vereis a diferença entre o justo e o ímpio, entre o que serve a Deus e o que não o serve.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Malaquias 3#^5|Ml 3,5]]: “Aproximar-me-ei de vós para exercer o juízo e serei uma testemunha pronta contra os feiticeiros, contra os adúlteros, contra…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Malaquias 3#^4|Ml 3,4]]: “E a oblação de Judá e de Jerusalém será agradável ao Senhor, como nos dias antigos, como nos anos de outrora.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Malaquias 3#^3|Ml 3,3]]: “Sentar-se-á para fundir e refinar a prata; (deste modo) purificará os filhos de Levi e os apurará como o ouro e como a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Malaquias 3#^14|Ml 3,14]]: “E dizeis: Que temos dito contra ti? — Tendes dito: É em vão que se serve a Deus; que ganhámos em guardar os seus preceitos e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Malaquias 3#^6|Ml 3,6]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Malaquias 3#^4|Ml 3,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Malaquias — diálogos proféticos.
+
+A crítica do culto infiel e das injustiças interpela sacerdotes e povo à fidelidade.
+
+**Chave de leitura:** Identificar as perguntas e respostas e os destinatários de cada denúncia.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Malaquias|Estudo de Malaquias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Malaquias 3#^1|Ml 3,1]] e [[Malaquias 3#^18|Ml 3,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Malaquias 3#^5|Ml 3,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar as perguntas e respostas e os destinatários de cada denúncia. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

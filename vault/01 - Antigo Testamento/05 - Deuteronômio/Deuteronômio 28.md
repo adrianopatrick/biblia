@@ -156,15 +156,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 28#^1|Dt 28,1]]:** “Se tu ouvires a voz do Senhor teu Deus, pondo em prática e observando todos os seus mandamentos, que hoje te prescrevo, o Senhor teu Deus te exaltará sobre todas as nações da terra.”
+- **Centro — [[Deuteronômio 28#^35|Dt 28,35]]:** “O Senhor te fira com a chaga maligna nos joelhos e nas pernas, e não possas ser curado: (depois) cubra-te dela desde a planta do pé até ao alto da cabeça.”
+- **Fecho — [[Deuteronômio 28#^68|Dt 28,68]]:** “O Senhor te reconduzirá em navios ao Egipto, pelo caminho do qual ele te tinha dito que não o veríeis mais. Lá sereis vendidos aos vossos inimigos como escravos, e escravas, e não haverá…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 28#^14|Dt 28,14]]: “e não te desvies deles nem para a direita nem para a esquerda, para seguires os deuses estranhos e servi-los.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Deuteronômio 28#^56|Dt 28,56]]: “A mulher, de entre vós, mais delicada e mais dada ao luxo, que nem sequer tentava pousar na terra a planta do pé, por causa…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Deuteronômio 28#^4|Dt 28,4]]: “Será bendito o fruto do teu ventre, o fruto da tua terra, o fruto dos teus animais, as crias de gado graúdo e de gado miúdo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Deuteronômio 28#^1|Dt 28,1]]: “Se tu ouvires a voz do Senhor teu Deus, pondo em prática e observando todos os seus mandamentos, que hoje te prescrevo, o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 28#^27|Dt 28,27]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 28#^1|Dt 28,1]] e [[Deuteronômio 28#^68|Dt 28,68]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 28#^14|Dt 28,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

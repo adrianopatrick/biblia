@@ -54,15 +54,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Apocalipse 7#^1|Ap 7,1]]:** “Depois disto vi quatro anjos que estavam de pé sobre os quatro ângulos da terra, detendo os quatro ventos da terra, para que não soprassem sobre a terra, nem sobre o mar, nem sobre árvore…”
+- **Centro — [[Apocalipse 7#^9|Ap 7,9]]:** “Depois disto, vi aparecer uma grande multidão, que ninguém podia contar, de todas as nações, tribos, povos e línguas, que estavam em pé diante do trono e diante do Cordeiro, revestidos de…”
+- **Fecho — [[Apocalipse 7#^17|Ap 7,17]]:** “porque o Cordeiro, que está no meio do trono, os apascentará e levará às fontes das águas da vida; e Deus enxugará toda a lágrima dos seus olhos."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Apocalipse 7#^11|Ap 7,11]]: “Todos os anjos estavam de pé, em volta do trono, dos anciães e dos quatro animais, e prostraram-se sobre os seus rostos,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Apocalipse 7#^12|Ap 7,12]]: “dizendo: "Amen! Bênção, glória, sabedoria, acção de graças, honra, poder e fortaleza, ao nosso Deus, pelos séculos dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Apocalipse — profecia em linguagem apocalíptica.
+
+Visões, cartas e liturgia celeste sustentam o testemunho de Cristo e a esperança na nova criação.
+
+**Chave de leitura:** Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Apocalipse|Estudo de Apocalipse]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Apocalipse 7#^1|Ap 7,1]] e [[Apocalipse 7#^17|Ap 7,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Apocalipse 7#^11|Ap 7,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

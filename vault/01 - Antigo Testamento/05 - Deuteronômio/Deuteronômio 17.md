@@ -60,15 +60,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 17#^1|Dt 17,1]]:** “Não imolarás ao Senhor teu Deus um cordeiro ou um boi, que tenha qualquer mancha ou defeito, porque isto é uma abominação para o Senhor teu Deus.”
+- **Centro — [[Deuteronômio 17#^11|Dt 17,11]]:** “segundo a sua Iei; seguirás o seu parecer, sem declinares nem para a direita nem para a esquerda.”
+- **Fecho — [[Deuteronômio 17#^20|Dt 17,20]]:** “Não se eleve o seu coração de soberba sobre seus irmãos, não decline nem para a direita nem para a esquerda, para assim reinar muito tempo sobre Israel, ele e os seus filhos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 17#^3|Dt 17,3]]: “indo servir a deuses estranhos e adorá-los, ao sol, ou à lua, ou a toda a milícia do céu, o que eu não mandei,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Deuteronômio 17#^2|Dt 17,2]]: “Quando se encontrar junto de ti, dentro duma das tuas cidades, que o Senhor teu Deus te dará, um homem ou uma mulher, que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 17#^16|Dt 17,16]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 17#^1|Dt 17,1]] e [[Deuteronômio 17#^20|Dt 17,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 17#^3|Dt 17,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

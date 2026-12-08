@@ -76,15 +76,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A confissão e o caminho da cruz.** A confissão de Pedro é seguida pelo anúncio da paixão e pela correção de sua resistência. O capítulo mantém juntas a missão confiada e a necessidade de aprender o caminho de Jesus.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 16#^1|Mt 16,1]]:** “Foram ter com ele os fariseus e os saduceus, e, para o tentarem, pediram-lhe que lhes mostrasse algum prodígio do céu.”
+- **Centro — [[Mateus 16#^15|Mt 16,15]]:** “Jesus disse-lhes: "E vós quem dizeis que eu sou?"”
+- **Fecho — [[Mateus 16#^28|Mt 16,28]]:** “Em verdade vos digo que entre aqueles que estão aqui presentes, há alguns que não morrerão, antes que vejam vir o Filho do homem com o seu reino."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Mateus 16#^14|Mt 16,14]]: “Eles responderam: "Uns dizem que é João Baptista, outros que é Elias, outros que é Jeremias ou algum dos profetas."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Mateus 16#^8|Mt 16,8]]: “Conhecendo Jesus isto, disse: "Homens de pouca fé, porque estais considerando convosco, pelo motivo de não terdes pão?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Mateus 16#^25|Mt 16,25]]: “Porque o que quiser salvar a sua vida perdê-la-á; e o que perder a sua vida por amor de mim, achá-la-á.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Mateus 16#^21|Mt 16,21]]: “Desde então começou Jesus a manifestar a seus discípulos que devia ir a Jerusalém, padecer muitas coisas dos anciãos, dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 16#^5|Mt 16,5]]: “Os seus discípulos, tendo passado à outra margem do lago, tinham-se esquecido de levar pão.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 16#^6|Mt 16,6]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Mateus 16#^14|Mt 16,14]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Mateus 16#^14|Mt 16,14]]); [[03 - Personagens Bíblicos/Jonas|Jonas]] ([[Mateus 16#^4|Mt 16,4]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Mateus 16#^16|Mt 16,16]]); [[03 - Personagens Bíblicos/João Batista|João Batista]] ([[Mateus 16#^14|Mt 16,14]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Mateus 16#^21|Mt 16,21]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Marcos 8#^29|Mc 8,29]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 9#^20|Lc 9,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 21#^15|Jo 21,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 16#^1|Mt 16,1]] e [[Mateus 16#^28|Mt 16,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A confissão e o caminho da cruz”, e quais exigem maior aprofundamento?
+- [ ] Em [[Mateus 16#^14|Mt 16,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

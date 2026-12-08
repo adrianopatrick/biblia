@@ -54,15 +54,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 5#^1|Ez 5,1]]:** “Tu, filho de homem, toma uma espada (lâmina) afiada, toma-a como navalha de barbeiro e passa-a por cima da tua cabeça e da tua barba; em seguida toma uma balança e divide em (três) partes…”
+- **Centro — [[Ezequiel 5#^9|Ez 5,9]]:** “Farei contra ti o que nunca fiz e que nunca mais farei, por causa de todas as tuas abominações.”
+- **Fecho — [[Ezequiel 5#^17|Ez 5,17]]:** “quando enviar contra vós a fome e as mais cruéis feras até vos privarem de filhos; quando a peste e o sangue passarem por meio de ti (ó povo infiel), quando fizer vir a espada sobre ti. Sou…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Ezequiel 5#^11|Ez 5,11]]: “Portanto, (juro) por minha vida, diz o Senhor Deus, que, assim como violaste o meu santuário com todas as tuas infâmias e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Ezequiel 5#^6|Ez 5,6]]: “Ela, com perversidade, revoltou-se contra os meus decretos, mais que as gentes, contra os meus preceitos ainda mais que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Ezequiel 5#^5|Ez 5,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 5#^1|Ez 5,1]] e [[Ezequiel 5#^17|Ez 5,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 5#^11|Ez 5,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

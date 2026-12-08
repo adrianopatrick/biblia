@@ -74,15 +74,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 14#^1|At 14,1]]:** “Aconteceu em Icónio que, segundo o seu proceder habitual, entraram juntos na sinagoga dos Judeus e falaram de tal modo que muitos Judeus e Gregos abraçaram a fé.”
+- **Centro — [[Atos dos Apóstolos 14#^14|At 14,14]]:** “Mas os Apóstolos Barnabé e Paulo, ao terem conhecimento disto, rasgando as suas túnicas, precipitaram-se para o meio do povo, clamando:”
+- **Fecho — [[Atos dos Apóstolos 14#^27|At 14,27]]:** “Tendo chegado e reunido a Igreja, contaram tudo o que Deus havia feito com eles e como tinha aberto a porta da fé aos gentios. Depois detiveram-se com os discípulos não pouco tempo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Atos dos Apóstolos 14#^11|At 14,11]]: “A multidão ao ver o que Paulo fizera, levantou a voz, dizendo em língua licaónica: "Estes são deuses que baixaram até nós em…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Atos dos Apóstolos 14#^13|At 14,13]]: “Além disso, o sacerdote de Zeus, que estava à entrada da cidade, trazendo para diante das portas touros com grinaldas,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 14#^23|At 14,23]]: “Por fim, tendo constituído para cada Igreja presbíteros, depois de terem feito oração e jejuado, encomendaram-nos ao Senhor,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 14#^1|At 14,1]]: “Aconteceu em Icónio que, segundo o seu proceder habitual, entraram juntos na sinagoga dos Judeus e falaram de tal modo que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Atos dos Apóstolos 14#^3|At 14,3]]: “Por isso demoraram-se ali muito tempo, trabalhando cheios de coragem e de confiança no Senhor, que confirmava a palavra da…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 14#^9|At 14,9]]); [[03 - Personagens Bíblicos/Barnabé|Barnabé]] ([[Atos dos Apóstolos 14#^12|At 14,12]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[Atos dos Apóstolos 14#^19|At 14,19]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 14#^1|At 14,1]] e [[Atos dos Apóstolos 14#^27|At 14,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 14#^11|At 14,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Paulo|Paulo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

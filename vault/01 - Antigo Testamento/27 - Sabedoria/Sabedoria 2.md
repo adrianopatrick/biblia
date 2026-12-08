@@ -70,15 +70,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O justo e a violência dos ímpios.** O raciocínio dos adversários explica a hostilidade contra o justo. A voz deles não representa o ensinamento final do livro: o contraste denuncia uma visão da vida que procura justificar a violência.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sabedoria 2#^1|Sb 2,1]]:** “Dizem, com efeito, (os ímpios) no desvairamento dos pensamentos: O tempo da nossa vida é curto e cheio de tédio, não há remédio quando chega a morte, e também não se conhece ninguém que…”
+- **Centro — [[Sabedoria 2#^13|Sb 2,13]]:** “Ele afirma que tem a ciência de Deus, chama-se a si filho do Senhor.”
+- **Fecho — [[Sabedoria 2#^25|Sb 2,25]]:** “prová-la-ão os que lhe pertencem.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Sabedoria 2#^23|Sb 2,23]]: “Com efeito Deus criou o homem para a imortalidade, fê-lo à imagem da sua própria natureza.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Sabedoria 2#^10|Sb 2,10]]: “Oprimamos o justo que é pobre, não poupemos a viúva, nem respeitemos as cãs do velho, carregado de anos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sabedoria 2#^6|Sb 2,6]]: “Vinde, pois, e gozemos dos bens presentes, apressemo-nos a gozar das criaturas com o ardor da juventude.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Sabedoria 2#^10|Sb 2,10]]: “Oprimamos o justo que é pobre, não poupemos a viúva, nem respeitemos as cãs do velho, carregado de anos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 27#^43|Mt 27,43]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Salmos 21#^9|Sl 21,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Pedro 2#^22|1Pd 2,22]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sabedoria — discurso sapiencial.
+
+Justiça, destino dos justos, busca da sabedoria e releitura do êxodo são articulados como instrução de vida.
+
+**Chave de leitura:** Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Sabedoria|Estudo de Sabedoria]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sabedoria 2#^1|Sb 2,1]] e [[Sabedoria 2#^25|Sb 2,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O justo e a violência dos ímpios”, e quais exigem maior aprofundamento?
+- [ ] Em [[Sabedoria 2#^23|Sb 2,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

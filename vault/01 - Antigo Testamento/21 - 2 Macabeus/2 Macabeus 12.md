@@ -112,15 +112,84 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Memória dos mortos e esperança.** O relato da oração e da oferta pelos mortos está ligado à esperança da ressurreição. Convém ler o episódio completo antes de relacioná-lo ao desenvolvimento posterior da doutrina católica sobre purificação após a morte.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 12#^1|2Mc 12,1]]:** “Concluído este tratado, voltou Lisias para o rei, e os Judeus ocupavam-se em cultivar as terras.”
+- **Centro — [[2 Macabeus 12#^24|2Mc 12,24]]:** “O mesmo Timóteo caiu nas mãos de Dositeu e de Sosípatro, aos quais pediu com grandes instâncias que o deixassem ir com vida, porque tinha feito prisioneiros muitos pais e muitos irmãos dos…”
+- **Fecho — [[2 Macabeus 12#^46|2Mc 12,46]]:** “Santo e salutar pensamento este de orar pelos mortos. Eis porque ofereceu um sacrifício expiatório pelos defuntos, para que fossem livres dos seus pecados.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Macabeus 12#^40|2Mc 12,40]]: “Ora encontraram, debaixo das túnicas dos mortos, objectos consagrados aos ídolos de Jâmaia, que a lei proíbe aos Judeus.…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[2 Macabeus 12#^1|2Mc 12,1]]: “Concluído este tratado, voltou Lisias para o rei, e os Judeus ocupavam-se em cultivar as terras.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Macabeus 12#^43|2Mc 12,43]]: “Tendo feito uma colecta, mandou dois mil dracmas de prata a Jerusalém, para se oferecer um sacrifício pelo pecado. Obra bela…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Macabeus 12#^42|2Mc 12,42]]: “Em seguida, postos em oração, suplicaram (ao Senhor) que se esquecesse do pecado cometido. Ao mesmo tempo o fortíssimo Judas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[2 Macabeus 12#^12|2Mc 12,12]]: “Judas, crendo que eles efectivamente lhe podiam ser úteis em muitas coisas, prometeu-lhes a paz. Concluído o tratado, os…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Josué|Josué]] ([[2 Macabeus 12#^15|2Mc 12,15]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[2 Macabeus 12#^2|2Mc 12,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 12#^9|2Mc 12,9]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[2 Macabeus 12#^15|2Mc 12,15]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 15#^20|1Cor 15,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Romanos 14#^8|Rm 14,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 12#^1|2Mc 12,1]] e [[2 Macabeus 12#^46|2Mc 12,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Memória dos mortos e esperança”, e quais exigem maior aprofundamento?
+- [ ] Em [[2 Macabeus 12#^40|2Mc 12,40]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Josué|Josué]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

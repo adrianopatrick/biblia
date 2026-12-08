@@ -76,15 +76,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 25#^1|2Cr 25,1]]:** “Amasias tinha vinte e cinco anos, quando começou a reinar, e reinou vinte e nove anos em Jerusalém. Sua mãe chamava-se Joaden, de Jerusalém.”
+- **Centro — [[2 Crônicas 25#^15|2Cr 25,15]]:** “Irritado o Senhor contra Amasias, enviou-lhe um profeta, que lhe disse: Por que adoraste tu deuses que não livraram o seu povo das tuas mãos?”
+- **Fecho — [[2 Crônicas 25#^28|2Cr 25,28]]:** “Trazendo-o sobre cavalos, enterraram-no com os seus maiores na cidade de David.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Crônicas 25#^14|2Cr 25,14]]: “Amasias, depois da matança dos Idumeus, trouxe os deuses dos filhos de Seir, fez deles os seus próprios deuses: adorava-os e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Crônicas 25#^4|2Cr 25,4]]: “mas não mandou matar os filhos deles, conformando-se com o que está escrito no livro da lei de Moisés, onde o Senhor pôs…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Crônicas 25#^4|2Cr 25,4]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Crônicas 25#^28|2Cr 25,28]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 25#^1|2Cr 25,1]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[2 Crônicas 25#^13|2Cr 25,13]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 25#^1|2Cr 25,1]] e [[2 Crônicas 25#^28|2Cr 25,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 25#^14|2Cr 25,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

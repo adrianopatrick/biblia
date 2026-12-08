@@ -92,15 +92,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 16#^1|Ex 16,1]]:** “Partiram de Elim, e toda a multidão dos filhos de Israel foi para o deserto de Sin, o qual está entre Elim e o Sinai, no décimo quinto dia do segundo mês. depois que tinham saído da terra…”
+- **Centro — [[Êxodo 16#^19|Ex 16,19]]:** “Moisés disse-lhes: Ninguém deixe dele até (amanhã) de manhã.”
+- **Fecho — [[Êxodo 16#^36|Ex 16,36]]:** “O gomor é a décima parte do efi.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Êxodo 16#^28|Ex 16,28]]: “O Senhor disse a Moisés: Até quando recusareis guardar os meus mandamentos e a minha lei?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 16#^2|Ex 16,2]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Êxodo 16#^2|Ex 16,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 16#^1|Ex 16,1]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Êxodo 16#^1|Ex 16,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 16#^1|Ex 16,1]] e [[Êxodo 16#^36|Ex 16,36]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 16#^28|Ex 16,28]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -86,15 +86,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Provérbios 30#^1|Pr 30,1]]:** “Palavras de Agur, filho de Jake, de Massa. Visão, que expôs um homem, com quem Deus está, e que, tendo sido confortado pela assistência de Deus que reside nele, disse:”
+- **Centro — [[Provérbios 30#^17|Pr 30,17]]:** “Quanto aos olhos do que escarnece de seu pai, e despreza a mãe que o deu à luz, arranquem-nos os corvos que andam à borda das torrentes, e comam-nos os filhos da águia.”
+- **Fecho — [[Provérbios 30#^33|Pr 30,33]]:** “Quem aperta muito o úbere para tirar leite, faz sair dele um suco espesso; quem se assoa violentamente, tira sangue; assim aquele que excita a ira produz discórdias.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Provérbios 30#^23|Pr 30,23]]: “uma mulher sem pretendentes, se encontra marido, e uma escrava que ficou a herdeira da sua senhora.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Provérbios 30#^14|Pr 30,14]]: “Há uma casta de gente que, em lugar de dentes, tem espadas, cujas maxilas são facas, para devorar os desvalidos da terra, os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Provérbios 30#^30|Pr 30,30]]: “O leão, o mais forte dos animais, que, de nada que encontra, tem receio;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Provérbios 30#^2|Pr 30,2]]: “Eu sou o mais insensato dos homens, e a sabedoria dos homens não está em mim.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Provérbios — coleção de provérbios e instruções.
+
+A formação para uma vida justa reúne instruções, ditos breves e contrastes entre sabedoria e insensatez.
+
+**Chave de leitura:** Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Provérbios|Estudo de Provérbios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Provérbios 30#^1|Pr 30,1]] e [[Provérbios 30#^33|Pr 30,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Provérbios 30#^23|Pr 30,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

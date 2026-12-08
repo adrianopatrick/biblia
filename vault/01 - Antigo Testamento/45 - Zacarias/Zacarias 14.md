@@ -62,15 +62,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Zacarias 14#^1|Zc 14,1]]:** “Eis que está a chegar um dia do Senhor, em que os teus despojos serão divididos, no meio de ti.”
+- **Centro — [[Zacarias 14#^11|Zc 14,11]]:** “Será habitada e não tornará mais a ser ferida de anátema; Jerusalém será habitada com segurança.”
+- **Fecho — [[Zacarias 14#^21|Zc 14,21]]:** “Todas as caldeiras que houver em Jerusalém e em Judá serão consagradas ao Senhor dos exércitos; virão todos os sacrificadores e se servirão delas para nelas cozerem (as carnes consagradas);…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Zacarias 14#^15|Zc 14,15]]: “Os cavalos, os machos, os camelos, os asnos e todos os animais que se acharem naqueles arraiais, sofrerão a mesma ruína.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Zacarias 14#^20|Zc 14,20]]: “Naquele dia se verá (escrito) nas campainhas dos cavalos: Consagrado ao Senhor. As marmitas na casa do Senhor serão como…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Zacarias 14#^13|Zc 14,13]]: “Naquele dia haverá grande pânico entre eles excitado pelo Senhor; cada um pegará na mão do seu próximo, levantarão a mão uns…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Zacarias 14#^1|Zc 14,1]]: “Eis que está a chegar um dia do Senhor, em que os teus despojos serão divididos, no meio de ti.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Zacarias 14#^18|Zc 14,18]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Zacarias 14#^2|Zc 14,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Zacarias — visões e oráculos proféticos.
+
+Visões de restauração, liderança e esperança acompanham a reconstrução da comunidade.
+
+**Chave de leitura:** Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Zacarias|Estudo de Zacarias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Zacarias 14#^1|Zc 14,1]] e [[Zacarias 14#^21|Zc 14,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Zacarias 14#^15|Zc 14,15]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

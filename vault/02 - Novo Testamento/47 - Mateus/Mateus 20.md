@@ -88,15 +88,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 20#^1|Mt 20,1]]:** “O reino dos céus é semelhante a um pai de família que, ao romper da manhã, saiu a contratar operários para sua vinha.”
+- **Centro — [[Mateus 20#^18|Mt 20,18]]:** “"Eis que subimos para Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes e aos escribas, e o condenarão à morte,”
+- **Fecho — [[Mateus 20#^34|Mt 20,34]]:** “Jesus, compadecido, tocou-lhes os olhos, e no mesmo instante recuperaram a vista e o seguiram.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Mateus 20#^13|Mt 20,13]]: “Porém, ele, respondendo a um deles, disse: Amigo, eu não te faço injustiça. Não ajustaste tu comigo um dinheiro?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Mateus 20#^19|Mt 20,19]]: “e o entregarão aos gentios para ser escarnecido, açoutado e crucificado, e ao terceiro dia ressuscitará."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 20#^17|Mt 20,17]]: “Subindo Jesus a Jerusalém, tomou de parte os doze discípulos, e disse-lhes pelo caminho:”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Mateus 20#^1|Mt 20,1]]: “O reino dos céus é semelhante a um pai de família que, ao romper da manhã, saiu a contratar operários para sua vinha.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 20#^17|Mt 20,17]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Mateus 20#^30|Mt 20,30]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Mateus 20#^17|Mt 20,17]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Mateus 20#^29|Mt 20,29]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[João 11#^25|Jo 11,25]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 20#^1|Mt 20,1]] e [[Mateus 20#^34|Mt 20,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 20#^13|Mt 20,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Justiça|Justiça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

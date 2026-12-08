@@ -82,15 +82,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gálatas 4#^1|Gl 4,1]]:** “Insisto: enquanto o herdeiro é menino, em nada difere de um servo, ainda que seja senhor de tudo,”
+- **Centro — [[Gálatas 4#^16|Gl 4,16]]:** “Tornei-me eu logo vosso inimigo, porque vos disse a verdade?”
+- **Fecho — [[Gálatas 4#^31|Gl 4,31]]:** “Por isso, irmãos, não somos filhos da escrava, mas da livre.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Gálatas 4#^8|Gl 4,8]]: “Outrora, realmente, não conhecendo a Deus, servíeis aqueles que por natureza não são deuses.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Gálatas 4#^27|Gl 4,27]]: “Porque está escrito: Alegra-te, ó estéril, que não dás à luz, exulta e clama de alegria, tu que não estás de parto; porque…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Gálatas 4#^9|Gl 4,9]]: “Porém, agora, tendo vós conhecido a Deus, ou antes, sendo conhecidos dele, como voltais novamente aos rudimentos fracos e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Gálatas 4#^13|Gl 4,13]]: “Sabeis que da primeira vez vos preguei o Evangelho estando muito doente. E este corpo, que era uma prova para vós,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Gálatas 4#^14|Gl 4,14]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Gálatas 4#^10|Gl 4,10]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gálatas 4#^22|Gl 4,22]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gálatas 4#^28|Gl 4,28]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Gálatas 4#^26|Gl 4,26]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Gálatas 4#^25|Gl 4,25]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Gálatas 4#^24|Gl 4,24]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Gálatas — carta apostólica.
+
+A liberdade em Cristo e o dom do Espírito são defendidos diante da exigência de impor a Lei aos gentios.
+
+**Chave de leitura:** Distinguir a crítica à imposição da circuncisão de uma rejeição da vida moral ou do povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Gálatas|Estudo de Gálatas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gálatas 4#^1|Gl 4,1]] e [[Gálatas 4#^31|Gl 4,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gálatas 4#^8|Gl 4,8]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a crítica à imposição da circuncisão de uma rejeição da vida moral ou do povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

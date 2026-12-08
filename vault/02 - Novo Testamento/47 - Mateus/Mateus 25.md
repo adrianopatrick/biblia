@@ -112,15 +112,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 25#^1|Mt 25,1]]:** “Então será semelhante o reino dos céus a dez virgens, que, tomando as suas lâmpadas, saíram ao encontro do esposo.”
+- **Centro — [[Mateus 25#^24|Mt 25,24]]:** “Apresentando-se também o que tinha recebido um só talento, disse: Senhor, sei que és um homem austero, que colhes onde não semeaste, e recolhes onde não espalhaste.”
+- **Fecho — [[Mateus 25#^46|Mt 25,46]]:** “E esses irão para o suplício eterno; e os justos para a vida eterna."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Mateus 25#^34|Mt 25,34]]: “Então o Rei dirá aos que estiverem à sua direita: Vinde, benditos de meu Pai, possuí o reino que vos está preparado desde a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Mateus 25#^1|Mt 25,1]]: “Então será semelhante o reino dos céus a dez virgens, que, tomando as suas lâmpadas, saíram ao encontro do esposo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Mateus 25#^46|Mt 25,46]]: “E esses irão para o suplício eterno; e os justos para a vida eterna."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Mateus 25#^1|Mt 25,1]]: “Então será semelhante o reino dos céus a dez virgens, que, tomando as suas lâmpadas, saíram ao encontro do esposo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[1 Tessalonicenses 4#^16|1Ts 4,16]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+- [[2 Pedro 3#^13|2Pd 3,13]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 25#^1|Mt 25,1]] e [[Mateus 25#^46|Mt 25,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 25#^34|Mt 25,34]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -52,15 +52,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sabedoria 1#^1|Sb 1,1]]:** “Amai a justiça, vós os que governais a terra. Que os vossos pensamentos sobre o Senhor sejam bons, e buscai-o com simplicidade de coração,”
+- **Centro — [[Sabedoria 1#^9|Sb 1,9]]:** “O ímpio será interrogado sobre o seus próprios pensamentos, e o som das suas palavras chegará aos ouvidos de Deus, para castigo das suas iniquidades.”
+- **Fecho — [[Sabedoria 1#^16|Sb 1,16]]:** “Os ímpios, porém, chamam a morte com as suas obras e palavras; julgando-a amiga, consomem-se de desejos por ela, fazem com ela aliança, e são, de facto, dignos de lhe pertencer.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Sabedoria 1#^14|Sb 1,14]]: “Porquanto ele criou todas as coisas para a existência, e fez saudáveis todas as criaturas do mundo; não há nelas nenhum…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sabedoria 1#^14|Sb 1,14]]: “Porquanto ele criou todas as coisas para a existência, e fez saudáveis todas as criaturas do mundo; não há nelas nenhum…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Sabedoria 1#^16|Sb 1,16]]: “Os ímpios, porém, chamam a morte com as suas obras e palavras; julgando-a amiga, consomem-se de desejos por ela, fazem com…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Sabedoria 1#^1|Sb 1,1]]: “Amai a justiça, vós os que governais a terra. Que os vossos pensamentos sobre o Senhor sejam bons, e buscai-o com…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Sabedoria 1#^1|Sb 1,1]]: “Amai a justiça, vós os que governais a terra. Que os vossos pensamentos sobre o Senhor sejam bons, e buscai-o com…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Sabedoria 1#^5|Sb 1,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sabedoria — discurso sapiencial.
+
+Justiça, destino dos justos, busca da sabedoria e releitura do êxodo são articulados como instrução de vida.
+
+**Chave de leitura:** Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Sabedoria|Estudo de Sabedoria]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sabedoria 1#^1|Sb 1,1]] e [[Sabedoria 1#^16|Sb 1,16]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Sabedoria 1#^14|Sb 1,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

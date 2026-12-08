@@ -70,15 +70,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 28#^1|1Sm 28,1]]:** “Sucedeu naquele tempo que os Filisteus juntaram as suas tropas, a fim de se prepararem para a guerra contra Israel Aquis disse então a Davide: Tem por certo que hás-de vir comigo à…”
+- **Centro — [[1 Samuel 28#^13|1Sm 28,13]]:** “O rei disse-lhe: Não temas; que viste tu? A mulher disse a Saul: Vejo um deus que sobe da terra.”
+- **Fecho — [[1 Samuel 28#^25|1Sm 28,25]]:** “e pôs tudo diante de Saul e dos servos. Eles, tendo comido, levantaram-se e caminharam toda aquela noite.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 28#^3|1Sm 28,3]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 28#^3|1Sm 28,3]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/09 - 1 Samuel/1 Samuel 27|1 Samuel 27]] — unidade anterior.
+- [[01 - Antigo Testamento/09 - 1 Samuel/1 Samuel 29|1 Samuel 29]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 28#^1|1Sm 28,1]] e [[1 Samuel 28#^25|1Sm 28,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

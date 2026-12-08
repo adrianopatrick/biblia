@@ -94,15 +94,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 13#^1|Mc 13,1]]:** “Quando saía do templo, disse-lhe um dos seus discípulos: "Olha, Mestre, que pedras e que construções!"”
+- **Centro — [[Marcos 13#^19|Mc 13,19]]:** “Porque, naqueles dias, haverá tribulações, quais não houve desde o princípio do mundo, que Deus criou, até agora, nem mais haverá.”
+- **Fecho — [[Marcos 13#^37|Mc 13,37]]:** “O que eu, pois, digo a vós, o digo a todos: Vigiai!"”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Marcos 13#^19|Mc 13,19]]: “Porque, naqueles dias, haverá tribulações, quais não houve desde o princípio do mundo, que Deus criou, até agora, nem mais…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Marcos 13#^1|Mc 13,1]]: “Quando saía do templo, disse-lhe um dos seus discípulos: "Olha, Mestre, que pedras e que construções!"”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 13#^2|Mc 13,2]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Marcos 13#^11|Mc 13,11]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Marcos 13#^3|Mc 13,3]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 13#^1|Mc 13,1]] e [[Marcos 13#^37|Mc 13,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Marcos 13#^19|Mc 13,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

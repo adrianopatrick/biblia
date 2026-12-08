@@ -50,15 +50,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ester 3#^1|Est 3,1]]:** “Depois destes acontecimentos, o rei Assuero exaltou Aman, filho de Amadati, que era da linhagem de Agag, e pôs o seu assento sobre todos os grandes que o cercavam.”
+- **Centro — [[Ester 3#^8|Est 3,8]]:** “Então Aman disse ao rei Assuero: Há um povo disperso por todas as províncias do teu reino, que vive separado de todos os outros, que pratica novas leis e cerimônias, e que, além disso,…”
+- **Fecho — [[Ester 3#^15|Est 3,15]]:** “Os correios, que tinham sido enviados, apressavam-se a cumprir a ordem do rei. Logo se afixou em Susa o edito, enquanto o rei e Aman celebravam um banquete, e todos os Judeus, que havia na…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Ester 3#^2|Est 3,2]]: “Todos os servos do rei, que estavam à porta do palácio dobravam os joelhos, prostravam-se diante de Aman, porque assim lhes…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ester — narrativa da preservação do povo.
+
+A posição de Ester na corte e a ação de Mardoqueu enfrentam uma ameaça contra o povo judeu.
+
+**Chave de leitura:** Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ester|Estudo de Ester]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ester 3#^1|Est 3,1]] e [[Ester 3#^15|Est 3,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ester 3#^2|Est 3,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

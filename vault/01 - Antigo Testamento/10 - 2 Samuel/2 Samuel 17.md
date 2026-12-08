@@ -78,15 +78,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 17#^1|2Sm 17,1]]:** “Disse pois Aquitofel a Absalão: Farei para mim escolha de doze mil homens, e sairei a perseguir Davide esta noite.”
+- **Centro — [[2 Samuel 17#^15|2Sm 17,15]]:** “Chusai disse aos pontífices Sadoc e Abiatar: Deste e deste modo aconselhou Aquitofel a Absalão e aos anciães de Israel, e eu aconselhei assim e assim.”
+- **Fecho — [[2 Samuel 17#^29|2Sm 17,29]]:** “mel, manteiga, ovelhas e novilhos gordos; deram (tudo isto) a Davide e ao povo que estava com ele, para que comessem, persuadidos de que o povo estaria quebrantado de fome e de sede no…”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Samuel 17#^20|2Sm 17,20]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[2 Samuel 17#^22|2Sm 17,22]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/10 - 2 Samuel/2 Samuel 16|2 Samuel 16]] — unidade anterior.
+- [[01 - Antigo Testamento/10 - 2 Samuel/2 Samuel 18|2 Samuel 18]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 17#^1|2Sm 17,1]] e [[2 Samuel 17#^29|2Sm 17,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

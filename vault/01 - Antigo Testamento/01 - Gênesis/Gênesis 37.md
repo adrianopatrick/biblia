@@ -94,15 +94,131 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A família dividida.** A preferência familiar e a hostilidade dos irmãos conduzem à venda de José. O capítulo abre uma longa narrativa cujo sentido de preservação e reconciliação só se torna claro no desenvolvimento posterior.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 37#^1|Gn 37,1]]:** “Habitou, pois Jacob na terra de Canaan, na qual seu pai tinha vivido como peregrino”
+- **Centro — [[Gênesis 37#^19|Gn 37,19]]:** “Diziam entre si: Eis ai vem o sonhador;”
+- **Fecho — [[Gênesis 37#^37|Gn 37,37]]:** “os Madianitas venderam José no Egito a Putifar, eunuco de Faraó, general dos exércitos.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 37#^1|Gn 37,1]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 37#^2|Gn 37,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Gênesis 37#^25|Gn 37,25]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 37,1–11 — Preferência, sonhos e inveja
+
+A distinção concedida a José é percebida pelos irmãos e produz hostilidade. Os sonhos intensificam o conflito; sua realização futura não significa que o narrador aprove toda maneira de relatá-los. A casa repete o problema das preferências que já dividira a geração de Esaú e Jacó.
+
+### Gn 37,12–22 — Um enviado que se torna alvo
+
+José procura os irmãos por ordem do pai. Ao vê-lo, eles reduzem sua identidade ao “sonhador” e planejam matá-lo. Rúben intervém para evitar o sangue, mas seu plano não se transforma de imediato numa proteção efetiva. A diferença entre intenção de resgatar e ação realmente capaz de proteger é importante.
+
+### Gn 37,23–30 — A vida convertida em mercadoria
+
+A retirada da túnica e o lançamento na cisterna despojam José da distinção e da liberdade. A proposta de venda evita um homicídio imediato, mas continua sendo uma grave injustiça. Não se deve apresentar a escravização como solução moralmente boa só porque a narrativa mostrará uma preservação posterior.
+
+### Gn 37,31–37 — O pai é enganado por um objeto reconhecível
+
+A túnica com sangue induz Jacó a concluir a morte do filho. Roupa, identificação e engano retomam motivos de Gn 27. O luto do pai passa a ser sustentado pelo silêncio dos filhos. O capítulo termina no Egito, abrindo uma longa história em que o mal praticado será reconhecido sem se tornar bom.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 45#^5|Gn 45,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 50#^20|Gn 50,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 7#^9|At 7,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 27#^15|Gn 27,15]] — A roupa já havia participado de um engano dentro da família.
+- [[Atos dos Apóstolos 7#^9|At 7,9]] — Estêvão retoma a inveja dos patriarcas e a venda de José.
+- [[Gênesis 42#^21|Gn 42,21]] — Os irmãos recordarão a aflição que recusaram escutar.
+- [[Gênesis 45#^5|Gn 45,5]] — José relerá a chegada ao Egito no horizonte da preservação da vida.
+- [[Gênesis 50#^20|Gn 50,20]] — A distinção entre intenção humana má e bem realizado por Deus impede justificar a venda.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Crisóstomo — O rejeitado se torna instrumento de preservação
+
+Na *Homilia XVI sobre Atos*, ao comentar At 7,9–13, João Crisóstomo aproxima a rejeição de José da rejeição de Cristo e acompanha o benefício recebido depois pelos próprios irmãos. A síntese está registrada em [[Crisóstomo - José na Homilia XVI sobre Atos]], com os limites dessa tipologia.
+
+Fonte: [Homilia XVI sobre Atos](https://www.newadvent.org/fathers/210116.htm). A correspondência é uma leitura patrística identificada; não significa que cada ato de José represente diretamente uma ação de Jesus.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O capítulo abre a narrativa de José e de seus irmãos. A trama se organiza por informação desigual: os irmãos sabem da venda; o pai vê um objeto e conclui a morte; José é retirado da casa. O leitor acompanha os diversos níveis e percebe o peso do silêncio.
+
+As designações dos comerciantes e as intervenções de Rúben e Judá suscitam perguntas de composição, mas não se reescreve a fonte para criar uma única versão hipotética. Nesta edição, o capítulo possui 37 versículos. A avaliação da escravização deve preservar a dignidade da pessoa, sem confundir êxito posterior e legitimidade dos meios empregados.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 37#^1|Gn 37,1]] e [[Gênesis 37#^37|Gn 37,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A família dividida”, e quais exigem maior aprofundamento?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Comparar as preferências de Isaac e Rebeca com a de Jacó por José.
+- [ ] Distinguir a intervenção de Rúben da proposta de Judá e avaliar o que cada uma efetivamente preserva.
+- [ ] Relacionar o engano da túnica à história anterior de Jacó.
+- [ ] Ler Gn 50,20 antes de explicar a venda como providência.
+- [ ] Examinar a tipologia de Crisóstomo sem transformar todos os personagens numa alegoria rígida.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

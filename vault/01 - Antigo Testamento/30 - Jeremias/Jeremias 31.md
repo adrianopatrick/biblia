@@ -100,15 +100,84 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A esperança da nova aliança.** A restauração do povo culmina no anúncio de uma aliança ligada ao coração e ao perdão. A referência à nova aliança é retomada em Hebreus e nos relatos da ceia.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 31#^1|Jr 31,1]]:** “Naquele tempo, diz o Senhor, eu serei o Deus de todas as famílias de Israel, e elas serão o meu povo.”
+- **Centro — [[Jeremias 31#^21|Jr 31,21]]:** “Levanta colunas (indicadoras) ergue sinais para ti, presta atenção ao caminho em que andaste; volta, virgem de Israel, volta a essas tuas cidades.”
+- **Fecho — [[Jeremias 31#^40|Jr 31,40]]:** “Todo o vale dos cadáveres e da cinza, todos os campos dos mortos, até à torrente do Cedron e até ao ângulo da Porta dos Cavalos, que está no oriente, tudo isso será consagrado ao Senhor, e…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Jeremias 31#^22|Jr 31,22]]: “Até quando andarás vagabunda, filha infiel? Porque o Senhor criou (ou fez) uma coisa nova sobre a terra: Uma mulher cercará…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Jeremias 31#^27|Jr 31,27]]: “Eis vêm dias, diz o Senhor, em que semearei a casa de Israel e a casa de Judá de semente de homens e de semente de animais.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Jeremias 31#^31|Jr 31,31]]: “Estão a chegar os dias, diz o Senhor, em que farei nova aliança com a casa de Israel e com a casa de Judá,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Jeremias 31#^19|Jr 31,19]]: “Sim, depois de me perverter, fiz penitência; depois que compreendi, bati sobre a minha coxa (em sinal de dor). Estou confuso…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Jeremias 31#^23|Jr 31,23]]: “Assim fala o Senhor dos exércitos, o Deus de Israel: Ainda dirão estas palavras na terra de Judá e nas suas cidades, quando…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Jeremias 31#^7|Jr 31,7]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 31#^31|Jr 31,31]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 31#^32|Jr 31,32]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Jeremias 31#^5|Jr 31,5]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Jeremias 31#^6|Jr 31,6]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Hebreus 8#^8|Hb 8,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 10#^16|Hb 10,16]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 22#^20|Lc 22,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 31#^1|Jr 31,1]] e [[Jeremias 31#^40|Jr 31,40]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A esperança da nova aliança”, e quais exigem maior aprofundamento?
+- [ ] Em [[Jeremias 31#^22|Jr 31,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

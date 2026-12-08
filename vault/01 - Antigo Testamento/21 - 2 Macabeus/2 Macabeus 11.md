@@ -96,15 +96,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 11#^1|2Mc 11,1]]:** “Muito pouco tempo depois, Lísias, tutor do rei, seu parente e regente do reino, sentindo muito pesar pelo que tinha acontecido,”
+- **Centro — [[2 Macabeus 11#^20|2Mc 11,20]]:** “Pelo que toca a centos pormenores, dei explicações tanto aos que vós me enviastes, como aos que vos envio, para tratarem oralmente convosco.”
+- **Fecho — [[2 Macabeus 11#^38|2Mc 11,38]]:** “Saúde. Ano cento e quarenta e oito, aos quinze dias do mês de Xantico.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Macabeus 11#^23|2Mc 11,23]]: “Tendo sido o rei nosso pai trasladado para entre os deuses, e desejando nós que os que estão no nosso reino vivam em paz e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[2 Macabeus 11#^9|2Mc 11,9]]: “Então bem-disseram todos ao mesmo tempo ao Senhor misericordioso e encheram-se de coragem, prontos a pelejar, não só com os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Macabeus 11#^10|2Mc 11,10]]: “Marchavam em ordem de batalha, com este auxiliar vindo do céu, por misericórdia do Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[2 Macabeus 11#^13|2Mc 11,13]]: “Mas como ele não era insensato, considerando consigo mesmo a perda que tinha tido e reconhecendo que os Hebreus eram…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 11#^5|2Mc 11,5]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[2 Macabeus 11#^36|2Mc 11,36]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 11#^1|2Mc 11,1]] e [[2 Macabeus 11#^38|2Mc 11,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 11#^23|2Mc 11,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -68,15 +68,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 19#^1|1Sm 19,1]]:** “Saul falou a Jónatas, seu filho, e a todos os seus servos, para que matassem Davide, mas Jónatas, filho de Saul, amava extremosamente Davide.”
+- **Centro — [[1 Samuel 19#^13|1Sm 19,13]]:** “Em seguida Micol tomou uma estátua, deitou-a em cima da cama, pôs-lhe ao redor da cabeça uma pele de cabra com o pêlo, e cobriu-a com a roupa.”
+- **Fecho — [[1 Samuel 19#^24|1Sm 19,24]]:** “(Chegando lá) despojou-se também ele das suas vestes, e profetizou com os outros diante de Samuel, e esteve nú, por terra, aquele dia e aquela noite. Daqui tomou origem o provérbio: Também…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[1 Samuel 19#^11|1Sm 19,11]]: “Mandou, pois, Saul os seus guardas a casa de Davide para lho terem seguro e para ser morto pela manhã. Porém Davide foi…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 19#^18|1Sm 19,18]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 19#^1|1Sm 19,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[1 Samuel 19#^9|1Sm 19,9]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 19#^1|1Sm 19,1]] e [[1 Samuel 19#^24|1Sm 19,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 19#^11|1Sm 19,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

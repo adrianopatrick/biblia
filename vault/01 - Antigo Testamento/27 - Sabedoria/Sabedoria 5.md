@@ -68,15 +68,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sabedoria 5#^1|Sb 5,1]]:** “Então o justo se levantará com grande afouteza, em presença daqueles que o atribularam, e que desprezaram os seus trabalhos.”
+- **Centro — [[Sabedoria 5#^13|Sb 5,13]]:** “Assim também nós, apenas nascidos, deixámos de ser e nenhum traço de virtude podemos mostrar: fomos consumidos na nossa malícia.”
+- **Fecho — [[Sabedoria 5#^24|Sb 5,24]]:** “O sopro da Omnipotência se levantará contra eles, e como um redemoinho os espalhará; assim a iniquidade reduzirá a um deserto toda a terra, e a malícia deitará abaixo os tronos dos…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sabedoria 5#^18|Sb 5,18]]: “Tomará o seu zelo como armadura, e armará (também) as criaturas para se vingar dos seus inimigos,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Sabedoria 5#^6|Sb 5,6]]: “Logo nós nos extraviámos do caminho da verdade; a luz da justiça não raiou para nós, e o sol não nasceu para nós.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sabedoria — discurso sapiencial.
+
+Justiça, destino dos justos, busca da sabedoria e releitura do êxodo são articulados como instrução de vida.
+
+**Chave de leitura:** Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Sabedoria|Estudo de Sabedoria]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sabedoria 5#^1|Sb 5,1]] e [[Sabedoria 5#^24|Sb 5,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Sabedoria 5#^18|Sb 5,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

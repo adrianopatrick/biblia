@@ -64,15 +64,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Baruc 1#^1|Br 1,1]]:** “Eis as palavras do livro que escreveu Baruch, filho de Nérias. filho de Maasias, filho de Sedecias. filho de Sedei, filho de Helcias, em Babilónia,”
+- **Centro — [[Baruc 1#^12|Br 1,12]]:** “Que o Senhor alumie os nossos olhos, a fim de que vivamos debaixo da sombra de Nabucodonosor. rei de Babilônia, e debaixo da sombra de Baltasar, seu filho, os sirvamos muitos dias e achemos…”
+- **Fecho — [[Baruc 1#^22|Br 1,22]]:** “cada um de nós andou segundo o sentido e a inclinação do seu coração corrompido, a servir deuses estranhos, a praticar más obras diante dos olhos do Senhor nosso Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Baruc 1#^22|Br 1,22]]: “cada um de nós andou segundo o sentido e a inclinação do seu coração corrompido, a servir deuses estranhos, a praticar más…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Baruc 1#^10|Br 1,10]]: “E disseram: Aí mandamos dinheiro; comprai com ele vítimas, para os holocaustos e sacrifícios de expiação, e incenso;…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Baruc 1#^15|Br 1,15]]: “Direis: Ao Senhor nosso Deus pertence a justiça, mas a nós a confusão do rosto, a nós, homens de Judá e habitantes de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Baruc 1#^12|Br 1,12]]: “Que o Senhor alumie os nossos olhos, a fim de que vivamos debaixo da sombra de Nabucodonosor. rei de Babilônia, e debaixo da…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Baruc 1#^18|Br 1,18]]: “não lhe quisemos estar sujeitos, não ouvimos a voz do Senhor nosso Deus, para andarmos segundo os preceitos que nos deu.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Baruc 1#^20|Br 1,20]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Baruc 1#^19|Br 1,19]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Baruc 1#^2|Br 1,2]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Baruc 1#^1|Br 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Baruc — confissão, instrução e consolação.
+
+A confissão comunitária, o apelo à sabedoria e a esperança de Jerusalém orientam a comunidade em crise.
+
+**Chave de leitura:** Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Baruc|Estudo de Baruc]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Baruc 1#^1|Br 1,1]] e [[Baruc 1#^22|Br 1,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Baruc 1#^22|Br 1,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

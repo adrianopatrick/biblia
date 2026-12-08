@@ -66,15 +66,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 21#^1|Dt 21,1]]:** “Quando na terra, que o Senhor teu Deus te há-de dar, for encontrado o cadáver dum homem (que foi) morto, e se ignorar (quem é) o réu do homicídio,”
+- **Centro — [[Deuteronômio 21#^12|Dt 21,12]]:** “conduzi-la-ás a tua casa, ela rapará os cabelos, cortará as unhas,”
+- **Fecho — [[Deuteronômio 21#^23|Dt 21,23]]:** “o seu cadáver não ficará no lenho, mas será sepultado no mesmo dia, porque é maldito de Deus aquele que está pendente do lenho, e tu, de nenhuma sorte, contaminarás a terra que o Senhor teu…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Deuteronômio 21#^11|Dt 21,11]]: “e vires entre o número dos prisioneiros uma mulher formosa, e enamorado dela, a quiseres ter por esposa”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 21#^1|Dt 21,1]] e [[Deuteronômio 21#^23|Dt 21,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 21#^11|Dt 21,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -82,15 +82,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 28#^1|At 28,1]]:** “Estando fora de perigo, reconhecemos então que a ilha se chamava Malta. Os indígenas trataram-nos com muita humanidade.”
+- **Centro — [[Atos dos Apóstolos 28#^16|At 28,16]]:** “Chegados a Roma, foi permitido a Paulo que ficasse onde quisesse, com um soldado a guardá-lo.”
+- **Fecho — [[Atos dos Apóstolos 28#^31|At 28,31]]:** “pregando o reino de Deus e ensinando o que diz respeito ao Senhor Jesus Cristo, com toda a liberdade, sem proibição.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 28#^8|At 28,8]]: “Ora encontrava-se então no leito, doente de febre e de disenteria, o pai de Públio. Paulo foi vê-lo, e, tendo feito oração e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Atos dos Apóstolos 28#^4|At 28,4]]: “Vendo os indígenas a víbora pendente da sua mão, diziam uns para os outros: "Certamente este homem é algum assassino,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Atos dos Apóstolos 28#^23|At 28,23]]: “Tendo-lhe fixado o dia, foram muitos ter com ele à casa onde estava hospedado, aos quais expunha (a doutrina sobre) o reino…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 28#^23|At 28,23]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 28#^25|At 28,25]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Atos dos Apóstolos 28#^23|At 28,23]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Atos dos Apóstolos 28#^25|At 28,25]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 28#^3|At 28,3]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[Atos dos Apóstolos 28#^14|At 28,14]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+- [[Mateus 13#^44|Mt 13,44]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 28#^1|At 28,1]] e [[Atos dos Apóstolos 28#^31|At 28,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 28#^8|At 28,8]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

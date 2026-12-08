@@ -90,15 +90,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Provérbios 23#^1|Pr 23,1]]:** “Quando te assentares a comer com um grande, considera com atenção o que está diante de ti,”
+- **Centro — [[Provérbios 23#^18|Pr 23,18]]:** “porque certamente terás um futuro (feliz) e não será frustrada a tua expectação.”
+- **Fecho — [[Provérbios 23#^35|Pr 23,35]]:** “E dirás: Espancaram-me, mas não me doeu; bateram-me mas não senti. Quando despertarei eu? Quero buscar mais vinho para beber.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Provérbios 23#^10|Pr 23,10]]: “Não toques nos limites antigos, e não entres no campo dos órfãos;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Provérbios 23#^10|Pr 23,10]]: “Não toques nos limites antigos, e não entres no campo dos órfãos;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Provérbios 23#^9|Pr 23,9]]: “Não fales aos ouvidos dos insensatos, porque eles desprezarão a sabedoria das tuas palavras.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Provérbios — coleção de provérbios e instruções.
+
+A formação para uma vida justa reúne instruções, ditos breves e contrastes entre sabedoria e insensatez.
+
+**Chave de leitura:** Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Provérbios|Estudo de Provérbios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Provérbios 23#^1|Pr 23,1]] e [[Provérbios 23#^35|Pr 23,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Provérbios 23#^10|Pr 23,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Um provérbio expressa sabedoria prática; não o tratar como promessa mecânica sobre todo caso individual. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

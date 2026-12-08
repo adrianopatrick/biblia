@@ -86,15 +86,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 18#^1|2Sm 18,1]]:** “Davide, tendo feito resenha da sua gente, nomeou sobre ela chefes de milhar e chefes de centena.”
+- **Centro — [[2 Samuel 18#^17|2Sm 18,17]]:** “Tomaram Absalão, lançaram-no numa grande cova no bosque, e arremessaram sobre ele um grandíssimo montão de pedras. Todos os Israelitas fugiram para as suas tendas.”
+- **Fecho — [[2 Samuel 18#^33|2Sm 18,33]]:** “Então o rei, cheio de tristeza subiu ao quarto, que estava por cima da porta, e pôs-se a chorar. E, andando, dizia assim: Meu filho Absalão! Absalão, filho meu! Quem me dera ter morrido por…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Samuel 18#^19|2Sm 18,19]]: “Aquimaas, filho de Sadoc, disse: Deixa-me correr a levar ao rei a boa notícia de que o Senhor lhe fez justiça (libertando-o)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Samuel 18#^25|2Sm 18,25]]: “e gritou para advertir o rei. O rei respondeu: Se vem só, traz alguma boa nova. Entretanto, apressando-se ele e estando já…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 18#^1|2Sm 18,1]] e [[2 Samuel 18#^33|2Sm 18,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 18#^19|2Sm 18,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Justiça|Justiça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

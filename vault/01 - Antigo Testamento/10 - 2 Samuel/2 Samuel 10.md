@@ -58,15 +58,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 10#^1|2Sm 10,1]]:** “Aconteceu, depois disto, morrer o rei dos Amonitas, sucedendo-lhe, no reino, Hanon, seu filho,”
+- **Centro — [[2 Samuel 10#^10|2Sm 10,10]]:** “O resto do exército entregou-o a seu Irmão Abisai, que dirigiu o combate contra os Amonitas.”
+- **Fecho — [[2 Samuel 10#^19|2Sm 10,19]]:** “Todos os reis, que tinham ido em auxílio de Adadezer, vendo que estavam vencidos pelos Israelitas, tiveram medo e fugiram à vista dos Israelitas, em número de cinqüenta e oito mil homens, e…”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Samuel 10#^14|2Sm 10,14]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[2 Samuel 10#^17|2Sm 10,17]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[2 Samuel 10#^5|2Sm 10,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/10 - 2 Samuel/2 Samuel 9|2 Samuel 9]] — unidade anterior.
+- [[01 - Antigo Testamento/10 - 2 Samuel/2 Samuel 11|2 Samuel 11]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 10#^1|2Sm 10,1]] e [[2 Samuel 10#^19|2Sm 10,19]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

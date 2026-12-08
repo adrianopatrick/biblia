@@ -44,15 +44,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ester 11#^1|Est 11,1]]:** “No ano quarto, reinando Ptolomeu e Cleópatra, Dositeu, que se dizia sacerdote e da linhagem de Levi, assim como Ptolomeu, seu filho, trouxeram esta carta de Purim, que disseram ter sido…”
+- **Centro — [[Ester 11#^7|Est 11,7]]:** “Ao grito deles, alvoroçaram-se todas as nações para combater o povo dos justos,”
+- **Fecho — [[Ester 11#^12|Est 11,12]]:** “Quando Mardoqueu viu isto, levantou-se do leito e pôs-se a pensar no que Deus quereria fazer; tinha o sonho fixo em seu espírito, desejando saber o que significaria.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Ester 11#^1|Est 11,1]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Ester 11#^4|Est 11,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/19 - Ester/Ester 10|Ester 10]] — unidade anterior.
+- [[01 - Antigo Testamento/19 - Ester/Ester 12|Ester 12]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ester — narrativa da preservação do povo.
+
+A posição de Ester na corte e a ação de Mardoqueu enfrentam uma ameaça contra o povo judeu.
+
+**Chave de leitura:** Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ester|Estudo de Ester]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ester 11#^1|Est 11,1]] e [[Ester 11#^12|Est 11,12]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -46,15 +46,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Miqueias 4#^1|Mq 4,1]]:** “Acontecerá que, nos últimos tempos, o monte da casa do Senhor será estabelecido A cabeça dos (outros) montes e se elevará sobre os outeiros. Os povos concorrerão a ele,”
+- **Centro — [[Miqueias 4#^7|Mq 4,7]]:** “salvarei os restos das que, coxeiam e formarei um povo possante das que estão longe. O Senhor reinará sobre eles no monte de Sião, desde então e para sempre.”
+- **Fecho — [[Miqueias 4#^13|Mq 4,13]]:** “Levanta-te, filha de Sião Calca a palha, porque eu te darei uma haste (ou força) de ferro e cascos de bronze; esmagarás muitos povos, oferecerás ao Senhor o que eles roubaram e consagrarás…”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Miqueias 4#^2|Mq 4,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Miqueias 4#^2|Mq 4,2]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Miqueias 4#^10|Mq 4,10]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Miqueias 4#^2|Mq 4,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/40 - Miqueias/Miqueias 3|Miqueias 3]] — unidade anterior.
+- [[01 - Antigo Testamento/40 - Miqueias/Miqueias 5|Miqueias 5]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Miqueias — oráculos de denúncia e esperança.
+
+A denúncia dos dirigentes e da injustiça convive com a expectativa de restauração e governo justo.
+
+**Chave de leitura:** Separar a crítica de situações concretas das imagens futuras e das releituras messiânicas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Miqueias|Estudo de Miqueias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Miqueias 4#^1|Mq 4,1]] e [[Miqueias 4#^13|Mq 4,13]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Separar a crítica de situações concretas das imagens futuras e das releituras messiânicas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

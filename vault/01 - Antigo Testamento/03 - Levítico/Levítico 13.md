@@ -138,15 +138,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 13#^1|Lv 13,1]]:** “O Senhor falou a Moisés e a Aarão, dizendo;”
+- **Centro — [[Levítico 13#^30|Lv 13,30]]:** “e o cabelo estiver amarelado e mais delgado que de ordinário, ele os declarará impuros, porque é a lepra da cabeça e da barba.”
+- **Fecho — [[Levítico 13#^59|Lv 13,59]]:** “Esta é a lei sobre a lepra da veste de lã e de linho, da urdidura e da trama, de todo o objecto feito de pele, (para se saber) como (estas coisas) se devem declarar limpas ou impuras.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 13#^1|Lv 13,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Levítico 13#^1|Lv 13,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/03 - Levítico/Levítico 12|Levítico 12]] — unidade anterior.
+- [[01 - Antigo Testamento/03 - Levítico/Levítico 14|Levítico 14]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 13#^1|Lv 13,1]] e [[Levítico 13#^59|Lv 13,59]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

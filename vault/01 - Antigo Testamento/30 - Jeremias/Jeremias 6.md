@@ -80,15 +80,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 6#^1|Jr 6,1]]:** “Fugi, filhos de Benjamim, do meio de Jerusalém, fazei soar a trombeta em Tecua e levantai o estandarte sobre Betacarém, porque de banda do aquilão aparece um mal, uma grande ruína.”
+- **Centro — [[Jeremias 6#^16|Jr 6,16]]:** “Eis o que (também) diz o Senhor: Parai no caminho e vede, perguntai quais são as antigas veredas, qual o caminho da salvação e andai por ele, e achareis repouso para as vossas almas. Mas…”
+- **Fecho — [[Jeremias 6#^30|Jr 6,30]]:** “Chamai-os uma prata de refugo, porque o Senhor os rejeitou.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Jeremias 6#^11|Jr 6,11]]: “Por isso é que estou cheio do furor do Senhor; estou cansado de o conter. Derrama a indignação sobre o menino que anda pela…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Jeremias 6#^20|Jr 6,20]]: “Que me interessa o incenso de Sabá, a cana aromática de terra longínqua? Os vossos holocaustos não me são agradáveis, as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Jeremias 6#^6|Jr 6,6]]: “Porque isto diz o Senhor dos exércitos: Cortai as suas árvores, levantai plataformas à roda de Jerusalém: esta é a cidade…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 6#^27|Jr 6,27]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 6#^1|Jr 6,1]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Jeremias 6#^2|Jr 6,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 6#^1|Jr 6,1]] e [[Jeremias 6#^30|Jr 6,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 6#^11|Jr 6,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

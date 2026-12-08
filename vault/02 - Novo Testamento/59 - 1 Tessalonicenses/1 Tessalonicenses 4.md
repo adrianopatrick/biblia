@@ -56,15 +56,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Tessalonicenses 4#^1|1Ts 4,1]]:** “Quanto ao mais, irmãos, nós vos rogamos e suplicamos, no Senhor Jesus, que, como aprendestes de nós de que maneira deveis andar para agradar a Deus, consoante já procedeis, façais nisto…”
+- **Centro — [[1 Tessalonicenses 4#^10|1Ts 4,10]]:** “E, de fato, assim o praticais com todos os irmãos em toda a Macedônia. Mas nós vos exortamos, irmãos, a avançar, cada vez mais (na prática desta virtude).”
+- **Fecho — [[1 Tessalonicenses 4#^18|1Ts 4,18]]:** “Portanto, consolai-vos uns aos outros com estas palavras.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[1 Tessalonicenses 4#^9|1Ts 4,9]]: “Pelo que diz respeito à caridade fraterna, não temos necessidade de vos escrever, porque vós mesmos aprendestes de Deus que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[1 Tessalonicenses 4#^14|1Ts 4,14]]: “Pois, se cremos que Jesus morreu e ressuscitou, (cremos) também (que) Deus trará com ele aqueles que morreram em Jesus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[1 Tessalonicenses 4#^12|1Ts 4,12]]: “Assim tereis um proceder correto, aos olhos dos que estão fora (da Igreja), e não precisareis de ninguém.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 Tessalonicenses 4#^2|1Ts 4,2]]: “Com efeito, sabeis que preceitos vos dei, por parte do Senhor Jesus.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Tessalonicenses 4#^1|1Ts 4,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[1 Tessalonicenses 4#^8|1Ts 4,8]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[João 11#^25|Jo 11,25]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Tessalonicenses — carta apostólica.
+
+A memória da evangelização, a vida santa e a esperança na vinda do Senhor encorajam a comunidade.
+
+**Chave de leitura:** Ler a esperança escatológica como consolação e responsabilidade, sem calcular datas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Tessalonicenses|Estudo de 1 Tessalonicenses]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Tessalonicenses 4#^1|1Ts 4,1]] e [[1 Tessalonicenses 4#^18|1Ts 4,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Tessalonicenses 4#^9|1Ts 4,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Caridade|Caridade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a esperança escatológica como consolação e responsabilidade, sem calcular datas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

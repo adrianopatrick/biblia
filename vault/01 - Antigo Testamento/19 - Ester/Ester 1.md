@@ -64,15 +64,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ester 1#^1|Est 1,1]]:** “No tempo de Assuero, que reinou desde a India até à Etiópia sobre cento e vinte e sete províncias,”
+- **Centro — [[Ester 1#^12|Est 1,12]]:** “Ela, porém, recusou-se a obedecer à ordem do rei transmitida pelos eunucos. O rei, irado com isto, todo transportado em furor,”
+- **Fecho — [[Ester 1#^22|Est 1,22]]:** “Enviou cartas as todas as províncias do seu reino, a cada uma, conforme os seus caracteres, e a cada povo, conforme a sua língua, dizendo que os maridos são os senhores e os superiores em…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Ester 1#^13|Est 1,13]]: “consultou os sábios, que andavam sempre junto dele, conforme o uso de todos os reis, e por cujo conselho fazia todas as…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ester — narrativa da preservação do povo.
+
+A posição de Ester na corte e a ação de Mardoqueu enfrentam uma ameaça contra o povo judeu.
+
+**Chave de leitura:** Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ester|Estudo de Ester]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ester 1#^1|Est 1,1]] e [[Ester 1#^22|Est 1,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ester 1#^13|Est 1,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Incluir as orações e os acréscimos presentes nesta edição católica; distinguir decreto, oração e narrativa. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

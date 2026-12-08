@@ -88,15 +88,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A vida diante do Pai.** Esmola, oração e jejum são examinados pela intenção e pela confiança no Pai. O Pai-nosso une louvor, pedido e responsabilidade; a advertência contra a ansiedade não dispensa o cuidado concreto da vida.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 6#^1|Mt 6,1]]:** “Guardai-vos de fazer as boas obras diante dos homens, com o fim de serdes vistos por eles, doutra sorte não tereis direito à recompensa do vosso Pai, que está nos céus.”
+- **Centro — [[Mateus 6#^18|Mt 6,18]]:** “a fim de que não pareças aos homens que jejuas, mas a teu Pai, que está presente ao (que há de mais) secreto. e teu Pai, que vê no secreto, te dará a recompensa.”
+- **Fecho — [[Mateus 6#^34|Mt 6,34]]:** “Não vos preocupeis, pois, demasiadamente, pelo dia de amanhã; o dia de amanhã terá as suas preocupações próprias. A cada dia basta o seu cuidado.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Mateus 6#^7|Mt 6,7]]: “Nas vossas orações não useis muitas palavras como os gentios, os quais julgam que serão ouvidos à força de palavras.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Mateus 6#^30|Mt 6,30]]: “Se pois Deus veste assim uma erva do campo, que hoje existe, e amanhã é lançada no forno, quanto mais a vós, homens de pouca…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Mateus 6#^33|Mt 6,33]]: “Buscai, pois, em primeiro lugar, o reino de Deus e a sua justiça, e todas estas coisas vos serão dadas por acréscimo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Mateus 6#^12|Mt 6,12]]: “Perdoa-nos as nossas ofensas assim como nós perdoamos aos que nos têm ofendido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Mateus 6#^33|Mt 6,33]]: “Buscai, pois, em primeiro lugar, o reino de Deus e a sua justiça, e todas estas coisas vos serão dadas por acréscimo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Mateus 6#^29|Mt 6,29]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Lucas 11#^2|Lc 11,2]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Filipenses 4#^6|Fl 4,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Pedro 5#^7|1Pd 5,7]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 6#^1|Mt 6,1]] e [[Mateus 6#^34|Mt 6,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A vida diante do Pai”, e quais exigem maior aprofundamento?
+- [ ] Em [[Mateus 6#^7|Mt 6,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Salomão|Salomão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

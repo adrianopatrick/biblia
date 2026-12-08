@@ -164,15 +164,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O pão e a vida oferecida.** O sinal dos pães abre um discurso que desloca o interesse do alimento imediato à vida oferecida por Jesus. A reação dos ouvintes e dos discípulos integra a passagem; o estudo eucarístico exige acompanhar o desenvolvimento inteiro.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 6#^1|Jo 6,1]]:** “Depois disto, passou Jesus à outra banda do mar da Galileia, isto é, de Tiberíades?”
+- **Centro — [[João 6#^37|Jo 6,37]]:** “Tudo o que o Pai me dá, virá a mim; e aquele que vem a mim, não o lançarei fora.”
+- **Fecho — [[João 6#^72|Jo 6,72]]:** “Falava de Judas, filho de Simão Iscariote, porque era este que o havia de entregar, não obstante ser um dos doze.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 6#^4|Jo 6,4]]: “Ora a Páscoa, a festa dos Judeus, estava próxima.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Eucaristia|Eucaristia]] — [[João 6#^51|Jo 6,51]]: “Eu sou o pão vivo, descido do céu.”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 6#^35|Jo 6,35]]: “Jesus respondeu-lhes: "Eu sou o pão da vida; o que vem a mim, não terá jamais fome, e o que crê em mim, não terá jamais sede.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 6#^39|Jo 6,39]]: “Ora a vontade daquele que me enviou, é que eu não perca nada do que me deu, mas que o ressuscite no último dia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[João 6#^27|Jo 6,27]]: “Trabalhai não pela comida que perece, mas pela que dura até à vida eterna, a qual o Filho do homem vos dará. Porque nele…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 6#^1|Jo 6,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 6#^32|Jo 6,32]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[João 6#^8|Jo 6,8]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 6#^1|Jo 6,1]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[João 6#^17|Jo 6,17]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 16#^4|Ex 16,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 10#^16|1Cor 10,16]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 22#^19|Lc 22,19]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Mateus 26#^26|Mt 26,26]] — Aproximação temática: Eucaristia. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 24, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Eucaristia|CIC - Eucaristia]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 6#^1|Jo 6,1]] e [[João 6#^72|Jo 6,72]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O pão e a vida oferecida”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 6#^4|Jo 6,4]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

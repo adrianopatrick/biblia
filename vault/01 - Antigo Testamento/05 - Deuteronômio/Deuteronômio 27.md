@@ -72,15 +72,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 27#^1|Dt 27,1]]:** “Moisés, com os anciães de Israel, deu esta ordem ao povo: Observai todos os mandamentos que eu vos prescrevo.”
+- **Centro — [[Deuteronômio 27#^14|Dt 27,14]]:** “E os Levitas tomarão a palavra e dirão em alta voz a todos os homens de Israel:”
+- **Fecho — [[Deuteronômio 27#^26|Dt 27,26]]:** “Maldito o que não conserva as palavras desta lei, e as não põe em prática. — Todo o povo dirá: Assim seja.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Deuteronômio 27#^19|Dt 27,19]]: “Maldito o que viola o direito do estrangeiro, do órfão e da viúva. — Todo o povo dirá: Assim seja.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Deuteronômio 27#^5|Dt 27,5]]: “Edificarás aí um altar ao Senhor teu Deus com pedras, que o ferro não tenha tocado,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Deuteronômio 27#^19|Dt 27,19]]: “Maldito o que viola o direito do estrangeiro, do órfão e da viúva. — Todo o povo dirá: Assim seja.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Deuteronômio 27#^17|Dt 27,17]]: “Maldito o que desloca os marcos do seu próximo. — E todo o povo dirá: Assim seja.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Deuteronômio 27#^1|Dt 27,1]]: “Moisés, com os anciães de Israel, deu esta ordem ao povo: Observai todos os mandamentos que eu vos prescrevo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Deuteronômio 27#^1|Dt 27,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Deuteronômio 27#^2|Dt 27,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 27#^1|Dt 27,1]] e [[Deuteronômio 27#^26|Dt 27,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 27#^19|Dt 27,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

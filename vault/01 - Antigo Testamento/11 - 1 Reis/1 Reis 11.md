@@ -106,15 +106,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 11#^1|1Rs 11,1]]:** “O rei Salomão, além da filha de Faraó, amou apaixonadamente muitas mulheres estrangeiras: Moabitas, Amonitas, Idumeias, Sidónias e Heteias,”
+- **Centro — [[1 Reis 11#^22|1Rs 11,22]]:** “Faraó disse-lhe: Pois que é que te falta em minha casa, para pensares em voltar para a tua terra? Ele respondeu-lhe: Nada; mas suplico-te que me deixes ir.”
+- **Fecho — [[1 Reis 11#^43|1Rs 11,43]]:** “Salomão adormeceu com seus pais e foi enterrado na cidade de seu pai Davide. Roboão, seu filho, reinou em seu lugar.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Reis 11#^20|1Rs 11,20]]: “Desta irmã de Tafnes teve Adad um filho chamado Genubat, que Tafnes criou na casa de Faraó. Genubat habitava no palácio de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Reis 11#^2|1Rs 11,2]]: “pertencentes às nações das quais o Senhor tinha dito aos filhos de Israel: Não tomeis (para vós) as suas mulheres, nem eles…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[1 Reis 11#^19|1Rs 11,19]]: “Adad caiu tanto em graça a Faraó que este o casou com a própria irmã da rainha Tafnes, sua mulher.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[1 Reis 11#^26|1Rs 11,26]]: “Também Jeroboão, filho de Nabat, Efrateu, de Sareda, servo de Salomão, cuja mãe era uma mulher viúva, chamada Sarva, se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Reis 11#^11|1Rs 11,11]]: “Disse, pois, o Senhor a Salomão: Visto que tu te portaste assim, não guardaste o meu pacto nem os mandamentos que te…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Reis 11#^1|1Rs 11,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Reis 11#^17|1Rs 11,17]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Reis 11#^7|1Rs 11,7]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[1 Reis 11#^24|1Rs 11,24]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 11#^1|1Rs 11,1]] e [[1 Reis 11#^43|1Rs 11,43]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Reis 11#^20|1Rs 11,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Salomão|Salomão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

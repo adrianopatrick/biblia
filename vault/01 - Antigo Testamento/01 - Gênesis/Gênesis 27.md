@@ -112,15 +112,129 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 27#^1|Gn 27,1]]:** “Ora Isaac envelheceu, a vista escureceu-se-lhe e não podia ver. Chamou Esaú, seu filho mais velho, e disse-lhe: Meu filho! Ele respondeu: Aqui estou.”
+- **Centro — [[Gênesis 27#^24|Gn 27,24]]:** “disse: Tu és o meu filho Esaú? Respondeu: Sou.”
+- **Fecho — [[Gênesis 27#^46|Gn 27,46]]:** “E Rebeca disse a Isaac: Estou desgostosa da vida por causa das filhas de Heth, se Jacob tomar mulher da linhagem desta terra, não quero mais viver.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gênesis 27#^1|Gn 27,1]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 27#^6|Gn 27,6]]); [[03 - Personagens Bíblicos/Rebeca|Rebeca]] ([[Gênesis 27#^5|Gn 27,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 27,1–17 — Uma casa dividida por preferências
+
+Isaac prepara a bênção para Esaú; Rebeca organiza a substituição. A cena envolve todos os membros da família e não deve ser reduzida a uma qualidade isolada de Jacó. O desejo de garantir o futuro usa a fragilidade do pai e a aparência corporal do irmão como instrumentos.
+
+### Gn 27,18–29 — A voz, as mãos e a palavra eficaz
+
+O reconhecimento é atravessado por sinais discordantes: voz, toque, cheiro e alimento. Jacó insiste na identidade que apresenta. A bênção não é narrada como mera opinião revogável; possui um peso que ajuda a compreender a crise posterior. Isso não equivale a uma teoria de magia verbal.
+
+### Gn 27,30–40 — O sofrimento do filho preterido
+
+Esaú reage com dor e busca uma palavra do pai. A narrativa dá espaço a esse clamor, embora já tenha criticado seu desprezo anterior pela primogenitura. A crítica a um personagem não exige ignorar o sofrimento que ele recebe, nem permite dizer que tudo o que lhe acontece é moralmente merecido.
+
+### Gn 27,41–46 — A vitória produz exílio
+
+O desejo de matar obriga Jacó a partir. A obtenção da bênção não produz paz na casa: rompe convivência e segurança. O texto prepara uma longa transformação de quem enganou e será enganado. A eleição não dispensa o aprendizado nem apaga as consequências da mentira.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 26|Gênesis 26]] — unidade anterior.
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 28|Gênesis 28]] — unidade posterior.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 25#^23|Gn 25,23]] — A palavra anterior sobre os irmãos não justifica automaticamente os meios utilizados.
+- [[Gênesis 29#^25|Gn 29,25]] — Jacó reconhecerá em outra situação a experiência de ter sido enganado.
+- [[Hebreus 11#^20|Hb 11,20]] — A bênção de Isaac é retomada no horizonte da fé e do futuro.
+- [[Hebreus 12#^17|Hb 12,17]] — O lamento de Esaú recebe uma leitura exortativa; conferir seu argumento antes de concluir que Deus negaria toda conversão sincera.
+- [[Gênesis 33#^4|Gn 33,4]] — O encontro posterior surpreende a expectativa de vingança.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — Tipologia e problema moral
+
+*A cidade de Deus* XVI, 37 desenvolve uma leitura figurativa da bênção. É importante reconhecer sua existência sem substituir por ela a descrição narrativa da fraude. A interpretação patrística pode ser estudada como argumento, mantendo a distinção entre figura cristológica e aprovação moral de um ato.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). A crítica e o discernimento da aplicação exigem consultar também o ensino sobre verdade e mentira, sem transformar o tipo em dispensa ética.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A cena trabalha com ironia e reconhecimento: o pai não vê, mas percebe sinais que não coincidem. O leitor conhece a preparação e acompanha a tensão de cada pergunta. A bênção inclui fecundidade e relações entre irmãos e povos, reunindo dimensões familiares e coletivas.
+
+O texto não é uma instrução de como conquistar uma posição mediante fraude. A continuidade da promessa através de decisões humanas ambíguas é diferente de declarar essas decisões boas. Para a avaliação moral da mentira, consultar [CIC 2482–2486](https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html), sem exigir que o relato patriarcal já use o vocabulário do Catecismo.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 27#^1|Gn 27,1]] e [[Gênesis 27#^46|Gn 27,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Isaac|Isaac]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Reconstituir a contribuição de cada pessoa para a divisão da família.
+- [ ] Examinar como os sinais sensoriais criam a tensão do reconhecimento.
+- [ ] Distinguir iniciativa divina, eficácia narrativa da bênção e moralidade dos meios.
+- [ ] Comparar a vitória imediata de Jacó com o custo posterior de sua partida.
+- [ ] Ler a tipologia de Agostinho sem usá-la como aprovação geral da mentira.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

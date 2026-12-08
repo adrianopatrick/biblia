@@ -13,3 +13,9 @@
 
 ## Anotações sobre o livro
 
+
+
+<!-- CATALOGO-ESTUDOS:v1 -->
+## Apoio ao estudo
+
+[[08 - História da Salvação/Estudo de Cântico dos Cânticos|Estudo de Cântico dos Cânticos]]

@@ -50,15 +50,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judite 3#^1|Jt 3,1]]:** “Então os reis e os príncipes de todas as cidades e províncias, a saber, da Síria, da Mesopotâmia, da Síria de Sobal, da Líbia, e da Cilícia, enviaram os seus embaixadores, os quais,…”
+- **Centro — [[Judite 3#^8|Jt 3,8]]:** “Tomou de todas as cidades, para suas tropas auxiliares, os homens robustos e aptos para a guerra.”
+- **Fecho — [[Judite 3#^15|Jt 3,15]]:** “Depois de haver conquistado as suas cidades, demorou-se lá trinta dias, durante os quais mandou que se juntassem todas as tropas do seu exército,”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Judite 3#^13|Jt 3,13]]: “Efectivamente o rei Nabucodonosor tinha-lhe mandado que exterminasse todos os deuses da terra, a fim de que só ele fosse…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judite — narrativa de libertação.
+
+Judite assume o risco de intervir na crise de sua cidade, enquanto a narrativa destaca oração, coragem e libertação.
+
+**Chave de leitura:** Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Judite|Estudo de Judite]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judite 3#^1|Jt 3,1]] e [[Judite 3#^15|Jt 3,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judite 3#^13|Jt 3,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

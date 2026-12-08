@@ -70,15 +70,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 23#^1|Dt 23,1]]:** “O eunuco a quem foram esmagados ou cortados os testículos, ou tirado o membro viril, não entrará na assembléia do Senhor.”
+- **Centro — [[Deuteronômio 23#^13|Dt 23,13]]:** “levando no cinto um pau; depois de teres satisfeito a tua necessidade, cavarás ao redor, e cobrirás os excrementos com terra,”
+- **Fecho — [[Deuteronômio 23#^25|Dt 23,25]]:** “Se entrares na seara de teu amigo, poderás colher espigas com as mãos, mas não colherás com fouce.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Deuteronômio 23#^24|Dt 23,24]]: “Entrando na vinha do teu próximo, come quantas uvas quiseres, mas não as leves contigo para fora.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 23#^4|Dt 23,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 23#^1|Dt 23,1]] e [[Deuteronômio 23#^25|Dt 23,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 23#^24|Dt 23,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Caridade|Caridade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -62,15 +62,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judite 6#^1|Jt 6,1]]:** “A estas palavras, Holofernes, muito indignado, disse a Aquior:”
+- **Centro — [[Judite 6#^11|Jt 6,11]]:** “(Por este tempo, os governadores de Betúlia eram Ozias, filho de Mica, da tribo de Simeão e Carmi, chamado também Gotoniel).”
+- **Fecho — [[Judite 6#^21|Jt 6,21]]:** “Depois foi convocado todo o povo, e fizeram durante toda a noite oração no lugar onde estavam reunidos, pedindo socorro ao Deus de Israel.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Judite 6#^14|Jt 6,14]]: “Depois desta narração de Aquior, todo o povo se prostrou com o rosto por terra adorando o Senhor, e todos juntamente, com…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judite — narrativa de libertação.
+
+Judite assume o risco de intervir na crise de sua cidade, enquanto a narrativa destaca oração, coragem e libertação.
+
+**Chave de leitura:** Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Judite|Estudo de Judite]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judite 6#^1|Jt 6,1]] e [[Judite 6#^21|Jt 6,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judite 6#^14|Jt 6,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

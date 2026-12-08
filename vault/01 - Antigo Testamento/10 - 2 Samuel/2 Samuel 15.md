@@ -94,15 +94,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 15#^1|2Sm 15,1]]:** “Depois disto mandou Absalão aprontar para si carros e cavaleiros, e cinqüenta homens, que andassem diante dele.”
+- **Centro — [[2 Samuel 15#^19|2Sm 15,19]]:** “O rei disse a Etai Geteu: Por que vens tu conosco? Volta, e vai viver com o (novo) rei, porque és estrangeiro, estás fora da tua terra.”
+- **Fecho — [[2 Samuel 15#^37|2Sm 15,37]]:** “Chusai, amigo de Davide, voltou à cidade, ao mesmo tempo que Absalão fazia a sua entrada em Jerusalém.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Samuel 15#^14|2Sm 15,14]]: “Davide disse aos seus criados, que estavam com ele em Jerusalém: Levantai-vos, fujamos, porque não poderemos escapar das…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Samuel 15#^8|2Sm 15,8]]: “porque, quando o teu servo estava em Gessur da Síria, fez este voto: Se o Senhor me reconduzir a Jerusalém, eu oferecerei um…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Samuel 15#^2|2Sm 15,2]]: “Levantava-se Absalão de manhã cedo, punha-se à entrada da porta (da cidade) e, a todo o que tinha algum negócio e vinha…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Samuel 15#^20|2Sm 15,20]]: “Chegaste ontem, e hoje vou fazer que andes errante conosco, quando eu próprio ignoro para onde irei? Volta, e leva contigo…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Samuel 15#^25|2Sm 15,25]]: “O rei disse a Sadoc: Torna a levar a arca de Deus para a cidade; se eu achar graça diante dos olhos do Senhor, ele me…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Samuel 15#^31|2Sm 15,31]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Samuel 15#^8|2Sm 15,8]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 15#^1|2Sm 15,1]] e [[2 Samuel 15#^37|2Sm 15,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 15#^14|2Sm 15,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Davi|Davi]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

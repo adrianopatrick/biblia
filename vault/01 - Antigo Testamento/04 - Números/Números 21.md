@@ -90,15 +90,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A serpente e a cura.** A murmuração, o perigo e a intercessão conduzem ao sinal da serpente de bronze. João retoma a elevação da serpente ao falar do Filho do Homem; o sinal não se torna uma divindade nem um objeto de poder autônomo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 21#^1|Nm 21,1]]:** “O rei Cananeu Arad, que habitava ao meio-dia, tendo ouvido que Israel viera pelo caminho dos exploradores, pelejou contra ele, e, ficando vencedor, levou dele despojos.”
+- **Centro — [[Números 21#^18|Nm 21,18]]:** “O poço, que os príncipes cavaram, e que os chefes do povo prepararam, por ordem do dador da lei, e com os seus bastões. Do deserto (foram) a Matana:”
+- **Fecho — [[Números 21#^35|Nm 21,35]]:** “(Os Israelitas) feriram, pois, também a este com seus filhos e todo o seu povo até ao extermínio, e conquistaram o seu país.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Números 21#^4|Nm 21,4]]: “Partiram do monte Hor pela estrada que conduz ao mar Vermelho, para rodearem o pais de Edom. O povo começou a enfastiar-se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Números 21#^7|Nm 21,7]]: “(Os Israelitas) foram ter com Moisés e disseram-lhe: Nós pecamos porque falamos contra o Senhor e contra ti: roga-lhe que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 21#^5|Nm 21,5]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 21#^5|Nm 21,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^14|Jo 3,14]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[2 Reis 18#^4|2Rs 18,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Sabedoria 16#^6|Sb 16,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 21#^1|Nm 21,1]] e [[Números 21#^35|Nm 21,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A serpente e a cura”, e quais exigem maior aprofundamento?
+- [ ] Em [[Números 21#^4|Nm 21,4]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

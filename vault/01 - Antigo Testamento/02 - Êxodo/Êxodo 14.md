@@ -82,15 +82,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A travessia do mar.** A perseguição e o medo precedem a passagem e a libertação. A ação de Deus abre o caminho que o povo não podia criar por si; Paulo retoma essa memória ao falar da caminhada de Israel.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 14#^1|Ex 14,1]]:** “o Senhor falou a Moisés, dizendo:”
+- **Centro — [[Êxodo 14#^16|Ex 14,16]]:** “E tu levanta a tua vara, estende a mão sobre o mar e divide-o, para que os filhos de Israel caminhem em seco pelo meio do mar.”
+- **Fecho — [[Êxodo 14#^31|Ex 14,31]]:** “Os Israelitas viram os Egípcios mortos sobre a praia do mar, e o grande poder que o Senhor tinha mostrado contra eles; o povo temeu o Senhor, e acreditou no Senhor e em Moisés seu servo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Êxodo 14#^22|Ex 14,22]]: “Os filhos de Israel entraram pelo meio do mar enxuto: a água estava como um muro à direita e à esquerda deles.”. Relação selecionada para estudo.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 14#^1|Ex 14,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 14#^8|Ex 14,8]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[1 Coríntios 10#^1|1Cor 10,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 10#^2|1Cor 10,2]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Salmos 113#^3|Sl 113,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 14#^1|Ex 14,1]] e [[Êxodo 14#^31|Ex 14,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A travessia do mar”, e quais exigem maior aprofundamento?
+- [ ] Em [[Êxodo 14#^22|Ex 14,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

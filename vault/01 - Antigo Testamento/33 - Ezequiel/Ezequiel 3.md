@@ -74,15 +74,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 3#^1|Ez 3,1]]:** “Disse-me: Filho de homem, come tudo o que achares; come esse livro, e depois, vai falar aos filhos de Israel.”
+- **Centro — [[Ezequiel 3#^14|Ez 3,14]]:** “E o espírito levantou-me e levou-me consigo, e eu me fui, com o espírito cheio de amargura e indignação; e a mão do Senhor segurava-me fortemente.”
+- **Fecho — [[Ezequiel 3#^27|Ez 3,27]]:** “Mas, depois que eu te tiver falado, abrirei a tua boca e tu lhes dirás: Assim fala o Senhor Deus: Quem quiser ouvir, ouça; quem não quiser ouvir, não ouça, — porque são uma casa rebelde.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Ezequiel 3#^20|Ez 3,20]]: “Do mesmo modo, se o justo deixar a sua justiça e cometer a iniquidade, e se eu puser diante dele um tropeço, ele morrerá;…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 3#^1|Ez 3,1]] e [[Ezequiel 3#^27|Ez 3,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ezequiel 3#^20|Ez 3,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Justiça|Justiça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

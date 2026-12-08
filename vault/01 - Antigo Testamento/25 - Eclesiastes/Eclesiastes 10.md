@@ -60,15 +60,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiastes 10#^1|Ecl 10,1]]:** “A mosca que morre no unguento do perfumista infecta-o e corrompe-o. Um pouco de insensatez estraga a sabedoria e a glória (mais brilhante).”
+- **Centro — [[Eclesiastes 10#^11|Ecl 10,11]]:** “Se a serpente morder, por falta de encantamento nenhum proveito há para o encantador (em saber encantar).”
+- **Fecho — [[Eclesiastes 10#^20|Ecl 10,20]]:** “Não digas mal do rei, nem mesmo no teu pensamento, e não fales mal do rico, nem mesmo no retiro do teu quarto, porque as aves do céu levarão a tua voz, e os pássaros publicarão as tuas…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Eclesiastes 10#^12|Ecl 10,12]]: “As palavras que saem da boca do sábio são cheias de graça; os lábios, porém, do insensato perdê-lo-ão.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Eclesiastes 10#^1|Ecl 10,1]]: “A mosca que morre no unguento do perfumista infecta-o e corrompe-o. Um pouco de insensatez estraga a sabedoria e a glória…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiastes — reflexão sapiencial.
+
+A investigação sobre trabalho, tempo, morte e limites humanos questiona a pretensão de dominar o sentido da vida.
+
+**Chave de leitura:** Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiastes|Estudo de Eclesiastes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiastes 10#^1|Ecl 10,1]] e [[Eclesiastes 10#^20|Ecl 10,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiastes 10#^12|Ecl 10,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

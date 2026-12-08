@@ -58,15 +58,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 5#^1|Ne 5,1]]:** “Entretanto levantou-se um grande clamor do povo e de suas mulheres contra os Judeus seus irmãos.”
+- **Centro — [[Neemias 5#^10|Ne 5,10]]:** “Também eu, meus irmãos e meus criados temos emprestado a muitos dinheiro e trigo; concordemos todos em não lhes pedir nada, em os dar por quites do que nos devem.”
+- **Fecho — [[Neemias 5#^19|Ne 5,19]]:** “Lembra-te de mim, Deus meu para usares comigo de misericórdia, segundo a medida de todo o bem que eu fiz a este povo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Neemias 5#^10|Ne 5,10]]: “Também eu, meus irmãos e meus criados temos emprestado a muitos dinheiro e trigo; concordemos todos em não lhes pedir nada,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Neemias 5#^19|Ne 5,19]]: “Lembra-te de mim, Deus meu para usares comigo de misericórdia, segundo a medida de todo o bem que eu fiz a este povo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 5#^1|Ne 5,1]] e [[Neemias 5#^19|Ne 5,19]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 5#^10|Ne 5,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

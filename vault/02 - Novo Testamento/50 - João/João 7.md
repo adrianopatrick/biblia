@@ -126,15 +126,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A festa e a promessa do Espírito.** A controvérsia sobre a origem e a missão de Jesus atravessa a festa. A promessa da água viva recebe do narrador uma explicação em referência ao Espírito, o que deve orientar a leitura do símbolo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 7#^1|Jo 7,1]]:** “Depois disto, andava Jesus pela Galileia; não queria andar pela Judeia, visto que os Judeus queriam matar.”
+- **Centro — [[João 7#^27|Jo 7,27]]:** “Nós, porém, sabemos donde este é; e o Cristo, quando vier, ninguém saberá donde ele seja."”
+- **Fecho — [[João 7#^53|Jo 7,53]]:** “E foi cada um para sua casa.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 7#^38|Jo 7,38]]: “O que crê em mim, como diz a Escritura (Is 44, 3; Is 55, 1; Ez 47, 1...) do seu seio correrão rios de água viva."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[João 7#^24|Jo 7,24]]: “Não julgueis segundo a aparência, mas julgai segundo a justiça."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 7#^3|Jo 7,3]]: “Disseram-lhe, pois, seus irmãos: "Sai daqui e vai para a Judeia, a fim de que também os teus discípulos vejam as obras que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 7#^1|Jo 7,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 7#^19|Jo 7,19]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[João 7#^42|Jo 7,42]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 7#^6|Jo 7,6]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[João 7#^42|Jo 7,42]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 7#^1|Jo 7,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 55#^1|Is 55,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 4#^14|Jo 4,14]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 2#^33|At 2,33]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 28, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 7#^1|Jo 7,1]] e [[João 7#^53|Jo 7,53]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A festa e a promessa do Espírito”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 7#^38|Jo 7,38]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

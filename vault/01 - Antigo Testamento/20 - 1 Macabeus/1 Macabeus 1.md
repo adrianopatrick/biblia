@@ -154,15 +154,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 1#^1|1Mc 1,1]]:** “Quando Alexandre, filho de Filipe da Macedónia, que reinou primeiramente na Grécia, saído do país de Cetim, derrotou Dario, rei dos Persas e dos Medos, ficando a reinar em seu lugar,”
+- **Centro — [[1 Macabeus 1#^34|1Mc 1,34]]:** “(Os seus soldados) levaram cativas as mulheres e as crianças, e apoderaram-se dos seus gados.”
+- **Fecho — [[1 Macabeus 1#^67|1Mc 1,67]]:** “Caiu sobre Israel uma grande cólera.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Macabeus 1#^45|1Mc 1,45]]: “muitos de Israel submeteram-se a este culto, sacrificaram aos ídolos e violaram o sábado.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[1 Macabeus 1#^50|1Mc 1,50]]: “Ordenou que se erigissem altares e templos, que se levantassem ídolos, que se oferecessem em sacrifício suínos (outros)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Macabeus 1#^12|1Mc 1,12]]: “Naqueles dias saíram de Israel uns filhos iníquos, que seduziram muitos, dizendo: Vamos e façamos aliança com as nações…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Macabeus 1#^23|1Mc 1,23]]: “entrou cheio de soberba no santuário e tomou o altar de ouro, o candeeiro dos lumes com todos os seus utensílios, a mesa da…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[1 Macabeus 1#^29|1Mc 1,29]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Macabeus 1#^17|1Mc 1,17]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 1#^15|1Mc 1,15]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 1#^1|1Mc 1,1]] e [[1 Macabeus 1#^67|1Mc 1,67]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 1#^45|1Mc 1,45]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

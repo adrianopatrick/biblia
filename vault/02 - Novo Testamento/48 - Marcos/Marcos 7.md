@@ -94,15 +94,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 7#^1|Mc 7,1]]:** “Reuniram-se em volta de Jesus os fariseus e alguns dos escribas, vindos de Jerusalém.”
+- **Centro — [[Marcos 7#^19|Mc 7,19]]:** “porque não entra no seu coração, mas vai ter ao ventre, e lança-se num lugar escuso?" Com isto declarava puros todos os alimentos.”
+- **Fecho — [[Marcos 7#^37|Mc 7,37]]:** “E admiravam-se, sobremaneira, dizendo: "Tudo tem feito bem! Faz ouvir os surdos, e falar os mudos!”
+
+**Temas a examinar no contexto:**
+
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Marcos 7#^2|Mc 7,2]]: “Tendo visto alguns dos seus discípulos comer o pão com as mãos impuras, isto é, por lavar,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Marcos 7#^7|Mc 7,7]]: “É vão o culto que me prestam, ensinando doutrinas que são preceitos humanos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 7#^1|Mc 7,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Marcos 7#^10|Mc 7,10]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Marcos 7#^6|Mc 7,6]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Marcos 7#^1|Mc 7,1]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Marcos 7#^31|Mc 7,31]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 7#^1|Mc 7,1]] e [[Marcos 7#^37|Mc 7,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Marcos 7#^2|Mc 7,2]], o vocabulário ligado a [[08 - História da Salvação/Igreja e missão|Igreja e missão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

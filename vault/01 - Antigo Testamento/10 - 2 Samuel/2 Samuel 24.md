@@ -70,15 +70,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 24#^1|2Sm 24,1]]:** “O furor do Senhor tornou-se de novo a acender contra Israel e excitou David e contra ele, permitindo que dissesse (cheio de vaidade): Vai e faze o recenseamento de Israel, e de Judá.”
+- **Centro — [[2 Samuel 24#^13|2Sm 24,13]]:** “Gad, tendo-se apresentado a Davide, deu-lhe a conhecer a ordem do Senhor, dizendo: Ou virá a fome durante sete anos à tua terra; ou durante três meses irás fugindo dos teus inimigos, que te…”
+- **Fecho — [[2 Samuel 24#^25|2Sm 24,25]]:** “Davide edificou ali um altar ao Senhor, e ofereceu holocaustos e hóstias pacíficas. O Senhor compadeceu-se da terra, e cessou o flagelo que assolava Israel.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Samuel 24#^18|2Sm 24,18]]: “Gad foi naquele dia ter com Davide, e disse-lhe: Vai, e levanta um altar ao Senhor na eira de Areuna Jebuseu.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Samuel 24#^16|2Sm 24,16]]: “Tendo estendido o anjo do Senhor a sua mão sobre Jerusalém para a destruir, o Senhor compadeceu-se da sua aflição e disse ao…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Samuel 24#^1|2Sm 24,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Samuel 24#^8|2Sm 24,8]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[2 Samuel 24#^5|2Sm 24,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 24#^1|2Sm 24,1]] e [[2 Samuel 24#^25|2Sm 24,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Samuel 24#^18|2Sm 24,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Davi|Davi]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

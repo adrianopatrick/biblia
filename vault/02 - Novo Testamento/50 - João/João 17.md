@@ -72,15 +72,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A oração pela unidade.** A oração reúne a missão recebida, a santificação dos discípulos e os que crerão por seu testemunho. A unidade pedida está ligada à comunhão com o Pai e ao reconhecimento da missão de Jesus.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 17#^1|Jo 17,1]]:** “Assim falou Jesus; depois, levantando os olhos ao céu, disse: "Pai, chegou a hora, glorifica o teu Filho, para que teu Filho te glorifique a ti,”
+- **Centro — [[João 17#^14|Jo 17,14]]:** “Dei-lhes a tua palavra, o mundo os odiou, porque não são do mundo, como também eu não sou do mundo.”
+- **Fecho — [[João 17#^26|Jo 17,26]]:** “Fiz-lhes e far-lhes-ei conhecer o teu nome, a fim de que o amor com que me amaste, esteja neles, e eu neles."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[João 17#^24|Jo 17,24]]: “Pai, quero que, onde eu estou, estejam também comigo aqueles que me deste, para que contemplem a minha glória, a glória que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 17#^20|Jo 17,20]]: “Não rogo somente por eles, mas também por aqueles que hão-de crer em mim por meio da sua palavra,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[João 17#^26|Jo 17,26]]: “Fiz-lhes e far-lhes-ei conhecer o teu nome, a fim de que o amor com que me amaste, esteja neles, e eu neles."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[João 17#^2|Jo 17,2]]: “e, pelo poder que lhe deste sobre toda a criatura, dê a vida eterna a todos os que lhe deste.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 17#^1|Jo 17,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Efésios 4#^3|Ef 4,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 10#^30|Jo 10,30]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 João 1#^3|1Jo 1,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 104, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 17#^1|Jo 17,1]] e [[João 17#^26|Jo 17,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A oração pela unidade”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 17#^24|Jo 17,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -68,15 +68,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 2#^1|Js 2,1]]:** “Josué, filho de Nun, enviou secretamente de Setim dois espiões, e disse-lhes: Ide, examinai o país e a cidade de Jericó. Eles partiram e entraram em casa duma meretriz, chamada Raab, e…”
+- **Centro — [[Josué 2#^13|Js 2,13]]:** “de que salvareis meu pai e minha mãe, meus irmãos e minhas irmãs, assim como tudo o que lhes pertence, e livrareis as nossas vidas da morte.”
+- **Fecho — [[Josué 2#^24|Js 2,24]]:** “dizendo: O Senhor entregou todo este país nas nossas mãos, pois os seus habitantes estão consternados de medo.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Josué 2#^10|Js 2,10]]: “pois soubemos que o Senhor secou as águas do Mar Vermelho à vossa entrada, quando saistes do Egipto, e (soubemos) o que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Josué 2#^12|Js 2,12]]: “Agora pois jurai-me pelo Senhor, que, assim como eu usei de misericórdia convosco, assim usareis com a casa de meu pai, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Josué|Josué]] ([[Josué 2#^1|Js 2,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Josué 2#^10|Js 2,10]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Josué 2#^7|Js 2,7]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Josué 2#^1|Js 2,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 2#^1|Js 2,1]] e [[Josué 2#^24|Js 2,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Josué 2#^10|Js 2,10]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Josué|Josué]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

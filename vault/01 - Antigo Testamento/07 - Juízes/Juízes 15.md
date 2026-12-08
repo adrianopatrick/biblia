@@ -60,15 +60,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Juízes 15#^1|Jz 15,1]]:** “Algum tempo depois, estando já próximos os dias da ceifa do trigo, querendo Sansão visitar sua mulher (para se reconciliar com ela), foi e levou-lhe um cabrito. Ao querer entrar como…”
+- **Centro — [[Juízes 15#^11|Jz 15,11]]:** “Então foram três mil homens da tribo de Judá à caverna do rochedo de Etão, e disseram a Sansão: Tu não sabes que estamos sujeitos aos Filisteus? Por que quiseste pois fazer-lhes isto? Ele…”
+- **Fecho — [[Juízes 15#^20|Jz 15,20]]:** “Sansão julgou Israel durante vinte anos nos dias (da dominação) dos Filisteus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Juízes 15#^1|Jz 15,1]]: “Algum tempo depois, estando já próximos os dias da ceifa do trigo, querendo Sansão visitar sua mulher (para se reconciliar…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Juízes — narrativas dos juízes.
+
+A sucessão de infidelidades, opressões e libertações apresenta a instabilidade de Israel antes da monarquia.
+
+**Chave de leitura:** O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Juízes|Estudo de Juízes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Juízes 15#^1|Jz 15,1]] e [[Juízes 15#^20|Jz 15,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Juízes 15#^1|Jz 15,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

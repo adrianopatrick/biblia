@@ -62,15 +62,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Luz e esperança de governo justo.** A imagem da luz e a esperança ligada ao nascimento de um governante contrastam com a opressão. Mateus retoma a passagem ao apresentar a missão de Jesus na Galileia.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 9#^1|Is 9,1]]:** “Como no tempo passado humilhou a terra de Zabulon e a terra de Neftali, no tempo futuro cobrirá de glória o caminho do mar, o (país de) além-Jordão, a circunscrição dos gentios.”
+- **Centro — [[Isaías 9#^11|Is 9,11]]:** “O Senhor suscitará contra eles os adversários de Rasin, estimulará os seus inimigos,”
+- **Fecho — [[Isaías 9#^21|Is 9,21]]:** “Apesar de tudo isto, não se acha aplacado o seu furor, mas ainda está levantada a sua mão.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Isaías 9#^17|Is 9,17]]: “Por esta causa, o Senhor não porá a sua alegria nos seus jovens, e não se compadecerá dos seus órfãos, nem das suas viúvas,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Isaías 9#^7|Is 9,7]]: “O seu império se estenderá cada vez mais, e a paz não terá fim sobre o trono de Davide e sobre o seu reino. Estabelecê-lo-á…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Isaías 9#^20|Is 9,20]]: “Corta-se à direita, e fica-se com fome; devora-se à esquerda, e não se fica saciado; cada um devora a carne do seu próximo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Isaías 9#^8|Is 9,8]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Isaías 9#^1|Is 9,1]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Isaías 9#^9|Is 9,9]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 4#^15|Mt 4,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 1#^32|Lc 1,32]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 8#^12|Jo 8,12]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 9#^1|Is 9,1]] e [[Isaías 9#^21|Is 9,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Luz e esperança de governo justo”, e quais exigem maior aprofundamento?
+- [ ] Em [[Isaías 9#^17|Is 9,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

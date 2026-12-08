@@ -58,15 +58,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiastes 5#^1|Ecl 5,1]]:** “Não digas nada inconsideradamente, nem o teu coração se apresse a proferir palavras diante de Deus, porque Deus está no céu, e tu sobre a terra; portanto sejam poucas as tuas palavras.”
+- **Centro — [[Eclesiastes 5#^10|Ecl 5,10]]:** “Onde se multiplicam os bens, multiplicam-se também aqueles que os comem. E de que servem eles a quem os possui, senão para os ver com seus olhos?”
+- **Fecho — [[Eclesiastes 5#^19|Ecl 5,19]]:** “Não terá que pensar muito nos dias da sua vida, visto que Deus ocupa de delícias o seu coração.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Eclesiastes 5#^7|Ecl 5,7]]: “Se vires a opressão dos pobres e a violação do direito e da justiça, nalguma província, não te admires, porque o que está…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiastes 5#^7|Ecl 5,7]]: “Se vires a opressão dos pobres e a violação do direito e da justiça, nalguma província, não te admires, porque o que está…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiastes — reflexão sapiencial.
+
+A investigação sobre trabalho, tempo, morte e limites humanos questiona a pretensão de dominar o sentido da vida.
+
+**Chave de leitura:** Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiastes|Estudo de Eclesiastes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiastes 5#^1|Ecl 5,1]] e [[Eclesiastes 5#^19|Ecl 5,19]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiastes 5#^7|Ecl 5,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Acompanhar o argumento e suas tensões; não transformar uma frase isolada em conclusão definitiva sobre Deus ou a existência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

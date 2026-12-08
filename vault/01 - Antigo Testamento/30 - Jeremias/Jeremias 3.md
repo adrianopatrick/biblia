@@ -70,15 +70,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 3#^1|Jr 3,1]]:** “Diz-se: Se um homem repudiar a sua esposa, e se ela, separando-se dele, tomar outro marido, porventura poderá o primeiro voltar a tomá-la? Porventura não será considerada aquela mulher por…”
+- **Centro — [[Jeremias 3#^13|Jr 3,13]]:** “Reconhece, todavia, a tua maldade: prevaricaste contra o Senhor teu Deus, dirigiste os teus passos para os (deuses) estranhos debaixo de todas as árvores frondosas, não ouviste a minha voz,…”
+- **Fecho — [[Jeremias 3#^25|Jr 3,25]]:** “Dormiremos na nossa confusão e viveremos cobertos da nossa ignomínia, porque pecamos contra o Senhor nosso Deus, nós e nossos pais, desde a nossa mocidade até este dia, porque não ouvimos a…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 3#^6|Jr 3,6]]: “O Senhor disse-me nos dias do rei Josias: Não viste o que fez a rebelde Israel? Foi (adorar) sobre todos os altos montes e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Jeremias 3#^1|Jr 3,1]]: “Diz-se: Se um homem repudiar a sua esposa, e se ela, separando-se dele, tomar outro marido, porventura poderá o primeiro…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Jeremias 3#^16|Jr 3,16]]: “Depois que vos multiplicardes e crescerdes na terra naqueles dias, diz o Senhor, não se falará mais da arca da aliança do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Jeremias 3#^14|Jr 3,14]]: “Convertei-vos a mim, filhos rebeldes, diz o Senhor, porque eu sou vosso senhor. Tomar-vos-ei, um de cada cidade e dois de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Jeremias 3#^15|Jr 3,15]]: “Dar-vos-ei pastores segundo o meu coração, os quais vos apascentarão com inteligência e sabedoria.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 3#^17|Jr 3,17]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Jeremias 3#^14|Jr 3,14]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 3#^1|Jr 3,1]] e [[Jeremias 3#^25|Jr 3,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 3#^6|Jr 3,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

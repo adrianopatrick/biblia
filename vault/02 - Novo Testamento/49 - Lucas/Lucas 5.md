@@ -98,15 +98,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 5#^1|Lc 5,1]]:** “Um dia, comprimindo-se as multidões em volta dele para ouvir a palavra de Deus, Jesus estava junto do lago de Genesaré.”
+- **Centro — [[Lucas 5#^20|Lc 5,20]]:** “Vendo a sua fé, Jesus disse: "Ó homem, são-te perdoados os teus pecados!"”
+- **Fecho — [[Lucas 5#^39|Lc 5,39]]:** “Ninguém depois de ter bebido vinho velho, quer do novo, porque diz: O velho é melhor."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Lucas 5#^34|Lc 5,34]]: “Jesus respondeu-lhes: "Porventura podeis vós fazer jejuar os amigos do esposo, enquanto o esposo está com eles?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Lucas 5#^12|Lc 5,12]]: “Sucedeu que, encontrando-se Jesus numa cidade, apareceu um homem cheio de lepra, o qual, vendo Jesus, prostrou-se com o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Lucas 5#^20|Lc 5,20]]: “Vendo a sua fé, Jesus disse: "Ó homem, são-te perdoados os teus pecados!"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Lucas 5#^32|Lc 5,32]]: “Não vim chamar os justos, mas os pecadores à penitência."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Lucas 5#^30|Lc 5,30]]: “Os fariseus e os seus escribas murmuravam, dizendo aos discípulos de Jesus: "Porque comeis e bebeis vós com os publicanos e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 5#^1|Lc 5,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Lucas 5#^14|Lc 5,14]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Lucas 5#^8|Lc 5,8]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Lucas 5#^17|Lc 5,17]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Lucas 5#^17|Lc 5,17]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 5#^1|Lc 5,1]] e [[Lucas 5#^39|Lc 5,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lucas 5#^34|Lc 5,34]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -40,15 +40,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 16#^1|Js 16,1]]:** “A parte que tocou em sorte aos filhos de José foi desde o Jordão, defronte de Jericó, até às águas de Jericó, para o nascente; a seguir, rumo ao deserto que sobe de Jericó ao monte de Betel;”
+- **Centro — [[Josué 16#^6|Js 16,6]]:** “Os seus confins estendem-se até ao mar, do lado de Macmetat, que olha para o norte, dão volta pelo oriente para Tanatselo, e passa desde o oriente até Janoe;”
+- **Fecho — [[Josué 16#^10|Js 16,10]]:** “Os filhos de Efraim não exterminaram o Cananeu, que habitava em Gazer, e o Cananeu habitou até ao dia de hoje no meio de Efraim como tributário.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Josué 16#^1|Js 16,1]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Josué 16#^1|Js 16,1]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Josué 16#^1|Js 16,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/06 - Josué/Josué 15|Josué 15]] — unidade anterior.
+- [[01 - Antigo Testamento/06 - Josué/Josué 17|Josué 17]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 16#^1|Js 16,1]] e [[Josué 16#^10|Js 16,10]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jordão|Jordão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

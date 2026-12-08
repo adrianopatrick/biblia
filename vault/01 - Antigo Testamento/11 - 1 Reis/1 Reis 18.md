@@ -112,15 +112,83 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O confronto do culto.** O episódio de Elias denuncia a indecisão entre o Senhor e Baal. A manifestação da iniciativa divina não deve transformar o relato em autorização de violência religiosa por parte do leitor.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 18#^1|1Rs 18,1]]:** “Muito tempo depois dirigiu o Senhor a sua palavra a Elias, no terceiro ano, dizendo: Vai e apresenta-te diante de Acab, para eu fazer cair chuva sobre a terra.”
+- **Centro — [[1 Reis 18#^24|1Rs 18,24]]:** “Invocai vós os nomes dos vossos deuses, e eu invocarei o nome do meu Senhor; o Deus que ouvir, mandando fogo, esse seja considerado o (verdadeiro) Deus. Todo o povo, respondendo, disse:…”
+- **Fecho — [[1 Reis 18#^46|1Rs 18,46]]:** “a mão (ou virtude) do Senhor foi sobre Elias, o qual, tendo cingido os rins, corria adiante de Acab, até chegar a Jezrael.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Reis 18#^43|1Rs 18,43]]: “e disse ao seu criado: Vai, e olha para a banda do mar. Tendo este ido, e tendo olhado, disse: Não há nada. Elias disse-lhe…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[1 Reis 18#^24|1Rs 18,24]]: “Invocai vós os nomes dos vossos deuses, e eu invocarei o nome do meu Senhor; o Deus que ouvir, mandando fogo, esse seja…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Reis 18#^26|1Rs 18,26]]: “Eles, tendo tom ado o boi que lhes foi dado, sacrificaram-no e invocaram o nome de Baal, desde manhã até ao meio dia,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 Reis 18#^18|1Rs 18,18]]: “Elias respondeu: Não sou eu que perturbei Israel, mas és tu e a casa de teu pai, por terdes deixado os mandamentos do Senhor…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[1 Reis 18#^36|1Rs 18,36]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[1 Reis 18#^36|1Rs 18,36]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[1 Reis 18#^31|1Rs 18,31]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[1 Reis 18#^1|1Rs 18,1]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[1 Reis 18#^2|1Rs 18,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Tiago 5#^17|Tg 5,17]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Mateus 4#^10|Mt 4,10]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 18#^1|1Rs 18,1]] e [[1 Reis 18#^46|1Rs 18,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O confronto do culto”, e quais exigem maior aprofundamento?
+- [ ] Em [[1 Reis 18#^43|1Rs 18,43]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

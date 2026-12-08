@@ -60,15 +60,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 37#^1|Jr 37,1]]:** “O rei Sedecias, filho de Josias, reinou em lugar de Jeconias, filho de Joaquim, a quem Nabucodonosor Babilônia, estabeleceu rei no país de Judá.”
+- **Centro — [[Jeremias 37#^11|Jr 37,11]]:** “saiu Jeremias de Jerusalém para ir à terra de Benjamim, e repartir ali uma possessão com essa gente.”
+- **Fecho — [[Jeremias 37#^20|Jr 37,20]]:** “Ordenou então, o rei Sedecias que Jeremias fosse posto no vestíbulo da guarda e que se lhe desse uma fatia de pão cada dia, da rua dos Padeiros, até que todo o pão da cidade se consumisse.…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Jeremias 37#^19|Jr 37,19]]: “Agora, pois, ouve, te rogo, ó rei meu senhor. Ouve favoràvelmente a minha súplica, e não me remetas à casa de Jonatan, o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 37#^2|Jr 37,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 37#^4|Jr 37,4]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 37#^4|Jr 37,4]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 37#^1|Jr 37,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 37#^1|Jr 37,1]] e [[Jeremias 37#^20|Jr 37,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 37#^19|Jr 37,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

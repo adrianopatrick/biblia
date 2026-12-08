@@ -128,15 +128,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A água viva e a adoração.** O diálogo com a samaritana passa da água do poço à vida oferecida por Jesus e à adoração em espírito e verdade. A transformação da interlocutora em testemunha pertence ao movimento do relato.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 4#^1|Jo 4,1]]:** “Quando Jesus soube que os fariseus tinham ouvido que ele fazia mais discípulos e baptizava mais que João,”
+- **Centro — [[João 4#^28|Jo 4,28]]:** “A mulher, então, deixou o seu cântaro, foi à cidade e disse àquela gente:”
+- **Fecho — [[João 4#^54|Jo 4,54]]:** “Foi este o segundo milagre que Jesus fez, depois de ter vindo da Judeia para a Galileia.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[João 4#^51|Jo 4,51]]: “Quando já ia para casa, vieram os criados ao seu encontro, e deram-lhe a nova de que seu filho vivia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[João 4#^1|Jo 4,1]]: “Quando Jesus soube que os fariseus tinham ouvido que ele fazia mais discípulos e baptizava mais que João,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[João 4#^16|Jo 4,16]]: “Jesus disse-lhe: "Vai, chama teu marido e vem cá."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 4#^21|Jo 4,21]]: “Jesus disse-lhe: "Mulher, crê-me que é chegada a hora, em que não adorareis o Pai, nem nesta montanha, nem em Jerusalém.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[João 4#^14|Jo 4,14]]: “mas o que beber da água que eu lhe der, jamais terá sede: a água que eu lhe der, virá a ser nele uma fonte de água que salte…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 4#^1|Jo 4,1]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[João 4#^5|Jo 4,5]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 4#^20|Jo 4,20]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 4#^3|Jo 4,3]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[João 4#^4|Jo 4,4]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[João 4#^46|Jo 4,46]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 55#^1|Is 55,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 7#^37|Jo 7,37]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 8#^5|At 8,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 15, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 4#^1|Jo 4,1]] e [[João 4#^54|Jo 4,54]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A água viva e a adoração”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 4#^51|Jo 4,51]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

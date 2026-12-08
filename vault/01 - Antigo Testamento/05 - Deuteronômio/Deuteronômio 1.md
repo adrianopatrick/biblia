@@ -112,15 +112,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 1#^1|Dt 1,1]]:** “Estas são as palavras que Moisés disse a todo o Israel na banda dalém do Jordão, na planície do deserto, defronte do mar Vermelho, entre Faran, Tofel, Laban e Hasekoth, onde há muitíssimo…”
+- **Centro — [[Deuteronômio 1#^24|Dt 1,24]]:** “os quais, tendo-se posto a caminho, e tendo atravessado os montes, chegaram até ao Vale do Cacho: depois de explorada a terra,”
+- **Fecho — [[Deuteronômio 1#^46|Dt 1,46]]:** “Por isso ficastes muito tempo em Cadesbarne.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Deuteronômio 1#^1|Dt 1,1]]: “Estas são as palavras que Moisés disse a todo o Israel na banda dalém do Jordão, na planície do deserto, defronte do mar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Deuteronômio 1#^16|Dt 1,16]]: “Ao mesmo tempo, dei-lhes esta ordem: Ouvi-os, e julgai seguindo a justiça, quer se trate dum cidadão, quer dum estrangeiro.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Deuteronômio 1#^13|Dt 1,13]]: “Dai-me de entre vós homens sábios e experimentados, de uma vida provada nas vossas tribos, para que eu os constitua vossos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Deuteronômio 1#^1|Dt 1,1]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Deuteronômio 1#^8|Dt 1,8]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Deuteronômio 1#^8|Dt 1,8]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Deuteronômio 1#^8|Dt 1,8]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Deuteronômio 1#^38|Dt 1,38]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 1#^27|Dt 1,27]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Deuteronômio 1#^1|Dt 1,1]]); [[04 - Lugares Bíblicos/Horeb|Horeb]] ([[Deuteronômio 1#^2|Dt 1,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 1#^1|Dt 1,1]] e [[Deuteronômio 1#^46|Dt 1,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 1#^1|Dt 1,1]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

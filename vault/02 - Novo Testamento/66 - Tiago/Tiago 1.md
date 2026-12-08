@@ -74,15 +74,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Tiago 1#^1|Tg 1,1]]:** “Tiago, servo de Deus e do Senhor Jesus Cristo, às doze tribos da Dispersão, saúde.”
+- **Centro — [[Tiago 1#^14|Tg 1,14]]:** “Cada um é tentado pela sua própria concupiscência, que o atrai e alicia;”
+- **Fecho — [[Tiago 1#^27|Tg 1,27]]:** “A religião pura e sem mácula aos olhos de Deus e nosso Pai é esta: visitar os órfãos e as viúvas, nas suas tribulações, e conservar-se (cada um) puro de toda a mancha deste mundo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Tiago 1#^27|Tg 1,27]]: “A religião pura e sem mácula aos olhos de Deus e nosso Pai é esta: visitar os órfãos e as viúvas, nas suas tribulações, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Tiago 1#^18|Tg 1,18]]: “Por sua vontade nos gerou pela palavra da verdade, a fim de que sejamos como que as primícias das suas criaturas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Tiago 1#^3|Tg 1,3]]: “sabendo que a prova da vossa fé produz a constância.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Tiago 1#^20|Tg 1,20]]: “porque a ira do homem não cumpre a justiça de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Tiago 1#^25|Tg 1,25]]: “Mas quem fixar a sua vista na (doutrina do Evangelho que é a) lei perfeita da liberdade e perseverar nela, não sendo ouvinte…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Tiago 1#^1|Tg 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Tiago — exortação sapiencial apostólica.
+
+A fé é examinada por suas consequências na linguagem, no cuidado dos pobres, na justiça e na oração.
+
+**Chave de leitura:** Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Tiago|Estudo de Tiago]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Tiago 1#^1|Tg 1,1]] e [[Tiago 1#^27|Tg 1,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Tiago 1#^27|Tg 1,27]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

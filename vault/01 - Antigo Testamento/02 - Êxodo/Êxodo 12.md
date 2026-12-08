@@ -122,15 +122,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A Páscoa e sua memória.** A preparação da saída combina rito doméstico, sinal de proteção e memória para as gerações. O estudo cristão aproxima a Páscoa da entrega de Cristo, mantendo a realidade própria da libertação de Israel.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 12#^1|Ex 12,1]]:** “O Senhor disse também a Moisés e a Aarão na terra do Egipto:”
+- **Centro — [[Êxodo 12#^26|Ex 12,26]]:** “Quando os vossos filhos vos disserem: Que rito sagrado é este?”
+- **Fecho — [[Êxodo 12#^51|Ex 12,51]]:** “Naquele mesmo dia, o Senhor tirou da terra do Egipto os filhos de Israel, repartidos nas suas turmas.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Êxodo 12#^12|Ex 12,12]]: “Nessa noite eu passarei pela terra do Egipto, e ferirei (de morte) todo o primogênito na terra do Egipto, desde os homens…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Êxodo 12#^12|Ex 12,12]]: “Nessa noite eu passarei pela terra do Egipto, e ferirei (de morte) todo o primogênito na terra do Egipto, desde os homens…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Êxodo 12#^11|Ex 12,11]]: “Comê-lo-eis deste modo: Cingireis os vossos rins, tereis as sandálias nos pés e os bordões na mão, e comereis à pressa,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Êxodo 12#^27|Ex 12,27]]: “respondereis: É o sacrifício da Páscoa do Senhor, quando ele passou adiante as casas dos filhos de Israel no Egipto, ferindo…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Êxodo 12#^12|Ex 12,12]]: “Nessa noite eu passarei pela terra do Egipto, e ferirei (de morte) todo o primogênito na terra do Egipto, desde os homens…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 12#^1|Ex 12,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Êxodo 12#^1|Ex 12,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 12#^1|Ex 12,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 13#^8|Ex 13,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 5#^7|1Cor 5,7]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 22#^15|Lc 22,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 12#^1|Ex 12,1]] e [[Êxodo 12#^51|Ex 12,51]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A Páscoa e sua memória”, e quais exigem maior aprofundamento?
+- [ ] Em [[Êxodo 12#^12|Ex 12,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

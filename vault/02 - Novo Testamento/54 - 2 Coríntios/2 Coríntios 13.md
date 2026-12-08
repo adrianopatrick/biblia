@@ -46,15 +46,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Coríntios 13#^1|2Cor 13,1]]:** “Vou ter convosco pela terceira vez. Sobre a declaração de duas ou três testemunhas tudo será decidido.”
+- **Centro — [[2 Coríntios 13#^7|2Cor 13,7]]:** “Rogamos a Deus que não façais nenhum mal, não para que apareçamos como aprovados, mas a fim de que façais o bem, ainda que sejamos tidos como reprovados.”
+- **Fecho — [[2 Coríntios 13#^13|2Cor 13,13]]:** “A graça do Senhor Jesus Cristo, a caridade de Deus e a comunicação do Espírito Santo sejam com todos vós.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] — [[2 Coríntios 13#^13|2Cor 13,13]]: “A graça do Senhor Jesus Cristo, a caridade de Deus e a comunicação do Espírito Santo sejam com todos vós.”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Coríntios 13#^9|2Cor 13,9]]: “Alegramo-nos de ser fracos, enquanto vós sois fortes. E o que pedimos nas nossas orações, é a vossa perfeição.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[2 Coríntios 13#^5|2Cor 13,5]]: “Examinai-vos a vós mesmos, (vede) se estais firmes na fé. Provai-vos a vós mesmos. Acaso não conheceis que Jesus Cristo está…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Coríntios 13#^11|2Cor 13,11]]: “Quanto ao mais, irmãos, alegrai-vos, procurai ser perfeitos, encorajai-vos, tende o mesmo sentir, vivei em paz, e o Deus da…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Coríntios 13#^13|2Cor 13,13]]: “A graça do Senhor Jesus Cristo, a caridade de Deus e a comunicação do Espírito Santo sejam com todos vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Coríntios 13#^3|2Cor 13,3]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[2 Coríntios 13#^13|2Cor 13,13]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Santíssima Trindade. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Coríntios — carta apostólica.
+
+O ministério apostólico é apresentado entre reconciliação, fraqueza, generosidade e defesa de sua autenticidade.
+
+**Chave de leitura:** Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Coríntios|Estudo de 2 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Santíssima Trindade|CIC - Santíssima Trindade]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Coríntios 13#^1|2Cor 13,1]] e [[2 Coríntios 13#^13|2Cor 13,13]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Coríntios 13#^13|2Cor 13,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Santíssima Trindade|Santíssima Trindade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

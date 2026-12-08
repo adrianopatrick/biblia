@@ -56,15 +56,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Rute 3#^1|Rt 3,1]]:** “Ora, depois que Rute voltou para sua sogra, esta disse-lhe: Minha filha, eu quero procurar-te descanso, e o farei de modo que fiques bem.”
+- **Centro — [[Rute 3#^10|Rt 3,10]]:** “Ele disse: Filha, bendita sejas do Senhor, que excedeste a tua primeira bondade com esta de agora, pois que (sendo jovem) não buscaste jovens pobres ou ricos (mas aquele que a lei…”
+- **Fecho — [[Rute 3#^18|Rt 3,18]]:** “Noemi disse: Espera, filha, até vermos em que pára este negócio, porque aquele homem não descansará enquanto não cumprir o que prometeu.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Rute 3#^9|Rt 3,9]]: “e disse-lhe: Quem és tu? Ela respondeu: Sou Rute, tua serva. Estende a tua capa sobre a tua serva, porque és parente (de meu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Rute 3#^10|Rt 3,10]]: “Ele disse: Filha, bendita sejas do Senhor, que excedeste a tua primeira bondade com esta de agora, pois que (sendo jovem)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Rute 3#^12|Rt 3,12]]: “Não nego que sou teu parente, mas há outro mais próximo que eu.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Rute|Rute]] ([[Rute 3#^1|Rt 3,1]]); [[03 - Personagens Bíblicos/Noemi|Noemi]] ([[Rute 3#^18|Rt 3,18]]); [[03 - Personagens Bíblicos/Booz|Booz]] ([[Rute 3#^2|Rt 3,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Rute — narrativa familiar.
+
+A lealdade de Rute a Noemi e sua acolhida por Booz ligam vulnerabilidade, parentesco e a linhagem de Davi.
+
+**Chave de leitura:** Acompanhar o lugar da estrangeira e os mecanismos de cuidado familiar, sem confundir costumes antigos com normas universais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Rute|Estudo de Rute]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Rute 3#^1|Rt 3,1]] e [[Rute 3#^18|Rt 3,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Rute 3#^9|Rt 3,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Rute|Rute]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar o lugar da estrangeira e os mecanismos de cuidado familiar, sem confundir costumes antigos com normas universais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

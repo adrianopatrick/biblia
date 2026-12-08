@@ -96,15 +96,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Reis 15#^1|2Rs 15,1]]:** “No ano vinte e sete de Jeroboão, rei de Israel, reinou Azarias, filho de Amasias, rei de Judá;”
+- **Centro — [[2 Reis 15#^20|2Rs 15,20]]:** “Manaem fez pagar este dinheiro a todas as pessoas poderosas e ricas, para o dar ao rei dos Assírios, cinquenta siclos de prata por cabeça. Então o rei dos Assírios retirou-se, sem se…”
+- **Fecho — [[2 Reis 15#^38|2Rs 15,38]]:** “Joatão adormeceu com seus pais, e foi sepultado com eles na cidade de Davide, seu pai. Em seu lugar reinou seu filho Acaz.”
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Reis 15#^2|2Rs 15,2]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[2 Reis 15#^8|2Rs 15,8]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/12 - 2 Reis/2 Reis 14|2 Reis 14]] — unidade anterior.
+- [[01 - Antigo Testamento/12 - 2 Reis/2 Reis 16|2 Reis 16]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Reis — narrativa monárquica e profética.
+
+A atuação de Eliseu e a história dos reinos conduzem às quedas de Samaria e Jerusalém.
+
+**Chave de leitura:** Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Reis|Estudo de 2 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Reis 15#^1|2Rs 15,1]] e [[2 Reis 15#^38|2Rs 15,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -80,15 +80,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A sabedoria pedida como dom.** A oração e a comparação com outros bens apresentam a sabedoria como dom superior ao poder e à riqueza. A linguagem de sua atuação deve ser lida dentro do discurso sapiencial antes de qualquer aproximação cristológica.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sabedoria 7#^1|Sb 7,1]]:** “Também eu por certo sou um homem mortal, semelhante a todos os outros, e da descendência daquele que primeiro foi formado de terra.”
+- **Centro — [[Sabedoria 7#^16|Sb 7,16]]:** “Estamos na mão dele, nós e as nossas palavras, e toda a vossa sabedoria e habilidade no agir.”
+- **Fecho — [[Sabedoria 7#^30|Sb 7,30]]:** “porque à luz sucede a noite, mas a malícia nada pode contra a sabedoria.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Sabedoria 7#^4|Sb 7,4]]: “Envolto em faixas fui criado, e com grandes cuidados.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sabedoria 7#^20|Sb 7,20]]: “a natureza dos animais e os instintos dos brutos, a força dos espíritos e os raciocínios dos homens, as variedades das…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Sabedoria 7#^15|Sb 7,15]]: “Que Deus me conceda a graça de falar segundo desejo, e ter pensamentos dignos dos dons que recebi, porque ele é o guia da…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Sabedoria 7#^7|Sb 7,7]]: “Por isso pedi a prudência, e ela me foi dada; invoquei (o Senhor) e veio a mira o espírito da sabedoria.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[1 Reis 3#^9|1Rs 3,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Tiago 1#^5|Tg 1,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Colossenses 1#^15|Cl 1,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sabedoria — discurso sapiencial.
+
+Justiça, destino dos justos, busca da sabedoria e releitura do êxodo são articulados como instrução de vida.
+
+**Chave de leitura:** Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Sabedoria|Estudo de Sabedoria]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sabedoria 7#^1|Sb 7,1]] e [[Sabedoria 7#^30|Sb 7,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A sabedoria pedida como dom”, e quais exigem maior aprofundamento?
+- [ ] Em [[Sabedoria 7#^4|Sb 7,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

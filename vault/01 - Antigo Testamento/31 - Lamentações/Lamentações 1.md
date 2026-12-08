@@ -64,15 +64,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lamentações 1#^1|Lm 1,1]]:** “ALEF. Como assim está sentada solitária, a cidade (antes) cheia de povo! Tornou-se como uma viúva grande entre as nações; a princesa (outrora) das províncias ficou sujeita ao tributo.”
+- **Centro — [[Lamentações 1#^12|Lm 1,12]]:** “LAMED. Ó vós todos os que passais pelo caminho, atendei e vede se há dor semelhante à dor que me atormenta, com que o Senhor me afligiu no dia sua ardente cólera.”
+- **Fecho — [[Lamentações 1#^22|Lm 1,22]]:** “TAU. Põe diante de ti toda a sua malícia e trata-os como me trataste por causa de todas as minhas iniquidades. Porque os meus gemidos são incessantes e o meu coração desfalece.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Lamentações 1#^1|Lm 1,1]]: “ALEF. Como assim está sentada solitária, a cidade (antes) cheia de povo! Tornou-se como uma viúva grande entre as nações; a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Lamentações 1#^1|Lm 1,1]]: “ALEF. Como assim está sentada solitária, a cidade (antes) cheia de povo! Tornou-se como uma viúva grande entre as nações; a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Lamentações 1#^18|Lm 1,18]]: “SADE. Justo é o Senhor, porque fui rebelde aos seus preceitos. Ouvi, todos os povos, e vede a minha dor; as minhas virgens e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Lamentações 1#^17|Lm 1,17]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Lamentações 1#^7|Lm 1,7]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Lamentações 1#^4|Lm 1,4]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lamentações — poesia de lamentação.
+
+A ruína de Jerusalém é transformada em lamento, exame da dor e súplica.
+
+**Chave de leitura:** Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Lamentações|Estudo de Lamentações]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lamentações 1#^1|Lm 1,1]] e [[Lamentações 1#^22|Lm 1,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lamentações 1#^1|Lm 1,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

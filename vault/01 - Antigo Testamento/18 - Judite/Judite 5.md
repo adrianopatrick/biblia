@@ -78,15 +78,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judite 5#^1|Jt 5,1]]:** “Avisaram Holofernes, chefe do exército dos Assírios, de que os filhos de Israel se preparavam para resistir e que tinham fechado as passagens dos montes.”
+- **Centro — [[Judite 5#^15|Jt 5,15]]:** “Ali as fontes amargosas tornaram-se doces para eles beberem, e por espaço de quarenta anos receberam do céu o alimento.”
+- **Fecho — [[Judite 5#^29|Jt 5,29]]:** “a fim de que toda a gente saiba que Nabucodonosor é o deus da terra e que, fora ele, não há outro.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Judite 5#^7|Jt 5,7]]: “habitou primeiramente na Mesopotâmia. porque não quiseram seguir os deuses de seus pais, que moravam na terra dos Caldeus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Judite 5#^14|Jt 5,14]]: “Depois de saírem do Mar Vermelho, acamparam nos desertos do monte Sinai, onde nunca homem algum pôde habitar, onde ninguém…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Judite 5#^9|Jt 5,9]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Judite 5#^23|Jt 5,23]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Judite 5#^14|Jt 5,14]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judite — narrativa de libertação.
+
+Judite assume o risco de intervir na crise de sua cidade, enquanto a narrativa destaca oração, coragem e libertação.
+
+**Chave de leitura:** Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Judite|Estudo de Judite]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judite 5#^1|Jt 5,1]] e [[Judite 5#^29|Jt 5,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judite 5#^7|Jt 5,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

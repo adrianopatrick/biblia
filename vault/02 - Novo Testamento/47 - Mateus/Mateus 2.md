@@ -66,15 +66,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 2#^1|Mt 2,1]]:** “Tendo pois nascido Jesus em Belém de Judá, tempo do rei Herodes, eis que uns magos vieram do Oriente a Jerusalém,”
+- **Centro — [[Mateus 2#^12|Mt 2,12]]:** “Em seguida, avisados por Deus em sonhos para não tornarem a Herodes, voltaram por outro caminho para a sua terra.”
+- **Fecho — [[Mateus 2#^23|Mt 2,23]]:** “e foi habitar numa cidade chamada Nazaré, cumprindo-se deste modo o que tinha sido predito pelos profetas: Será chamado Nasareno (Is 11, 1).”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 2#^1|Mt 2,1]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Mateus 2#^17|Mt 2,17]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Mateus 2#^13|Mt 2,13]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Mateus 2#^1|Mt 2,1]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Mateus 2#^1|Mt 2,1]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[Mateus 2#^23|Mt 2,23]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Mateus 2#^22|Mt 2,22]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[02 - Novo Testamento/47 - Mateus/Mateus 1|Mateus 1]] — unidade anterior.
+- [[02 - Novo Testamento/47 - Mateus/Mateus 3|Mateus 3]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 2#^1|Mt 2,1]] e [[Mateus 2#^23|Mt 2,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

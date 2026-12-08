@@ -96,15 +96,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 20#^1|At 20,1]]:** “Depois que o tumulto cessou, chamando Paulo os discípulos e fazendo-lhes uma exortação, despediu-se e partiu para ir à Macedônia.”
+- **Centro — [[Atos dos Apóstolos 20#^20|At 20,20]]:** “Sabeis que nada tenho negligenciado do que podia ser-vos útil, pregando-vos e instruindo-vos publicamente, e pelas casas,”
+- **Fecho — [[Atos dos Apóstolos 20#^38|At 20,38]]:** “aflitos principalmente pela palavra que tinha dito que não tornariam mais a ver a sua face. Em seguida acompanharam-no até ao navio.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 20#^36|At 20,36]]: “Dito isto, pôs-se de joelhos e orou com todos eles.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 20#^21|At 20,21]]: “anunciando aos Judeus e aos gentios a conversão a Deus e a fé em Nosso Senhor Jesus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Atos dos Apóstolos 20#^21|At 20,21]]: “anunciando aos Judeus e aos gentios a conversão a Deus e a fé em Nosso Senhor Jesus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Atos dos Apóstolos 20#^24|At 20,24]]: “Porém, de qualquer modo, a minha vida importa-me pouco, contanto que termine a minha carreira e a missão que recebi do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Atos dos Apóstolos 20#^1|At 20,1]]: “Depois que o tumulto cessou, chamando Paulo os discípulos e fazendo-lhes uma exortação, despediu-se e partiu para ir à…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 20#^21|At 20,21]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 20#^23|At 20,23]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 20#^1|At 20,1]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Atos dos Apóstolos 20#^4|At 20,4]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 20#^16|At 20,16]]); [[04 - Lugares Bíblicos/Éfeso|Éfeso]] ([[Atos dos Apóstolos 20#^16|At 20,16]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 20#^1|At 20,1]] e [[Atos dos Apóstolos 20#^38|At 20,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 20#^36|At 20,36]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

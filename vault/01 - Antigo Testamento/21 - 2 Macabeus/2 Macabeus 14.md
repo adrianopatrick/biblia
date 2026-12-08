@@ -112,15 +112,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 14#^1|2Mc 14,1]]:** “Passados três anos. Judas e os seus amigos souberam que Demétrio, filho de Seleuco, tinha vindo pelo porto de Tripoli com um poderoso exército e navios,”
+- **Centro — [[2 Macabeus 14#^24|2Mc 14,24]]:** “Tinha sempre Judas consigo, sentindo inclinação para a sua pessoa.”
+- **Fecho — [[2 Macabeus 14#^46|2Mc 14,46]]:** “depois, posto sobre um escarpado penedo, já perdido quase todo o sangue, tirando as suas entranhas, com ambas as mãos as lançou sobre a multidão (inimiga), invocando o Senhor da vida e da…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Macabeus 14#^3|2Mc 14,3]]: “Ora um certo Alcimo, que tinha sido sumo sacerdote e que voluntariamente se havia manchado no tempo da introdução dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Macabeus 14#^23|2Mc 14,23]]: “Fixou, então, Nicanor a sua residência em Jerusalém, onde nada fez contra a justiça; até mesmo despediu a multidão de tropas…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 14#^23|2Mc 14,23]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[2 Macabeus 14#^27|2Mc 14,27]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 14#^1|2Mc 14,1]] e [[2 Macabeus 14#^46|2Mc 14,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 14#^3|2Mc 14,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

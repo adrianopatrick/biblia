@@ -88,15 +88,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A expiação e o santuário.** Os ritos de expiação tratam do santuário, do sacerdócio e da comunidade. A Carta aos Hebreus aproxima e distingue esse sistema cultual da entrega de Cristo; a leitura exige observar tanto continuidade de imagens como diferença de realização.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 16#^1|Lv 16,1]]:** “O Senhor falou a Moisés depois da morte dos dois filhos de Aarão, que foram mortos por terem oferecido um fogo estranho;”
+- **Centro — [[Levítico 16#^18|Lv 16,18]]:** “Quando tiver saído para o altar, que está diante do Senhor, ore por si e tomando do sangue do novilho e do bode, derrame-o sobre as pontas do altar ao redor:”
+- **Fecho — [[Levítico 16#^34|Lv 16,34]]:** “Será para vós lei perpétua, o fazer oração uma ver por ano pelos filhos de Israel e por todos os seus pecados. Fez-se como o Senhor tinha ordenado a Moisés,”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Levítico 16#^3|Lv 16,3]]: “Eis o rito que Aarão observará, ao entrar no santuário: Oferecerá um novilho pelo pecado, e um carneiro em holocausto.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Levítico 16#^11|Lv 16,11]]: “Celebradas estas coisas segundo o rito, oferecerá o novilho, e, orando por si e pela sua casa, o imolará;”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 16#^1|Lv 16,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Levítico 16#^1|Lv 16,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Hebreus 9#^7|Hb 9,7]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 9#^12|Hb 9,12]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 10#^10|Hb 10,10]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 16#^1|Lv 16,1]] e [[Levítico 16#^34|Lv 16,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A expiação e o santuário”, e quais exigem maior aprofundamento?
+- [ ] Em [[Levítico 16#^3|Lv 16,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

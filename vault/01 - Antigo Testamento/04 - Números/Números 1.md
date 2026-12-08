@@ -128,15 +128,68 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 1#^1|Nm 1,1]]:** “O Senhor falou a Moisés no deserto do Sinai, no tabernáculo da reunião, no primeiro dia do segundo mês, no segundo ano depois da saída dos filhos de Israel do Egito, dizendo:”
+- **Centro — [[Números 1#^28|Nm 1,28]]:** “Dos filhos de Issacar, seguido as suas famílias, segundo as suas casas patriarcais, contando os nomes de cada um deles, dos vinte anos para cima, de todos os que podiam ir à guerra,”
+- **Fecho — [[Números 1#^54|Nm 1,54]]:** “Os filhos de Israel, pois, fizeram tudo conforme o Senhor tinha mandado a Moisés.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 1#^1|Nm 1,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Números 1#^3|Nm 1,3]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 1#^1|Nm 1,1]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Números 1#^1|Nm 1,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/04 - Números/Números 2|Números 2]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 1#^1|Nm 1,1]] e [[Números 1#^54|Nm 1,54]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

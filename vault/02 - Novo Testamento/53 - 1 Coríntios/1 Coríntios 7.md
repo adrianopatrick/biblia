@@ -100,15 +100,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Coríntios 7#^1|1Cor 7,1]]:** “Quanto àquelas coisas sobre que me escrevestes, (digo que) é bom para o homem não tocar mulher;”
+- **Centro — [[1 Coríntios 7#^21|1Cor 7,21]]:** “Foste chamado, sendo servo? Não te dê isso cuidado; ainda que possas tornar-te livre, escolhe antes servir.”
+- **Fecho — [[1 Coríntios 7#^40|1Cor 7,40]]:** “Porém, será mais feliz se permanecer assim, conforme o meu conselho. Ora julgo que também eu tenho o Espírito de Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[1 Coríntios 7#^2|1Cor 7,2]]: “mas, por causa da fornicação, cada um tenha a sua mulher, e cada uma tenha o seu marido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[1 Coríntios 7#^8|1Cor 7,8]]: “Digo aos não casados e às viúvas que lhes é bom permanecer assim, como também eu.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Coríntios 7#^5|1Cor 7,5]]: “Não vos recuseis um ao outro, senão de comum acordo, durante algum tempo, para vos aplicardes à oração; e de novo tornai a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Coríntios 7#^17|1Cor 7,17]]: “Somente cada um proceda conforme o Senhor lhe deu, e cada um conforme Deus o chamou (à fé): é assim que eu ordeno em todas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Coríntios 7#^8|1Cor 7,8]]: “Digo aos não casados e às viúvas que lhes é bom permanecer assim, como também eu.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Coríntios 7#^22|1Cor 7,22]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[1 Coríntios 7#^40|1Cor 7,40]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Coríntios — carta apostólica.
+
+Conflitos comunitários levam Paulo a tratar de unidade, moral, culto, carismas e ressurreição.
+
+**Chave de leitura:** Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Coríntios|Estudo de 1 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Coríntios 7#^1|1Cor 7,1]] e [[1 Coríntios 7#^40|1Cor 7,40]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Coríntios 7#^2|1Cor 7,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -126,15 +126,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Reconhecer o Ressuscitado e compreender as Escrituras.** O túmulo, o caminho de Emaús e o encontro comunitário conduzem da perplexidade ao testemunho. A leitura das Escrituras e o partir do pão participam desse reconhecimento.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 24#^1|Lc 24,1]]:** “No primeiro dia da semana, foram muito cedo ao sepulcro, levando os aromas que tinham preparado.”
+- **Centro — [[Lucas 24#^27|Lc 24,27]]:** “Em seguida, começando por Moisés, e discorrendo por todos os profetas, explicava-lhes o que dele se encontrava dito em todas as Escrituras.”
+- **Fecho — [[Lucas 24#^53|Lc 24,53]]:** “e estavam continuamente no templo, louvando a Deus.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Lucas 24#^25|Lc 24,25]]: “Então Jesus disse-lhes: "Ó estultos e tardos do coração para crer tudo o que anunciaram os profetas”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Lucas 24#^47|Lc 24,47]]: “e que em seu nome se pregasse a penitência e a remissão dos pecados a todas as nações, começando por Jerusalém.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Lucas 24#^6|Lc 24,6]]: “Ele não está aqui, ressuscitou. Lembrai-vos do que ele vos disse, quando estava na Galileia:”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Lucas 24#^10|Lc 24,10]]: “As que referiam aos Apóstolos estas coisas eram Maria Madalena, Joana, Maria, mãe de Tiago, e as outras, que estavam com…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 24#^3|Lc 24,3]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Lucas 24#^27|Lc 24,27]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Lucas 24#^12|Lc 24,12]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Lucas 24#^13|Lc 24,13]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Lucas 24#^6|Lc 24,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 20#^19|Jo 20,19]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 1#^3|At 1,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 15#^5|1Cor 15,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 24#^1|Lc 24,1]] e [[Lucas 24#^53|Lc 24,53]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Reconhecer o Ressuscitado e compreender as Escrituras”, e quais exigem maior aprofundamento?
+- [ ] Em [[Lucas 24#^25|Lc 24,25]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

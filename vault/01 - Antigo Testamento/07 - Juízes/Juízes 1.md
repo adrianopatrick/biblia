@@ -92,15 +92,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Juízes 1#^1|Jz 1,1]]:** “Depois da morte de Josué, os filhos de Israel consultaram o Senhor, dizendo: Quem marchará à nossa frente contra o Cananeu, e será o nosso chefe na guerra?”
+- **Centro — [[Juízes 1#^19|Jz 1,19]]:** “O Senhor foi com Judá, e este apoderou-se das montanhas, porém não pôde derrotar os que habitavam no vale, porque estes tinham carros de ferro.”
+- **Fecho — [[Juízes 1#^36|Jz 1,36]]:** “Os limites do Amorreu eram desde a subida do Escorpião, e desde Sela para cima.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Juízes 1#^14|Jz 1,14]]: “Indo ela em viagem, sugeriu-lhe seu marido que pedisse a seu pai um campo. Ao descer do jumento, Caleb disse-lhe: Que tens?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Juízes 1#^24|Jz 1,24]]: “viram sair da cidade um homem, e disseram-lhe: Mostra-nos a entrada da cidade, que usaremos de misericórdia contigo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Juízes 1#^16|Jz 1,16]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Juízes 1#^1|Jz 1,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Juízes 1#^7|Jz 1,7]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Juízes 1#^22|Jz 1,22]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Juízes — narrativas dos juízes.
+
+A sucessão de infidelidades, opressões e libertações apresenta a instabilidade de Israel antes da monarquia.
+
+**Chave de leitura:** O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Juízes|Estudo de Juízes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Juízes 1#^1|Jz 1,1]] e [[Juízes 1#^36|Jz 1,36]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Juízes 1#^14|Jz 1,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -92,15 +92,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 1#^1|2Mc 1,1]]:** “Aos irmãos Judeus, que estão no Egipto, os Judeus seus irmãos, que estão em Jerusalém e no país da Judeia, saúde e venturosa paz!”
+- **Centro — [[2 Macabeus 1#^19|2Mc 1,19]]:** “Com efeito, quando nossos pais foram levados cativos para a Pérsia, os sacerdotes de então, tementes a Deus, tirando o fogo que estava sobre o altar, esconderam-no secretamente no fundo dum…”
+- **Fecho — [[2 Macabeus 1#^36|2Mc 1,36]]:** “Os companheiros de Neemias chamaram a este lugar Neftar, que quer dizer Purificação; porém há muitos que lhe chamam Neftai.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Macabeus 1#^24|2Mc 1,24]]: “A oração era esta: Senhor, Senhor Deus, criador de todas as coisas, terrível e forte, justo e misericordioso, que és o único…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Macabeus 1#^2|2Mc 1,2]]: “Deus vos encha de bens e se lembre da aliança que fez com Abraão, Isaac e Jacob, seus fiéis servos!”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Macabeus 1#^8|2Mc 1,8]]: “Foi queimada a porta (do templo) e derramado sangue inocente. Então fizemos oração ao Senhor e fomos ouvidos; oferecemos o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Macabeus 1#^5|2Mc 1,5]]: “Ouça as vossas orações e se reconcilie convosco, e vos não desampare no tempo da aflição.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Macabeus 1#^3|2Mc 1,3]]: “Que vos dê a todos um coração disposto a adorá-lo e a cumprir os seus preceitos, com grandeza de alma e generosidade.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Macabeus 1#^29|2Mc 1,29]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[2 Macabeus 1#^2|2Mc 1,2]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[2 Macabeus 1#^2|2Mc 1,2]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[2 Macabeus 1#^2|2Mc 1,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Macabeus 1#^1|2Mc 1,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 1#^1|2Mc 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 1#^1|2Mc 1,1]] e [[2 Macabeus 1#^36|2Mc 1,36]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 1#^24|2Mc 1,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

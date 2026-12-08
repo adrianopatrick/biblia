@@ -116,15 +116,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Juízes 20#^1|Jz 20,1]]:** “Saíram pois todos os filhos de Israel, e juntaram-se como um só homem na presença do Senhor em Masfa, desde Dan a Rersabée, e até à terra de Galaad;”
+- **Centro — [[Juízes 20#^25|Jz 20,25]]:** “os filhos de Benjamim saíram com ímpeto das portas de Gabaa ao seu encontro, e fizeram neles tão grande mortandade, que derrubaram dezoito mil guerreiros.”
+- **Fecho — [[Juízes 20#^48|Jz 20,48]]:** “Os filhos de Israel, tendo voltado, passaram ao fio da espada tudo o que restava na cidade, desde os homens até aos animais, a tudo o que encontraram. Todas as cidades e aldeias de Benjamim…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Juízes 20#^3|Jz 20,3]]: “Os filhos de Benjamim não ignoraram que os filhos de Israel tinham subido a Masfa. O Levita, marido da mulher (que fora)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Juízes 20#^48|Jz 20,48]]: “Os filhos de Israel, tendo voltado, passaram ao fio da espada tudo o que restava na cidade, desde os homens até aos animais,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Juízes 20#^27|Jz 20,27]]: “e consultaram-no. Naquele tempo a arca da aliança de Deus estava lá,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Juízes 20#^26|Jz 20,26]]: “Pelo que todos os filhos de Israel foram à casa de Deus e, sentados, choravam diante do Senhor; jejuaram aquele dia, até à…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Juízes 20#^28|Jz 20,28]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Juízes 20#^31|Jz 20,31]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Juízes — narrativas dos juízes.
+
+A sucessão de infidelidades, opressões e libertações apresenta a instabilidade de Israel antes da monarquia.
+
+**Chave de leitura:** O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Juízes|Estudo de Juízes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Juízes 20#^1|Jz 20,1]] e [[Juízes 20#^48|Jz 20,48]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Juízes 20#^3|Jz 20,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Aarão|Aarão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -160,15 +160,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Esdras 2#^1|Esd 2,1]]:** “Estes são os filhos da Província (da Judeia), que, tendo sido levados cativos para Babilônia por Nabucodonosor, rei de Babilônia, voltaram para Jerusalém e para a Judeia, cada um para a sua…”
+- **Centro — [[Esdras 2#^36|Esd 2,36]]:** “Sacerdotes: Filhos de Jadaia da casa de Josué, novecentos e setenta e três;”
+- **Fecho — [[Esdras 2#^70|Esd 2,70]]:** “Os sacerdotes, os Levitas, os do povo, os cantores, os porteiros e os Natineus estabeleceram-se nas suas cidades. Todo o Israel (habitou) nas suas cidades.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Josué|Josué]] ([[Esdras 2#^2|Esd 2,2]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Esdras 2#^55|Esd 2,55]]); [[03 - Personagens Bíblicos/Tobias|Tobias]] ([[Esdras 2#^60|Esd 2,60]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Esdras 2#^1|Esd 2,1]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Esdras 2#^21|Esd 2,21]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Esdras 2#^1|Esd 2,1]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Esdras 2#^34|Esd 2,34]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Esdras 2#^28|Esd 2,28]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/15 - Esdras/Esdras 1|Esdras 1]] — unidade anterior.
+- [[01 - Antigo Testamento/15 - Esdras/Esdras 3|Esdras 3]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Esdras — narrativa do retorno e documentos.
+
+O retorno do exílio, a reconstrução do templo e a leitura da Lei reorganizam a comunidade.
+
+**Chave de leitura:** Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Esdras|Estudo de Esdras]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Esdras 2#^1|Esd 2,1]] e [[Esdras 2#^70|Esd 2,70]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Josué|Josué]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

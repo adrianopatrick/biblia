@@ -56,15 +56,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Pedro 3#^1|2Pd 3,1]]:** “Caríssimos, eis que esta é a segunda epístola que vos escrevo; em ambas procuro despertar em vós, com lembranças, uma sã inteligência.”
+- **Centro — [[2 Pedro 3#^10|2Pd 3,10]]:** “Todavia, como um ladrão, virá o dia do Senhor, no qual passarão os céus com grande estrondo, e os elementos com o calor se dissolverão e a terra como as obras que há nela será consumida.”
+- **Fecho — [[2 Pedro 3#^18|2Pd 3,18]]:** “mas crescei na graça e no conhecimento do nosso Senhor e Salvador Jesus Cristo. A ele (seja dada) glória, agora e no dia da eternidade.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Pedro 3#^4|2Pd 3,4]]: “Dirão: "Onde está a promessa da sua vinda? Desde que os (nossos) pais morreram, tudo continua como no princípio da criação."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[2 Pedro 3#^16|2Pd 3,16]]: “como aliás faz em todas as suas cartas, em que fala disto, nas quais há alguns pontos difíceis de entender, que os indoutos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[2 Pedro 3#^9|2Pd 3,9]]: “Não retarda o Senhor a sua promessa, como alguns pensam, mas usa de paciência convosco, não querendo que nenhum pereça, mas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Pedro 3#^13|2Pd 3,13]]: “Realmente esperamos, segundo a sua promessa, novos céus e uma nova terra, nos quais habite a justiça.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Pedro 3#^18|2Pd 3,18]]: “mas crescei na graça e no conhecimento do nosso Senhor e Salvador Jesus Cristo. A ele (seja dada) glória, agora e no dia da…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Pedro 3#^18|2Pd 3,18]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[2 Pedro 3#^15|2Pd 3,15]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Pedro — carta apostólica.
+
+A memória apostólica, o discernimento dos falsos mestres e a esperança da consumação orientam a vida cristã.
+
+**Chave de leitura:** Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Pedro|Estudo de 2 Pedro]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Pedro 3#^1|2Pd 3,1]] e [[2 Pedro 3#^18|2Pd 3,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Pedro 3#^4|2Pd 3,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

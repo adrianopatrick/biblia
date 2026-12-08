@@ -1,0 +1,47 @@
+{
+  "nota": "Auditoria auxiliar das introduções. Apenas respostas acessíveis são incluídas; outras consultas receberam HTTP 403 e não foram tratadas como fontes lidas. O conteúdo bíblico permanece exclusivamente o JSON fixado.",
+  "verificado_em": "2026-12-08",
+  "introducoes_acessiveis": {
+    "GEN": {
+      "url": "https://bible.usccb.org/bible/genesis/0",
+      "title": "Genesis, THE BOOK OF GENESIS | USCCB",
+      "http_status": 200,
+      "sha256_consulta": "18777c552f99245f0fd3a35318dad3b817b87211a30f9b59e941cbe94a968989",
+      "verificado_em": "2026-12-08"
+    },
+    "EXO": {
+      "url": "https://bible.usccb.org/bible/exodus/0",
+      "title": "Exodus, THE BOOK OF EXODUS | USCCB",
+      "http_status": 200,
+      "sha256_consulta": "8c2781e69baa0ebafb1078a95e5504d6a7fc7e0b17c974b4a6bd8faa99afac32",
+      "verificado_em": "2026-12-08"
+    },
+    "LEV": {
+      "url": "https://bible.usccb.org/bible/leviticus/0",
+      "title": "Leviticus, THE BOOK OF LEVITICUS | USCCB",
+      "http_status": 200,
+      "sha256_consulta": "45fe3dec2234e54bbdc94fe7ab53629f47737122ad8642faffd155da734479f6",
+      "verificado_em": "2026-12-08"
+    },
+    "NUM": {
+      "url": "https://bible.usccb.org/bible/numbers/0",
+      "title": "Numbers, THE BOOK OF NUMBERS | USCCB",
+      "http_status": 200,
+      "sha256_consulta": "7eb40eab516f21f41766beb9541f9208438a02f98c0e0d9454db034f3dd93452",
+      "verificado_em": "2026-12-08"
+    }
+  },
+  "consultas_bloqueadas": 69,
+  "fontes_patristicas": [
+    "https://www.newadvent.org/fathers/0103420.htm",
+    "https://www.newadvent.org/fathers/12021.htm",
+    "https://www.newadvent.org/fathers/12023.htm",
+    "https://www.newadvent.org/fathers/1701.htm",
+    "https://www.newadvent.org/fathers/1801.htm",
+    "https://www.newadvent.org/fathers/1801103.htm",
+    "https://www.newadvent.org/fathers/1801104.htm",
+    "https://www.newadvent.org/fathers/32011.htm",
+    "https://www.newadvent.org/fathers/32012.htm",
+    "https://www.newadvent.org/fathers/32016.htm"
+  ]
+}

@@ -112,15 +112,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 50#^1|Jr 50,1]]:** “Palavra que o Senhor pronunciou acerca de Babilônia e da terra dos Caldeus por intermédio do profeta Jeremias:”
+- **Centro — [[Jeremias 50#^24|Jr 50,24]]:** “Eu te enredei, ó Babilônia, e tu foste tomada sem saberes: foste surpreendida e apanhada, porque provocaste o Senhor.”
+- **Fecho — [[Jeremias 50#^46|Jr 50,46]]:** “À voz da tomada de Babilônia, a terra foi abalada, e gritos foram ouvidos entre as nações.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 50#^2|Jr 50,2]]: “Anunciai entre as nações, fazei-lho ouvir; levantai a bandeira, publicai-o, não lho encobrais, dizei; Babilônia foi tomada,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Jeremias 50#^5|Jr 50,5]]: “Perguntarão qual é o caminho que leva a Sião, para onde voltarão o seu rosto. Vinde, liguemo-nos ao Senhor com uma eterna…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Jeremias 50#^7|Jr 50,7]]: “Todos os que as encontravam devoravam-nas; os seus inimigos diziam: Não somos culpados, porque elas pecaram contra o Senhor,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Jeremias 50#^35|Jr 50,35]]: “Espada contra os Caldeus, diz o Senhor, e contra os moradores de Babilônia, contra os seus chefes e sábios!”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 50#^1|Jr 50,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Jeremias 50#^44|Jr 50,44]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 50#^1|Jr 50,1]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Jeremias 50#^5|Jr 50,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 50#^1|Jr 50,1]] e [[Jeremias 50#^46|Jr 50,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 50#^2|Jr 50,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -70,15 +70,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judas 1#^1|Jd 1,1]]:** “Judas, servo de Jesus Cristo e irmão de Tiago, aos eleitos, amados por Deus Pai e guardados por Jesus Cristo.”
+- **Centro — [[Judas 1#^13|Jd 1,13]]:** “ondas furiosas do mar, que arrojam as espumas da sua torpeza, estrelas errantes, para quem espessas trevas estão reservadas por toda a eternidade.”
+- **Fecho — [[Judas 1#^25|Jd 1,25]]:** “ao Deus único, Salvador nosso, por Jesus Cristo Nosso Senhor, seja dada glória, magnificência, força e poder, antes de todos os tempos, e agora e por todos os séculos. Amém.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Judas 1#^10|Jd 1,10]]: “Estes, porém, blasfemam de todas as coisas que ignoram, e perdem-se como animais sem razão, em todas aquelas coisas que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Judas 1#^20|Jd 1,20]]: “Vós, porém, caríssimos, edificando-vos a vós mesmos sobre o fundamento da vossa santíssima fé, orando no Espírito Santo,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Judas 1#^3|Jd 1,3]]: “Caríssimos, desejando eu com toda a solicitude escrever-vos acerca da nossa comum salvação, tive necessidade de o fazer,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Judas 1#^2|Jd 1,2]]: “A misericórdia, a paz e a caridade vos sejam dadas abundantemente.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Judas 1#^2|Jd 1,2]]: “A misericórdia, a paz e a caridade vos sejam dadas abundantemente.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Judas 1#^1|Jd 1,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Judas 1#^20|Jd 1,20]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Judas 1#^9|Jd 1,9]]); [[03 - Personagens Bíblicos/Adão|Adão]] ([[Judas 1#^14|Jd 1,14]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Judas 1#^5|Jd 1,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judas — exortação de advertência.
+
+A defesa da fé recebida é acompanhada de exemplos de infidelidade e de um apelo à misericórdia.
+
+**Chave de leitura:** Distinguir o uso de tradições como exemplo de uma declaração sobre o cânon de todas as obras aludidas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Judas|Estudo de Judas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judas 1#^1|Jd 1,1]] e [[Judas 1#^25|Jd 1,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judas 1#^10|Jd 1,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o uso de tradições como exemplo de uma declaração sobre o cânon de todas as obras aludidas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

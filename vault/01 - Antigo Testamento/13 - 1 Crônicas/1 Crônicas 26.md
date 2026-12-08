@@ -84,15 +84,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Crônicas 26#^1|1Cr 26,1]]:** “Eis as classes dos porteiros: Dos Coritas: Maselemia, filho de Coré, dos filhos de Asaf.”
+- **Centro — [[1 Crônicas 26#^17|1Cr 26,17]]:** “Ao oriente havia seis Levitas, e ao setentrião quatro por dia; ao meio-dia, do mesmo modo, quatro por dia; onde estava o conselho, outros quatro, dois a dois.”
+- **Fecho — [[1 Crônicas 26#^32|1Cr 26,32]]:** “dos irmãos de Jerias, no vigor da idade, acharam-se dois mil e setecentos chefes de famílias. O rei Davide deu-lhes o mando sobre os Rubenitas, os Gaditas e sobre a meia tribo de Manassés,…”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[1 Crônicas 26#^24|1Cr 26,24]]); [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Crônicas 26#^28|1Cr 26,28]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Crônicas 26#^28|1Cr 26,28]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[1 Crônicas 26#^25|1Cr 26,25]]); [[03 - Personagens Bíblicos/Rafael|Rafael]] ([[1 Crônicas 26#^7|1Cr 26,7]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[1 Crônicas 26#^30|1Cr 26,30]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/13 - 1 Crônicas/1 Crônicas 25|1 Crônicas 25]] — unidade anterior.
+- [[01 - Antigo Testamento/13 - 1 Crônicas/1 Crônicas 27|1 Crônicas 27]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Crônicas — genealogias e narrativa teológica.
+
+Genealogias e a história de Davi apresentam a continuidade do povo e a preparação do culto do templo.
+
+**Chave de leitura:** Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Crônicas|Estudo de 1 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Crônicas 26#^1|1Cr 26,1]] e [[1 Crônicas 26#^32|1Cr 26,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Comparar com Samuel sem exigir que as duas obras selecionem os mesmos episódios ou tenham o mesmo enfoque. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

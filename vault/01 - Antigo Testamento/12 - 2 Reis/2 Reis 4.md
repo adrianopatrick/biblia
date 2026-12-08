@@ -108,15 +108,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Reis 4#^1|2Rs 4,1]]:** “Ora uma mulher, dentre as mulheres dos filhos dos profetas, gritou a Eliseu, dizendo: Meu marido, teu servo, morreu, e tu sabes que teu servo era temente ao Senhor; agora veio o credor para…”
+- **Centro — [[2 Reis 4#^23|2Rs 4,23]]:** “Ele disse-lhe: Por que vais ter com ele? Hoje não é dia de lua nova, nem Sábado. Ela respondeu: Está tranquilo.”
+- **Fecho — [[2 Reis 4#^44|2Rs 4,44]]:** “Pôs-lhos, pois, diante; comeram, e ainda sobrou, conforme a palavra do Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[2 Reis 4#^12|2Rs 4,12]]: “E disse a Giezi, seu criado: Chama esta Sunamita. Tendo-a ele chamado, e estando ela em pé diante dele,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[2 Reis 4#^1|2Rs 4,1]]: “Ora uma mulher, dentre as mulheres dos filhos dos profetas, gritou a Eliseu, dizendo: Meu marido, teu servo, morreu, e tu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Reis 4#^33|2Rs 4,33]]: “Depois de entrar, cerrou a porta sobre si e sobre o menino, e fez oração ao Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Reis 4#^16|2Rs 4,16]]: “(Eliseu) disse-lhe: (No próximo ano), neste tempo e nesta mesma hora, se Deus te conservar com vida, terás um filho no teu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[2 Reis 4#^31|2Rs 4,31]]: “Ora Giezi tinha ido adiante deles, e tinha posto o bordão de Eliseu sobre o rosto do menino, mas ele não tinha nem fala, nem…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Eliseu|Eliseu]] ([[2 Reis 4#^1|2Rs 4,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Reis — narrativa monárquica e profética.
+
+A atuação de Eliseu e a história dos reinos conduzem às quedas de Samaria e Jerusalém.
+
+**Chave de leitura:** Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Reis|Estudo de 2 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Reis 4#^1|2Rs 4,1]] e [[2 Reis 4#^44|2Rs 4,44]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Reis 4#^12|2Rs 4,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Eliseu|Eliseu]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

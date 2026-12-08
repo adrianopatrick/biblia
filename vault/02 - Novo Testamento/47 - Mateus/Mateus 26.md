@@ -170,15 +170,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A ceia e a entrega.** A refeição pascal, o Getsêmani e a prisão conduzem à paixão. A entrega de Jesus contrasta com traição, abandono e negação, sem tornar esses atos bons ou necessários como escolha moral.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 26#^1|Mt 26,1]]:** “Aconteceu que, tendo Jesus acabado todos estes discursos, disse aos seus discípulos:”
+- **Centro — [[Mateus 26#^38|Mt 26,38]]:** “Disse-lhes então: "A minha alma está numa tristeza mortal; ficai aqui e vigiai comigo."”
+- **Fecho — [[Mateus 26#^75|Mt 26,75]]:** “Pedro lembrou-se da palavra que lhe tinha dito Jesus: "Antes de cantar o galo, três vezes me negarás." E, tendo saído para fora, chorou amargamente.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Mateus 26#^9|Mt 26,9]]: “Porque este bálsamo podia vender-se por bom preço, e dar-se aos pobres."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Mateus 26#^28|Mt 26,28]]: “Porque isto é o meu sangue, o sangue da nova aliança, que será derramado por muitos para remissão dos pecados.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Mateus 26#^2|Mt 26,2]]: “"Vós sabeis que daqui a dois dias será celebrada a Páscoa, e o Filho do homem será entregue para ser crucificado."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Eucaristia|Eucaristia]] — [[Mateus 26#^26|Mt 26,26]]: “Enquanto comiam, Jesus tomou pão e o benzeu, e o partiu, e deu-o a seus discípulos, dizendo: "Tomai e comei, isto é o meu…”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Mateus 26#^39|Mt 26,39]]: “Adiantando-se um pouco, prostrou-se com o rosto em terra, e fez esta oração: "Meu Pai, se é possível, passe de mim este…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 26#^1|Mt 26,1]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Mateus 26#^33|Mt 26,33]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 24#^8|Ex 24,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 22#^19|Lc 22,19]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 11#^23|1Cor 11,23]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]; [[12 - Catecismo/CIC - Eucaristia|CIC - Eucaristia]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 26#^1|Mt 26,1]] e [[Mateus 26#^75|Mt 26,75]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A ceia e a entrega”, e quais exigem maior aprofundamento?
+- [ ] Em [[Mateus 26#^9|Mt 26,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

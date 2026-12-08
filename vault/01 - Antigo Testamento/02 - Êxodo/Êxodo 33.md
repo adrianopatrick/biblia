@@ -66,15 +66,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 33#^1|Ex 33,1]]:** “O Senhor falou a Moisés, dizendo: Vai, sai deste lugar tu e o teu povo, que tiraste da terra do Egipto, para a terra que jurei (dar)_ a Abraão, a Isaac e a Jacob, dizendo: Eu a darei à tua…”
+- **Centro — [[Êxodo 33#^12|Ex 33,12]]:** “Moisés disse ao Senhor: Ordenas-me que tire daqui povo mas não me declaras quem mandarás comigo, embora me tenhas dito: Conheço-te pelo Deu nome, e tu achaste graça diante de mim.”
+- **Fecho — [[Êxodo 33#^23|Ex 33,23]]:** “Depois tirarei a minha mão e tu me verás pelas costas; o meu rosto não o poderás ver.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Êxodo 33#^12|Ex 33,12]]: “Moisés disse ao Senhor: Ordenas-me que tire daqui povo mas não me declaras quem mandarás comigo, embora me tenhas dito:…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 33#^1|Ex 33,1]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Êxodo 33#^1|Ex 33,1]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Êxodo 33#^1|Ex 33,1]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Êxodo 33#^1|Ex 33,1]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Êxodo 33#^11|Ex 33,11]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 33#^1|Ex 33,1]]); [[04 - Lugares Bíblicos/Horeb|Horeb]] ([[Êxodo 33#^6|Ex 33,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 33#^1|Ex 33,1]] e [[Êxodo 33#^23|Ex 33,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 33#^12|Ex 33,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

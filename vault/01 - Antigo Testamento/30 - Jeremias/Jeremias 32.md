@@ -108,15 +108,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 32#^1|Jr 32,1]]:** “Palavra que foi dirigida a Jeremias pelo Senhor, no décimo ano de Sedecias, rei de Judá, que corresponde ao ano décimo oitavo de Nabucodonosor.”
+- **Centro — [[Jeremias 32#^23|Jr 32,23]]:** “E eles entraram e tomaram posse dela, mas não obedeceram à tua voz, nem andaram na tua lei: não cumpriram nada do que lhes mandaste que fizessem. (Por isso) aconteceram-lhes todos estes…”
+- **Fecho — [[Jeremias 32#^44|Jr 32,44]]:** “Os campos serão comprados por dinheiro e registados em escritura, pôr-se-lhes-á o selo, tomar-se-ão testemunhas, na terra de Benjamim, e nos arredores de Jerusalém, nas cidades de Judá, nas…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 32#^29|Jr 32,29]]: “Virão os Caldeus pelejar contra esta cidade, entrarão nela e lhe porão fogo; queimarão as casas em cujos terraços…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Jeremias 32#^43|Jr 32,43]]: “De novo serão possuídos (por seus donos) os campos nesta terra, da qual vós dizeis que está toda deserta, sem homens nem…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Jeremias 32#^40|Jr 32,40]]: “Farei com eles uma aliança eterna e não deixarei de lhes fazer bem; infundirei o meu temor no seu coração, para que se não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Jeremias 32#^35|Jr 32,35]]: “Edificaram a Baal os altares que estão no Vale do Filho de Hinnom, para fazerem sacrifícios de seus filhos e de suas filhas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Jeremias 32#^18|Jr 32,18]]: “Usas de misericórdia com milhares, e lanças o castigo da iniquidade dos pais no íntimo de seus filhos, depois deles. Ó Deus…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Adão|Adão]] ([[Jeremias 32#^19|Jr 32,19]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 32#^1|Jr 32,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 32#^20|Jr 32,20]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 32#^2|Jr 32,2]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 32#^2|Jr 32,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 32#^1|Jr 32,1]] e [[Jeremias 32#^44|Jr 32,44]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 32#^29|Jr 32,29]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Adão|Adão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

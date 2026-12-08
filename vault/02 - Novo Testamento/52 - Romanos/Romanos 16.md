@@ -74,15 +74,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Romanos 16#^1|Rm 16,1]]:** “Recomendo-vos a nossa irmã Febe, diaconisa da Igreja de Cencris,”
+- **Centro — [[Romanos 16#^14|Rm 16,14]]:** “Saudai Asincrito, Flegonte, Hermas, Patrobas, Hermes e os irmãos que estão com eles.”
+- **Fecho — [[Romanos 16#^27|Rm 16,27]]:** “a Deus, único sábio, (seja dada) honra e glória por Jesus Cristo, pelos séculos dos séculos. Assim seja.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Romanos 16#^26|Rm 16,26]]: “mas agora manifestado pelos escritos dos profetas, segundo o mandamento do eterno Deus, para que, conhecido de todos os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Romanos 16#^20|Rm 16,20]]: “O Deus de paz esmagará logo a Satanás debaixo de vossos pés. A graça de Nosso Senhor Jesus Cristo seja convosco.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Romanos 16#^1|Rm 16,1]]: “Recomendo-vos a nossa irmã Febe, diaconisa da Igreja de Cencris,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Romanos 16#^26|Rm 16,26]]: “mas agora manifestado pelos escritos dos profetas, segundo o mandamento do eterno Deus, para que, conhecido de todos os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Romanos 16#^19|Rm 16,19]]: “Porquanto a vossa obediência em toda a parte se tornou notória. Alegro-me, pois, em vós, mas quero que sejais sábios no bem…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Romanos 16#^3|Rm 16,3]]); [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[Romanos 16#^21|Rm 16,21]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Romanos — carta apostólica.
+
+Paulo desenvolve a relação entre pecado, fé, graça, Israel e vida nova em Cristo.
+
+**Chave de leitura:** Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Romanos|Estudo de Romanos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Romanos 16#^1|Rm 16,1]] e [[Romanos 16#^27|Rm 16,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Romanos 16#^26|Rm 16,26]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

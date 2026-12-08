@@ -118,15 +118,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 2#^1|Dn 2,1]]:** “No segundo ano do seu reinado teve Nabucodonosor sonhos, que perturbaram tanto o seu espírito que perdeu o sono.”
+- **Centro — [[Daniel 2#^25|Dn 2,25]]:** “Então Arioc apresentou logo Daniel ao rei e disse-lhe: Encontrei um homem dentre os cativos dos filhos de Judá, que dará ao rei a solução que deseja.”
+- **Fecho — [[Daniel 2#^49|Dn 2,49]]:** “Daniel pediu e obteve do rei que fossem constituídos superintendentes dos negócios da província de Babilónia Sidrac. Misac e Abdenago. Daniel ficou na corte do rei.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Daniel 2#^11|Dn 2,11]]: “O que o rei pergunta, é difícil; não se achará pessoa alguma que declare isso ao rei, excepto os deuses, os quais não têm a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Daniel 2#^38|Dn 2,38]]: “a quem sujeitou, em todos os lugares em que habitam, os filhos dos homens, os animais do campo, as aves do céu. Submeteu-os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Daniel 2#^46|Dn 2,46]]: “Então o rei Nabucodonosor prostrou-se com o rosto em terra, diante de Daniel, e mandou que lhe fizessem oblações e lhe…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Daniel 2#^16|Dn 2,16]]: “apresentou-se Daniel ao rei e suplicou-lhe que lhe concedesse algum tempo para revelar ao rei a interpretação (do sonho).”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Daniel 2#^18|Dn 2,18]]: “a fim de que eles implorassem a misericórdia do Deus do céu, acerca deste segredo, para que Daniel e seus companheiros não…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Daniel 2#^13|Dn 2,13]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Daniel 2#^12|Dn 2,12]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 2#^1|Dn 2,1]] e [[Daniel 2#^49|Dn 2,49]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Daniel 2#^11|Dn 2,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Daniel|Daniel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

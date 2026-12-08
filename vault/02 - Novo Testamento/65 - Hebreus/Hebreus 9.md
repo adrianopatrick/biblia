@@ -76,15 +76,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O santuário e a entrega de Cristo.** A descrição do culto antigo prepara a comparação com o acesso aberto por Cristo. O contraste é construído pelo próprio argumento e não justifica desprezo pelo povo judeu ou por sua história.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Hebreus 9#^1|Hb 9,1]]:** “A primeira aliança teve também regulamentos relativos ao culto e um santuário terrestre.”
+- **Centro — [[Hebreus 9#^15|Hb 9,15]]:** “Por isso ele é mediador do novo testamento, a fim de que, intervindo a sua morte para o perdão daquelas prevaricações que havia sob o antigo, os chamados recebam a herança eterna que lhes…”
+- **Fecho — [[Hebreus 9#^28|Hb 9,28]]:** “assim também Cristo se ofereceu uma só vez (em sacrifício) para apagar os pecados de muitos; a segunda vez aparecerá, não por causa do pecado, mas para salvação daqueles que o esperam.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Hebreus 9#^11|Hb 9,11]]: “Mas Cristo, vindo como pontífice dos bens futuros, passando pelo meio de um tabernáculo mais excelente e perfeito, não feito…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Hebreus 9#^1|Hb 9,1]]: “A primeira aliança teve também regulamentos relativos ao culto e um santuário terrestre.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Hebreus 9#^4|Hb 9,4]]: “contendo o altar de ouro, para os perfumes, e a arca da aliança, coberta de ouro por todos os lados, na qual havia uma urna…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Hebreus 9#^15|Hb 9,15]]: “Por isso ele é mediador do novo testamento, a fim de que, intervindo a sua morte para o perdão daquelas prevaricações que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Hebreus 9#^19|Hb 9,19]]: “Efetivamente Moisés, tendo lido a todo o povo todos os preceitos da lei, tomou o sangue dos bezerros e dos bodes, com água,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Hebreus 9#^11|Hb 9,11]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Hebreus 9#^8|Hb 9,8]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Hebreus 9#^19|Hb 9,19]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Hebreus 9#^4|Hb 9,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 16#^15|Lv 16,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 24#^8|Ex 24,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 22#^20|Lc 22,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Hebreus — homilia e exortação.
+
+O sacerdócio e a entrega de Cristo fundamentam a nova aliança e o apelo à perseverança.
+
+**Chave de leitura:** Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Hebreus|Estudo de Hebreus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Hebreus 9#^1|Hb 9,1]] e [[Hebreus 9#^28|Hb 9,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O santuário e a entrega de Cristo”, e quais exigem maior aprofundamento?
+- [ ] Em [[Hebreus 9#^11|Hb 9,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -116,15 +116,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 10#^1|At 10,1]]:** “Havia então em Cesareia um homem chamado Cornélio, centurião da coorte chamada Itálica,”
+- **Centro — [[Atos dos Apóstolos 10#^25|At 10,25]]:** “Quando Pedro estava para entrar, saiu Cornélio a recebê-lo, prostrando-se a seus pés.”
+- **Fecho — [[Atos dos Apóstolos 10#^48|At 10,48]]:** “E mandou que fossem baptizados em nome de Jesus Cristo. Então rogaram-lhe que ficasse alguns dias com eles.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Atos dos Apóstolos 10#^7|At 10,7]]: “Tendo-se retirado o anjo que lhe falava, (Cornélio) chamou dois dos seus criados e um soldado temente a Deus, daqueles que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Atos dos Apóstolos 10#^37|At 10,37]]: “Sabeis o que aconteceu por toda a Judeia, começando pela Galileia, depois do baptismo que João pregou:”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 10#^4|At 10,4]]: “Ele, fixando os olhos no anjo, possuído de temor, disse: "Que é isto, Senhor?" O anjo respondeu-lhe: "As tuas orações e as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 10#^43|At 10,43]]: “Dele dão este testemunho todos os profetas: todo o que crê nele, recebe por meio do seu nome, a remissão dos pecados."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Atos dos Apóstolos 10#^35|At 10,35]]: “mas que, em qualquer nação, aquele que o teme e pratica a justiça, lhe é agradável.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 10#^36|At 10,36]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 10#^38|At 10,38]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Atos dos Apóstolos 10#^5|At 10,5]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 10#^39|At 10,39]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[Atos dos Apóstolos 10#^38|At 10,38]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Atos dos Apóstolos 10#^37|At 10,37]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 10#^1|At 10,1]] e [[Atos dos Apóstolos 10#^48|At 10,48]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 10#^7|At 10,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

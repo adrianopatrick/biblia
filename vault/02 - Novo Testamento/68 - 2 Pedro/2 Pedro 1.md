@@ -62,15 +62,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Pedro 1#^1|2Pd 1,1]]:** “Simeão Pedro, servo e Apóstolo de Jesus Cristo, aos que receberam uma fé tão preciosa como a vossa, pela justiça de nosso Deus e Salvador Jesus Cristo.”
+- **Centro — [[2 Pedro 1#^11|2Pd 1,11]]:** “Deste modo vos será concedida largamente a entrada no reino eterno de Nosso Senhor e Salvador Jesus Cristo.”
+- **Fecho — [[2 Pedro 1#^21|2Pd 1,21]]:** “Com efeito, a profecia nunca foi dada pela vontade humana, mas os homens de Deus falaram inspirados pelo Espírito Santo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[2 Pedro 1#^9|2Pd 1,9]]: “Quem não tem estas coisas é um míope, um cego, e esquece-se de que foi purificado (pelo batismo) dos seus pecados antigos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[2 Pedro 1#^1|2Pd 1,1]]: “Simeão Pedro, servo e Apóstolo de Jesus Cristo, aos que receberam uma fé tão preciosa como a vossa, pela justiça de nosso…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Pedro 1#^1|2Pd 1,1]]: “Simeão Pedro, servo e Apóstolo de Jesus Cristo, aos que receberam uma fé tão preciosa como a vossa, pela justiça de nosso…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Pedro 1#^7|2Pd 1,7]]: “à piedade o amor fraterno, ao amor fraterno a caridade.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Pedro 1#^2|2Pd 1,2]]: “Graça e paz vos sejam dadas em abundância, peio conhecimento de Deus e de Jesus, Nosso Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Pedro 1#^1|2Pd 1,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[2 Pedro 1#^21|2Pd 1,21]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[2 Pedro 1#^1|2Pd 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Pedro — carta apostólica.
+
+A memória apostólica, o discernimento dos falsos mestres e a esperança da consumação orientam a vida cristã.
+
+**Chave de leitura:** Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Pedro|Estudo de 2 Pedro]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Pedro 1#^1|2Pd 1,1]] e [[2 Pedro 1#^21|2Pd 1,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Pedro 1#^9|2Pd 1,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

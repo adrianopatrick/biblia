@@ -88,15 +88,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 7#^1|Jr 7,1]]:** “Palavra que o Senhor dirigiu a Jeremias, nos termos seguintes:”
+- **Centro — [[Jeremias 7#^18|Jr 7,18]]:** “Os filhos juntam a lenha, os pais acendem o fogo, as mulheres preparam a massa a fim de fazerem tortas para a rainha do céu; depois fazem libações a deuses estranhos, para me ofenderem.”
+- **Fecho — [[Jeremias 7#^34|Jr 7,34]]:** “Farei que se não ouça nas cidades de Judá e nas praças de Jerusalém voz de regozijo e de alegria, cantar de esposo e cantar de esposa, porque a terra será um deserto.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 7#^6|Jr 7,6]]: “se não oprimirdes o peregrino, o órfão e a viúva, nem derramardes o sangue inocente neste lugar, se não andardes após os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Jeremias 7#^34|Jr 7,34]]: “Farei que se não ouça nas cidades de Judá e nas praças de Jerusalém voz de regozijo e de alegria, cantar de esposo e cantar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Jeremias 7#^6|Jr 7,6]]: “se não oprimirdes o peregrino, o órfão e a viúva, nem derramardes o sangue inocente neste lugar, se não andardes após os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Jeremias 7#^20|Jr 7,20]]: “Portanto isto diz o Senhor Deus: Eis que o meu furor, a minha indignação, está para cair sobre este lugar, sobre os homens e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Jeremias 7#^21|Jr 7,21]]: “Isto diz o Senhor dos exércitos, o Deus de Israel: Juntais os vossos holocaustos aos vossos sacrifícios, e comei as suas…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 7#^1|Jr 7,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 7#^22|Jr 7,22]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 7#^17|Jr 7,17]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 7#^1|Jr 7,1]] e [[Jeremias 7#^34|Jr 7,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 7#^6|Jr 7,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

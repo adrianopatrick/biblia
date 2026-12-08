@@ -138,15 +138,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 7#^1|At 7,1]]:** “Então o sumo sacerdote perguntou-lhe: "Estas coisas são assim?"”
+- **Centro — [[Atos dos Apóstolos 7#^30|At 7,30]]:** “Passados quarenta anos, apareceu-lhe no deserto do monte Sinai um anjo na chama de uma sarça que ardia.”
+- **Fecho — [[Atos dos Apóstolos 7#^59|At 7,59]]:** “Depois posto de joelhos, clamou em voz alta: "Senhor, não lhes imputes este pecado." Tendo dito isto, adormeceu no Senhor. Saulo aprovava a morte de Estêvão.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Atos dos Apóstolos 7#^20|At 7,20]]: “Naquele tempo nasceu Moisés, que era agradável a Deus. Foi criado (ocultamente) durante trés meses em casa de seu pai.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Atos dos Apóstolos 7#^40|At 7,40]]: “dizendo a Aarão; Faze-nos deuses, que vão adiante de nós, porque esse Moisés, que nos tirou da terra do Egipto, não sabemos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Atos dos Apóstolos 7#^8|At 7,8]]: “E deu-lhe a aliança da circuncisão; e assim gerou Isaac e o circuncidou, passados oito dias. Isaac (gerou e circuncidou)…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Atos dos Apóstolos 7#^36|At 7,36]]: “Ele os fez sair, operando prodígios e milagres na terra do Egipto, no mar Vermelho e no deserto, durante quarenta anos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Atos dos Apóstolos 7#^41|At 7,41]]: “Naqueles dias, fizeram um bezerro (de ouro) e ofereceram sacrifício ao ídolo, e alegravam-se das obras das suas mãos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 7#^55|At 7,55]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 7#^51|At 7,51]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Atos dos Apóstolos 7#^20|At 7,20]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Atos dos Apóstolos 7#^2|At 7,2]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Atos dos Apóstolos 7#^8|At 7,8]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Atos dos Apóstolos 7#^8|At 7,8]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Atos dos Apóstolos 7#^40|At 7,40]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Atos dos Apóstolos 7#^45|At 7,45]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Atos dos Apóstolos 7#^45|At 7,45]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Atos dos Apóstolos 7#^47|At 7,47]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 7#^1|At 7,1]] e [[Atos dos Apóstolos 7#^59|At 7,59]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 7#^20|At 7,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

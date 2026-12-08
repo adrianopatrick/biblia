@@ -42,15 +42,64 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Zacarias 5#^1|Zc 5,1]]:** “(Em seguida) levantei os olhos, pus-me a olhar e vi um livro que voava.”
+- **Centro — [[Zacarias 5#^6|Zc 5,6]]:** “Eu disse: Que é isto? Ele respondeu-me: É um efa que aparece. E acrescentou: É a iniquidade deles em toda a terra.”
+- **Fecho — [[Zacarias 5#^11|Zc 5,11]]:** “O anjo respondeu-me: Para a terra de Senaar a fim de que lhe seja edificada uma casa, e fique ali colocada e posta sobre a sua base (a iniquidade).”
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/45 - Zacarias/Zacarias 4|Zacarias 4]] — unidade anterior.
+- [[01 - Antigo Testamento/45 - Zacarias/Zacarias 6|Zacarias 6]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Zacarias — visões e oráculos proféticos.
+
+Visões de restauração, liderança e esperança acompanham a reconstrução da comunidade.
+
+**Chave de leitura:** Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Zacarias|Estudo de Zacarias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Zacarias 5#^1|Zc 5,1]] e [[Zacarias 5#^11|Zc 5,11]] se relacionam no desenvolvimento do capítulo?
+- [ ] Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

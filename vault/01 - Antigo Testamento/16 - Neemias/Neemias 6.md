@@ -58,15 +58,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 6#^1|Ne 6,1]]:** “Sabendo Sanabalat, Tobias, Gossem, o Árabe, e os outros nossos inimigos, que eu tinha reedificado os muros e que neles já não havia brecha alguma (posto que até então eu não tinha ainda…”
+- **Centro — [[Neemias 6#^10|Ne 6,10]]:** “Fui logo secretamente a casa de Semaias, filho de Dalaias, filho de Metabeel, e ele disse-me: Vamos juntos à casa de Deus, ao meio do templo, e fechemos as portas do templo; eles hão-de vir…”
+- **Fecho — [[Neemias 6#^19|Ne 6,19]]:** “até o louvavam diante de mim, e lhe participavam as minhas palavras. Tobias mandava cartas para me aterrar.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Neemias 6#^5|Ne 6,5]]: “Sanabalat enviou-me ainda pela quinta vez, com o mesmo fim, um dos seus criados, que trazia na mão uma carta aberta do teor…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Neemias 6#^2|Ne 6,2]]: “Sanabalat e Gossem mandaram-me dizer: Vem e façamos aliança entre nós, em qualquer das aldeias do campo de Ono. Eles, porém,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Tobias|Tobias]] ([[Neemias 6#^1|Ne 6,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Neemias 6#^7|Ne 6,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 6#^1|Ne 6,1]] e [[Neemias 6#^19|Ne 6,19]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 6#^5|Ne 6,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Tobias|Tobias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

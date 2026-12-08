@@ -72,15 +72,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A liberdade e o fruto do Espírito.** A liberdade em Cristo não é licença para o egoísmo. O contraste entre obras da carne e fruto do Espírito mostra as consequências comunitárias do modo de viver.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gálatas 5#^1|Gl 5,1]]:** “Foi para gozarmos desta liberdade que Cristo nos libertou. Permanecei firmes e não vos deixeis prender de novo ao jugo da escravidão (da lei antiga).”
+- **Centro — [[Gálatas 5#^14|Gl 5,14]]:** “porque toda a lei se encerra nesta palavra: Amarás o teu próximo como a ti mesmo (Lv 19, 18).”
+- **Fecho — [[Gálatas 5#^26|Gl 5,26]]:** “Não nos façamos ávidos da vanglória, provocando-nos uns aos outros e tendo inveja uns dos outros.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Gálatas 5#^20|Gl 5,20]]: “a idolatria, os malefícios, as inimizades, as contendas, as invejas, as iras, as rixas, as discórdias, as seitas,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Gálatas 5#^5|Gl 5,5]]: “Quanto a nós, é do Espírito pela fé que aguardamos a esperança da justiça.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Gálatas 5#^5|Gl 5,5]]: “Quanto a nós, é do Espírito pela fé que aguardamos a esperança da justiça.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Gálatas 5#^6|Gl 5,6]]: “Porque, em Jesus Cristo, nem a circuncisão vale coisa alguma nem a incircuncisão, mas sim a fé que obra (animada) pela…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Gálatas 5#^4|Gl 5,4]]: “Não tendes nada de comum com Cristo, vós que procurais a justificação na lei: decaístes da graça.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Gálatas 5#^1|Gl 5,1]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Gálatas 5#^2|Gl 5,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 8#^4|Rm 8,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 15#^5|Jo 15,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 13#^4|1Cor 13,4]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Gálatas — carta apostólica.
+
+A liberdade em Cristo e o dom do Espírito são defendidos diante da exigência de impor a Lei aos gentios.
+
+**Chave de leitura:** Distinguir a crítica à imposição da circuncisão de uma rejeição da vida moral ou do povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Gálatas|Estudo de Gálatas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gálatas 5#^1|Gl 5,1]] e [[Gálatas 5#^26|Gl 5,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A liberdade e o fruto do Espírito”, e quais exigem maior aprofundamento?
+- [ ] Em [[Gálatas 5#^20|Gl 5,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a crítica à imposição da circuncisão de uma rejeição da vida moral ou do povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

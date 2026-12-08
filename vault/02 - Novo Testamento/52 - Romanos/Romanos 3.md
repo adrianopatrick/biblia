@@ -82,15 +82,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Romanos 3#^1|Rm 3,1]]:** “Que tem, pois, a mais o judeu? Ou qual é a utilidade da circuncisão?”
+- **Centro — [[Romanos 3#^16|Rm 3,16]]:** “a dor e a infelicidade estão nos seus caminhos,”
+- **Fecho — [[Romanos 3#^31|Rm 3,31]]:** “Destruímos nós, pois, a lei com a fé? Longe disso; antes confirmamos a lei.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Romanos 3#^22|Rm 3,22]]: “A justiça de Deus (é infundada) pela fé de Jesus Cristo em todos e sobre todos os que crêem nele, sem distinção,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Romanos 3#^5|Rm 3,5]]: “Se, porém, a nossa injustiça faz brilhar a justiça de Deus, que diremos? Porventura é injusto Deus que castiga?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Romanos 3#^24|Rm 3,24]]: “e são justificados gratuitamente pela sua graça, por meio da redenção, que está em Jesus Cristo,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Romanos 3#^22|Rm 3,22]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Romanos — carta apostólica.
+
+Paulo desenvolve a relação entre pecado, fé, graça, Israel e vida nova em Cristo.
+
+**Chave de leitura:** Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Romanos|Estudo de Romanos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Romanos 3#^1|Rm 3,1]] e [[Romanos 3#^31|Rm 3,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Romanos 3#^22|Rm 3,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler cada argumento em sequência; não opor isoladamente fé, obras e obediência a partir de versículos avulsos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

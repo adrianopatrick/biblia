@@ -88,15 +88,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 11#^1|Nm 11,1]]:** “Entretanto levantou-se uma murmuração do povo contra o Senhor. O Senhor, tendo ouvido isto, irou-se, e o fogo do Senhor, aceso contra eles, (já) devorava uma extremidade do acampamento.”
+- **Centro — [[Números 11#^18|Nm 11,18]]:** “Dirás também ao povo: Santificai-vos, que amanhã comereis carnes, pois vos ouvi dizer. Quem nos dará a comer carnes? Nós estávamos bem no Egito. Assim o Senhor vos dará carnes que comais,”
+- **Fecho — [[Números 11#^34|Nm 11,34]]:** “Aquele lugar foi chamado o Sepulcro da Concupiscência, porque ali sepultaram o povo, que tinha tido os desejos. E tendo partido dos Sepulcros da Concupiscência, foram a Haseroth, e ali…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Números 11#^2|Nm 11,2]]: “O povo clamou a Moisés; Moisés orou ao Senhor, e o fogo extinguiu-se.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Números 11#^5|Nm 11,5]]: “Lembramo-nos dos peixes que comiamos de graça no Egito; vem-nos à memória os pepinos e os melões, e os alhos bravos, e as…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 11#^2|Nm 11,2]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 11#^28|Nm 11,28]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 11#^5|Nm 11,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 11#^1|Nm 11,1]] e [[Números 11#^34|Nm 11,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Números 11#^2|Nm 11,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

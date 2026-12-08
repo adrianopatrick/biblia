@@ -64,15 +64,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Pedro 2#^1|2Pd 2,1]]:** “Ora, assim como no povo (de Israel) houve falsos profetas, do mesmo modo haverá entre vós falsos doutores, que introduzirão seitas perniciosas e que, renegando àquele Senhor que os…”
+- **Centro — [[2 Pedro 2#^12|2Pd 2,12]]:** “Mas estes, como animais irracionais, naturalmente feitos para presa e para perdição, blasfemando das coisas que ignoram, perecerão da mesma morte (desses animais),”
+- **Fecho — [[2 Pedro 2#^22|2Pd 2,22]]:** “Desta forma, se realizou neles aquele provérbio verdadeiro: Voltou o cão ao seu vômito (Pv. 26, 11), e estoutro: A porca lavada tornou a revolver-se no lamaçal.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[2 Pedro 2#^14|2Pd 2,14]]: “Têm os olhos cheios de adultério e de um contínuo pecado; atraem com afago as almas inconstantes, têm o coração exercitado…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[2 Pedro 2#^12|2Pd 2,12]]: “Mas estes, como animais irracionais, naturalmente feitos para presa e para perdição, blasfemando das coisas que ignoram,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Pedro 2#^5|2Pd 2,5]]: “se não perdoou ao mundo antigo, mas sòmente salvou oito pessoas, incluindo Noé, pregador da justiça, quando fez vir o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Pedro 2#^15|2Pd 2,15]]: “Deixando o caminho direito, extraviaram-se seguindo o caminho de Balaão, filho de Bosor, o qual amou a recompensa de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Pedro 2#^21|2Pd 2,21]]: “Melhor lhes era não conhecer o caminho da justiça, do que, depois de o terem conhecido, tornar para trás (afastando-se)…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Pedro 2#^10|2Pd 2,10]]); [[03 - Personagens Bíblicos/Noé|Noé]] ([[2 Pedro 2#^5|2Pd 2,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Pedro — carta apostólica.
+
+A memória apostólica, o discernimento dos falsos mestres e a esperança da consumação orientam a vida cristã.
+
+**Chave de leitura:** Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Pedro|Estudo de 2 Pedro]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Pedro 2#^1|2Pd 2,1]] e [[2 Pedro 2#^22|2Pd 2,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Pedro 2#^14|2Pd 2,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir advertência moral e linguagem escatológica, evitando cálculos sobre a data do fim. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

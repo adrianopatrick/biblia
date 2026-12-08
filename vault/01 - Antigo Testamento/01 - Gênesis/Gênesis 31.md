@@ -130,15 +130,135 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 31#^1|Gn 31,1]]:** “Ora, depois que Jacob ouviu as palavras dos filhos de Labão, que diziam: Levou Jacob tudo o que era de nosso pai, e, enriquecido de seus bens, se tornou poderoso,”
+- **Centro — [[Gênesis 31#^28|Gn 31,28]]:** “Não me deixaste beijar meus filhos e minhas filhas: procedeste como um néscio. Agora certamente”
+- **Fecho — [[Gênesis 31#^55|Gn 31,55]]:** “Labão, porém, levantando-se antes de amanhecer, beijou os filhos e as filhas, abençoou-os e voltou para sua casa.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Gênesis 31#^19|Gn 31,19]]: “Quando Labão foi fazer a tosquia das ovelhas, Raquel furtou os ídolos de seu pai.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Gênesis 31#^44|Gn 31,44]]: “Vem, pois, e façamos, uma aliança, que sirva de testemunho entre mim e ti.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 31#^42|Gn 31,42]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gênesis 31#^18|Gn 31,18]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 31#^1|Gn 31,1]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Gênesis 31#^13|Gn 31,13]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 31,1–16 — Discernir o retorno com a família
+
+A hostilidade da casa de Labão e a ordem de retornar se encontram na decisão de Jacó. Ele chama Raquel e Lia e expõe a situação; elas também avaliam a conduta do pai. A partida não é apresentada apenas como impulso individual, mas como uma decisão discutida dentro de relações de dependência.
+
+### Gn 31,17–35 — A fuga não dissolve as ambiguidades
+
+O retorno inclui ocultamento e o furto dos ídolos por Raquel. A defesa de Jacó é feita sem conhecer esse ato. A promessa de proteção não transforma todos os participantes em pessoas incapazes de engano; a tensão cresce porque o leitor sabe o que o personagem ignora.
+
+### Gn 31,36–42 — O trabalho exige reconhecimento
+
+A longa fala de Jacó enumera perdas suportadas, vigilância e mudanças de pagamento. A relação familiar não impediu exploração. O relato convida a observar condições concretas de trabalho, em vez de presumir que parentesco ou linguagem religiosa garantam justiça econômica.
+
+### Gn 31,43–55 — Um limite para não ferir
+
+O acordo estabelece testemunhas e uma fronteira. A vigilância invocada não é apenas uma bênção afetuosa: surge num contexto de desconfiança e compromisso de não agressão. A despedida permite seguir adiante sem exigir que todo conflito anterior tenha desaparecido emocionalmente.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 28#^15|Gn 28,15]] — O cuidado e o retorno haviam sido prometidos em Betel.
+- [[Gênesis 35#^2|Gn 35,2]] — A retirada dos deuses estrangeiros será retomada mais adiante.
+- [[Levítico 19#^13|Lv 19,13]] — A retenção do salário recebe um juízo ético na Lei.
+- [[Tiago 5#^4|Tg 5,4]] — A denúncia apostólica dá voz ao trabalho explorado.
+- [[Mateus 5#^37|Mt 5,37]] — Aproximação sobre a verdade da palavra; não identidade entre o acordo antigo e a disciplina cristã.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### O que foi e o que não foi localizado
+
+*A cidade de Deus* XVI, 38 oferece contexto patrístico para o conjunto da permanência de Jacó na Mesopotâmia, mas não foi conferido ali um comentário minucioso ao furto de Raquel ou a cada cláusula do acordo. A remissão é de contexto, não uma atribuição de interpretação específica desses detalhes.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). Para estudo adicional, consultar [[Agostinho - Critérios de interpretação]] e registrar a seção exata de qualquer novo comentário encontrado.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O capítulo combina relato, discursos de defesa e pacto. Os testemunhos de Jacó e Labão são falas interessadas dentro da disputa; o leitor precisa compará-los com o que o narrador informa. A presença de ídolos domésticos na família impede representar a casa patriarcal como uniformemente purificada em todas as etapas.
+
+A expressão sobre Deus vigiar entre os separados possui função de testemunho num acordo de fronteira. Isolá-la como promessa romântica ou sinal de harmonia perfeita altera seu contexto. A paz possível é construída por limites reconhecidos, não pela negação da exploração e do conflito.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 31#^1|Gn 31,1]] e [[Gênesis 31#^55|Gn 31,55]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 31#^19|Gn 31,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Distinguir a palavra divina, a avaliação de Jacó e a resposta de Raquel e Lia.
+- [ ] Identificar os pontos em que o leitor sabe mais que Jacó.
+- [ ] Reconstruir a queixa sobre trabalho e salário em vez de reduzi-la a desentendimento pessoal.
+- [ ] Ler a vigilância de Deus no contexto do pacto e da fronteira.
+- [ ] Comparar o furto dos ídolos com a purificação posterior da casa.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

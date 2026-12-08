@@ -74,15 +74,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Crônicas 30#^1|2Cr 30,1]]:** “Enviou Ezequias mensageiros por todo o Israel e Judá, e escreveu cartas a Efraim e a Manassés, para que viessem à casa do Senhor, em Jerusalém, celebrar a páscoa do Senhor Deus de Israel.”
+- **Centro — [[2 Crônicas 30#^14|2Cr 30,14]]:** “e, levantando-se, destruíram os altares que havia em Jerusalém, derribaram também os altares dos perfumes e lançaram-nos à torrente do Cedron.”
+- **Fecho — [[2 Crônicas 30#^27|2Cr 30,27]]:** “Por último os sacerdotes e os Levitas levantaram-se para abençoar o povo. A sua voz foi ouvida e a sua oração chegou até à morada santa do céu.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[2 Crônicas 30#^1|2Cr 30,1]]: “Enviou Ezequias mensageiros por todo o Israel e Judá, e escreveu cartas a Efraim e a Manassés, para que viessem à casa do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Crônicas 30#^15|2Cr 30,15]]: “Imolaram a Páscoa no dia catorze do segundo mês. Os sacerdotes e os Levitas, que, cheios de confusão, finalmente se tinham…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Crônicas 30#^18|2Cr 30,18]]: “Também uma grande parte do povo de Efraim, de Manassés, de Issacar e de Zabulon, que se não tinha santificado, comeu a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Crônicas 30#^9|2Cr 30,9]]: “Se vos voltardes para o Senhor, vossos irmãos e filhos acharão misericórdia diante daqueles que os levaram cativos e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Crônicas 30#^16|2Cr 30,16]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[2 Crônicas 30#^6|2Cr 30,6]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[2 Crônicas 30#^6|2Cr 30,6]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Crônicas 30#^26|2Cr 30,26]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[2 Crônicas 30#^26|2Cr 30,26]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Crônicas 30#^1|2Cr 30,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Crônicas — narrativa teológica da monarquia.
+
+O templo e os reis de Judá ocupam o centro da releitura que vai de Salomão à abertura para o retorno do exílio.
+
+**Chave de leitura:** Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Crônicas|Estudo de 2 Crônicas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Crônicas 30#^1|2Cr 30,1]] e [[2 Crônicas 30#^27|2Cr 30,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Crônicas 30#^1|2Cr 30,1]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar o papel do templo, dos levitas, da reforma e da conversão; comparar com Reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

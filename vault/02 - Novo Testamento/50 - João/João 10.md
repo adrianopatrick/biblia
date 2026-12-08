@@ -104,15 +104,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O pastor e a vida entregue.** As imagens da porta e do pastor articulam cuidado, reconhecimento da voz e entrega da vida. A unidade entre Jesus e o Pai conduz a uma nova controvérsia sobre sua identidade.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 10#^1|Jo 10,1]]:** “Em verdade, em verdade, vos digo que quem não entra pela porta no aprisco das ovelhas, mas sobe por outra parte, é ladrão e salteador.”
+- **Centro — [[João 10#^22|Jo 10,22]]:** “Celebrava-se em Jerusalém a festa da dedicação. Era inverno.”
+- **Fecho — [[João 10#^42|Jo 10,42]]:** “mas tudo o que disse deste era verdadeiro." E muitos creram nele.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[João 10#^40|Jo 10,40]]: “Retirou-se novamente para a banda de além do Jordão, para o lugar em que João tinha começado a baptizar; e ficou lá.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[João 10#^34|Jo 10,34]]: “Jesus respondeu-lhes: "Não está escrito na vossa lei: Eu disse: Vós sois deuses? (Sl 81, 6)."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 10#^38|Jo 10,38]]: “mas se as faço, quando não queirais crer em mim, crede nas minhas obras, para que saibais e reconheçais que o Pai está em…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[João 10#^28|Jo 10,28]]: “Eu dou-lhes a vida eterna; elas jamais hão-de perecer, e ninguém as arrebatará da minha mão.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[João 10#^18|Jo 10,18]]: “Ninguém me tira, mas eu por mim mesmo a dou, e tenho poder de a dar, e tenho poder de a reassumir. Este é o mandamento que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 10#^6|Jo 10,6]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[João 10#^23|Jo 10,23]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 10#^22|Jo 10,22]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[João 10#^40|Jo 10,40]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 22#^1|Sl 22,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Ezequiel 34#^11|Ez 34,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Pedro 2#^25|1Pd 2,25]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 45, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 10#^1|Jo 10,1]] e [[João 10#^42|Jo 10,42]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O pastor e a vida entregue”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 10#^40|Jo 10,40]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

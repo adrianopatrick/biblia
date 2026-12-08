@@ -122,15 +122,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Reis 7#^1|1Rs 7,1]]:** “Quanto à sua casa Salomão edificou-a e completou-a dentro do espaço de treze anos.”
+- **Centro — [[1 Reis 7#^26|1Rs 7,26]]:** “A grossura da bacia era de três polegadas; a sua borda era semelhante à borda dum copo, e à folha duma açucena aberta; levava dois mil batos.”
+- **Fecho — [[1 Reis 7#^51|1Rs 7,51]]:** “Salomão concluiu toda a obra que mandou fazer para a casa do Senhor. Depois meteu nela a prata, o ouro e os utensílios que seu pai Davide tinha consagrado e depositou-as no tesouro da casa…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[1 Reis 7#^14|1Rs 7,14]]: “filho duma mulher viúva da tribo de Neftali, cujo pai era de Tiro, que trabalhava em bronze, e era cheio de sabedoria, de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Reis 7#^48|1Rs 7,48]]: “Salomão fez (também) todos os (outros) utensílios para a casa do Senhor; o altar de ouro; a mesa de ouro, sobre a qual se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Reis 7#^14|1Rs 7,14]]: “filho duma mulher viúva da tribo de Neftali, cujo pai era de Tiro, que trabalhava em bronze, e era cheio de sabedoria, de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[1 Reis 7#^14|1Rs 7,14]]: “filho duma mulher viúva da tribo de Neftali, cujo pai era de Tiro, que trabalhava em bronze, e era cheio de sabedoria, de…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Booz|Booz]] ([[1 Reis 7#^21|1Rs 7,21]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[1 Reis 7#^1|1Rs 7,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[1 Reis 7#^46|1Rs 7,46]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Reis — narrativa monárquica e profética.
+
+De Salomão à divisão do reino, a narrativa examina culto, governo e fidelidade, incluindo a atuação de Elias.
+
+**Chave de leitura:** Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Reis|Estudo de 1 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Reis 7#^1|1Rs 7,1]] e [[1 Reis 7#^51|1Rs 7,51]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Reis 7#^14|1Rs 7,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Booz|Booz]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar a distinção entre Israel e Judá e a avaliação religiosa dos reis. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

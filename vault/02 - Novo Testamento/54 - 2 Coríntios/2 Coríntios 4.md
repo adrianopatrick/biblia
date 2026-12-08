@@ -56,15 +56,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Coríntios 4#^1|2Cor 4,1]]:** “Pelo que, tendo nós tal ministério, em virtude da misericórdia (de Deus) que alcançamos, não perdemos a coragem,”
+- **Centro — [[2 Coríntios 4#^10|2Cor 4,10]]:** “trazendo sempre em nosso corpo os traços da morte de Jesus, para que também a vida de Jesus se manifeste nos nossos corpos.”
+- **Fecho — [[2 Coríntios 4#^18|2Cor 4,18]]:** “não atendendo nós às coisas que se vêem, mas sim às que se não vêem. Com efeito, as coisas que se vêem são passageiras; as que não se vêem, são eternas.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[2 Coríntios 4#^4|2Cor 4,4]]: “para aqueles infiéis de quem o deus deste século cegou os entendimentos, para que não resplandeça para eles a luz do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[2 Coríntios 4#^13|2Cor 4,13]]: “Mas, tendo o mesmo espírito de fé, segundo está escrito: Eu cri, por isso falei (Sl 114, 1), também nós cremos, e por isso…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Coríntios 4#^1|2Cor 4,1]]: “Pelo que, tendo nós tal ministério, em virtude da misericórdia (de Deus) que alcançamos, não perdemos a coragem,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Coríntios 4#^11|2Cor 4,11]]: “Efetivamente, nós, que vivemos, somos continuamente entregues à morte por amor de Jesus, para que também a vida de Jesus se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Coríntios 4#^15|2Cor 4,15]]: “Tudo, com efeito, é por amor de vós, para que a graça, multiplicando-se, faça abundar o reconhecimento no coração de um…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Coríntios 4#^4|2Cor 4,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Coríntios — carta apostólica.
+
+O ministério apostólico é apresentado entre reconciliação, fraqueza, generosidade e defesa de sua autenticidade.
+
+**Chave de leitura:** Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Coríntios|Estudo de 2 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Coríntios 4#^1|2Cor 4,1]] e [[2 Coríntios 4#^18|2Cor 4,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Coríntios 4#^4|2Cor 4,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -76,15 +76,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Tobias 5#^1|Tb 5,1]]:** “Então Tobias respondeu a seu pai: Meu pai, farei tudo o que me mandaste.”
+- **Centro — [[Tobias 5#^15|Tb 5,15]]:** “O anjo respondeu: Eu lá o conduzirei, e to reconduzirei.”
+- **Fecho — [[Tobias 5#^28|Tb 5,28]]:** “A estas palavras a mãe cessou de chorar e calou-se.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Tobias|Tobias]] ([[Tobias 5#^1|Tb 5,1]]); [[03 - Personagens Bíblicos/Rafael|Rafael]] ([[Tobias 5#^17|Tb 5,17]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/17 - Tobias/Tobias 4|Tobias 4]] — unidade anterior.
+- [[01 - Antigo Testamento/17 - Tobias/Tobias 6|Tobias 6]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Tobias — narrativa sapiencial familiar.
+
+As famílias de Tobit e Sara atravessam sofrimento, oração e cura; a missão de Rafael conduz o encontro e o retorno.
+
+**Chave de leitura:** Atentar à pedagogia da oração, da esmola e do matrimônio; não reduzir o livro a um itinerário geográfico.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Tobias|Estudo de Tobias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Tobias 5#^1|Tb 5,1]] e [[Tobias 5#^28|Tb 5,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Tobias|Tobias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Atentar à pedagogia da oração, da esmola e do matrimônio; não reduzir o livro a um itinerário geográfico. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

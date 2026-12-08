@@ -78,15 +78,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A promessa a Davi.** O projeto de construir uma casa para Deus é respondido por uma promessa de casa dinástica a Davi. A esperança ligada à descendência real será retomada na apresentação de Jesus.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Samuel 7#^1|2Sm 7,1]]:** “Ora aconteceu que, estando o rei estabelecido em sua casa, e tendo-lhe o Senhor dado paz por todas as partes com todos os seus inimigos,”
+- **Centro — [[2 Samuel 7#^15|2Sm 7,15]]:** “Porém, não retirarei dele a minha misericórdia, como a retirei de Saul, a quem expulsei de diante da minha face.”
+- **Fecho — [[2 Samuel 7#^29|2Sm 7,29]]:** “começa, pois, e abençoa a casa de teu servo, para que ela subsista para sempre diante de ti, porque tu, ó Senhor Deus, é que falaste, e com a tua bênção será para sempre bem-dita a casa do…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Samuel 7#^15|2Sm 7,15]]: “Porém, não retirarei dele a minha misericórdia, como a retirei de Saul, a quem expulsei de diante da minha face.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Samuel 7#^10|2Sm 7,10]]: “fixei um lugar ao meu povo de Israel e coloquei-o nele, onde habitará, sem ser mais perturbado (se permanecer fiel aos meus…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Saul|Saul]] ([[2 Samuel 7#^15|2Sm 7,15]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[2 Samuel 7#^12|2Sm 7,12]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Samuel 7#^6|2Sm 7,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Lucas 1#^32|Lc 1,32]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 2#^30|At 2,30]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 1#^5|Hb 1,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Samuel — narrativa do reinado de Davi.
+
+O reinado de Davi reúne unificação, promessa dinástica, pecado e crises dentro da própria família real.
+
+**Chave de leitura:** Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Samuel|Estudo de 2 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Samuel 7#^1|2Sm 7,1]] e [[2 Samuel 7#^29|2Sm 7,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A promessa a Davi”, e quais exigem maior aprofundamento?
+- [ ] Em [[2 Samuel 7#^15|2Sm 7,15]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Saul|Saul]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a promessa a Davi junto com a denúncia profética de seus atos e suas consequências. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

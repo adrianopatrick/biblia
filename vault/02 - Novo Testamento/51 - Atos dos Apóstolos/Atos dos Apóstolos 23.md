@@ -90,15 +90,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 23#^1|At 23,1]]:** “Paulo, fitando os olhos no Sinédrio, disse: "Irmãos, até hoje tenho-me portado diante de Deus com toda a boa consciência."”
+- **Centro — [[Atos dos Apóstolos 23#^18|At 23,18]]:** “Tomando-o ele consigo, o levou ao tribuno e disse: "O preso Paulo rogou-me que trouxesse à tua presença este jovem, que tem alguma coisa a dizer-te."”
+- **Fecho — [[Atos dos Apóstolos 23#^35|At 23,35]]:** “"Ouvir-te-ei quando chegarem os teus acusadores." E mandou que Paulo fosse guardado no pretório (chamado) de Herodes.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Atos dos Apóstolos 23#^6|At 23,6]]: “Ora, sabendo Paulo que uma parte do Sinédrio era de saduceus e outra de fariseus, exclamou em alta voz, diante deles:…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[Atos dos Apóstolos 23#^1|At 23,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 23#^11|At 23,11]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[Atos dos Apóstolos 23#^11|At 23,11]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[2 Macabeus 7#^9|2Mc 7,9]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+- [[João 11#^25|Jo 11,25]] — Aproximação temática: Ressurreição. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 23#^1|At 23,1]] e [[Atos dos Apóstolos 23#^35|At 23,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 23#^6|At 23,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Paulo|Paulo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

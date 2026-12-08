@@ -74,15 +74,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 8#^1|Dn 8,1]]:** “No terceiro ano do reinado do rei Baltasar, tive uma visão, eu, Daniel, depois da que tinha tido anteriormente.”
+- **Centro — [[Daniel 8#^14|Dn 8,14]]:** “Ele respondeu-lhe: Até duas mil e trezentas tardes e manhãs; depois disso, o santuário será restabelecido.”
+- **Fecho — [[Daniel 8#^27|Dn 8,27]]:** “Então eu, Daniel, perdi as forças e fiquei doente alguns dias. Depois levantei-me para me ocupar dos negócios do rei. Estava pasmado da visão, sem haver ninguém que a pudesse interpretar…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Daniel 8#^11|Dn 8,11]]: “Elevou-se até contra o príncipe do exército (do céu), tirou-lhe o sacrifício perpétuo e destruiu o lugar do seu santuário.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Daniel 8#^1|Dn 8,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 8#^1|Dn 8,1]] e [[Daniel 8#^27|Dn 8,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Daniel 8#^11|Dn 8,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Daniel|Daniel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

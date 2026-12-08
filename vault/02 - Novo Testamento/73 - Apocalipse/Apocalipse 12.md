@@ -56,15 +56,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O conflito e o testemunho.** A mulher, o dragão e a descendência são imagens de uma visão de conflito e proteção. O símbolo pode receber leituras eclesiais e marianas na tradição cristã; não equivale a um retrato simples de um evento contemporâneo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Apocalipse 12#^1|Ap 12,1]]:** “Depois apareceu no céu um grande sinal: uma Mulher vestida de sol, com a lua debaixo de seus pés, e uma coroa de doze estrelas sobre a sua cabeça.”
+- **Centro — [[Apocalipse 12#^10|Ap 12,10]]:** “E ouvi uma grande voz no céu, que dizia: "Agora foi estabelecida a salvação, a força, o reino do nosso Deus e o poder do seu Cristo, porque foi precipitado (do céu) o acusador de nossos…”
+- **Fecho — [[Apocalipse 12#^18|Ap 12,18]]:** “E postou-se sobre a areia do mar.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Apocalipse 12#^17|Ap 12,17]]: “O Dragão irou-se contra a Mulher e foi fazer guerra aos outros seus descendentes, que guardam os mandamentos de Deus e retêm…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Apocalipse 12#^17|Ap 12,17]]: “O Dragão irou-se contra a Mulher e foi fazer guerra aos outros seus descendentes, que guardam os mandamentos de Deus e retêm…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Apocalipse 12#^10|Ap 12,10]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 3#^15|Gn 3,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Daniel 7#^13|Dn 7,13]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 19#^26|Jo 19,26]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Apocalipse — profecia em linguagem apocalíptica.
+
+Visões, cartas e liturgia celeste sustentam o testemunho de Cristo e a esperança na nova criação.
+
+**Chave de leitura:** Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Apocalipse|Estudo de Apocalipse]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Apocalipse 12#^1|Ap 12,1]] e [[Apocalipse 12#^18|Ap 12,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O conflito e o testemunho”, e quais exigem maior aprofundamento?
+- [ ] Em [[Apocalipse 12#^17|Ap 12,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

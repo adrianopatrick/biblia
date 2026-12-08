@@ -98,15 +98,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Reconhecer Jesus e segui-lo.** Os sinais e a confissão de Pedro desembocam no anúncio da paixão. A identidade de Jesus não pode ser separada do modo de segui-lo, que contrasta com a busca de poder e autopreservação.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 8#^1|Mc 8,1]]:** “Naqueles dias, havendo novamente grande multidão, e, não tendo que comer, chamados os discípulos, disse-lhes:”
+- **Centro — [[Marcos 8#^20|Mc 8,20]]:** “"E quando dividi sete pães entre quatro mil, quantos cestos levantastes de pedaços?" Responderam: "Sete."”
+- **Fecho — [[Marcos 8#^39|Mc 8,39]]:** “E dizia-lhes: "Em verdade vos digo que, dos que aqui se encontram, alguns não morrerão sem terem visto antes o reino de Deus vir com poder."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Marcos 8#^28|Mc 8,28]]: “Eles responderam-lhe: "Uns dizem que João Batista, outros que Elias, e outros que algum dos profetas."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Marcos 8#^2|Mc 8,2]]: “"Tenho compaixão deste povo, porque há já três dias que não se afastam de mim, e não têm que comer.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Marcos 8#^35|Mc 8,35]]: “Porque o que quiser salvar a sua vida, a perderá; mas o que perder a sua vida por amor de mim e do Evangelho, a salvará.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Marcos 8#^31|Mc 8,31]]: “E começou a declarar-lhes que era necessário que o Filho do homem padecesse muito, que fosse rejeitado pelos anciães, pelos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Marcos 8#^1|Mc 8,1]]: “Naqueles dias, havendo novamente grande multidão, e, não tendo que comer, chamados os discípulos, disse-lhes:”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 8#^5|Mc 8,5]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Marcos 8#^28|Mc 8,28]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Marcos 8#^29|Mc 8,29]]); [[03 - Personagens Bíblicos/João Batista|João Batista]] ([[Marcos 8#^28|Mc 8,28]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 16#^16|Mt 16,16]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 9#^23|Lc 9,23]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Filipenses 2#^8|Fl 2,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 8#^1|Mc 8,1]] e [[Marcos 8#^39|Mc 8,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Reconhecer Jesus e segui-lo”, e quais exigem maior aprofundamento?
+- [ ] Em [[Marcos 8#^28|Mc 8,28]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

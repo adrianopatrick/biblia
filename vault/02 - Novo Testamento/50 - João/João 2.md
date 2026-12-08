@@ -70,15 +70,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O sinal e o templo.** O sinal em Caná e o gesto no templo apresentam a missão de Jesus por imagens que exigem compreensão posterior. O narrador relaciona a palavra sobre o templo ao corpo de Jesus e à ressurreição.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 2#^1|Jo 2,1]]:** “Três dias depois, celebraram-se umas bodas em Caná da Galileia, e encontrava-se lá a Mãe de Jesus.”
+- **Centro — [[João 2#^13|Jo 2,13]]:** “Estava próxima a Páscoa dos Judeus, e Jesus subiu a Jerusalém.”
+- **Fecho — [[João 2#^25|Jo 2,25]]:** “e não necessitava de que lhe dessem testemunho de homem algum, pois sabia por si mesmo o que há em cada homem.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[João 2#^9|Jo 2,9]]: “O arquitriclino, logo que provou a água convertida em vinho (ele não sabia donde viera, ainda que o sabiam os serventes,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 2#^13|Jo 2,13]]: “Estava próxima a Páscoa dos Judeus, e Jesus subiu a Jerusalém.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 2#^22|Jo 2,22]]: “Quando, pois, ressuscitou dos mortos lembraram-se seus discípulos do que ele dissera, e creram na Escritura e nas palavras…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 2#^2|Jo 2,2]]: “Foi também convidado Jesus com seus discípulos para as bodas.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 2#^1|Jo 2,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 2#^13|Jo 2,13]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 2#^1|Jo 2,1]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[João 2#^12|Jo 2,12]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Marcos 14#^58|Mc 14,58]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 20#^9|Jo 20,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 3#^16|1Cor 3,16]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 8, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 2#^1|Jo 2,1]] e [[João 2#^25|Jo 2,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O sinal e o templo”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 2#^9|Jo 2,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

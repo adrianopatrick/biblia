@@ -78,15 +78,133 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 35#^1|Gn 35,1]]:** “Entretanto disse Deus a Jacob: Levanta-te, vai para Betel, fica aí e erige um altar ao Deus que te apareceu quando fugias de Esaú, teu irmão.”
+- **Centro — [[Gênesis 35#^15|Gn 35,15]]:** “À esse lugar pôs o nome de Betel.”
+- **Fecho — [[Gênesis 35#^29|Gn 35,29]]:** “exausto (de forças) pela idade, morreu, e uniu-se ao seu povo, velho e cheio de dias. Esaú e Jacob, seus filhos, sepultaram-no.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Gênesis 35#^2|Gn 35,2]]: “Jacob, convocada toda a sua família, disse: Lançai fora os deuses estranhos que estão no meio de vós, purificai-vos e mudai…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Gênesis 35#^1|Gn 35,1]]: “Entretanto disse Deus a Jacob: Levanta-te, vai para Betel, fica aí e erige um altar ao Deus que te apareceu quando fugias de…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 35#^12|Gn 35,12]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gênesis 35#^12|Gn 35,12]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 35#^1|Gn 35,1]]); [[03 - Personagens Bíblicos/Rebeca|Rebeca]] ([[Gênesis 35#^8|Gn 35,8]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 35#^24|Gn 35,24]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[Gênesis 35#^19|Gn 35,19]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Gênesis 35#^1|Gn 35,1]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 35,1–7 — Retornar implica purificar a casa
+
+A ordem de voltar a Betel retoma a experiência da partida. A retirada dos deuses estrangeiros e a mudança de roupas dão forma pública a um recomeço. A proteção recebida não é usada como argumento para conservar práticas contraditórias; conduz a uma resposta comunitária.
+
+### Gn 35,8–15 — Memória, nome e promessa
+
+A morte de Débora interrompe a sequência com um registro de luto. A renovação do nome Israel e da promessa reafirma continuidade, não amnésia da história. O padrão e a libação mantêm a memória do encontro, sem atribuir ao objeto uma autonomia divina.
+
+### Gn 35,16–22 — Nascimento e morte no mesmo caminho
+
+Raquel morre ao dar à luz Benjamim. O nascimento não elimina a perda da mãe. O monumento registra essa morte, enquanto a família continua a deslocar-se. A transgressão de Rúben acrescenta outra ferida: o retorno à terra não produz uma casa sem sofrimento ou desordem.
+
+### Gn 35,23–29 — A família é reunida na memória
+
+A lista dos filhos os organiza por suas mães, incluindo as servas. O encontro final com Isaac e seu sepultamento por Esaú e Jacó recordam a continuidade das gerações. Os irmãos que estiveram em conflito aparecem juntos na despedida do pai, sem que todas as diferenças históricas sejam apagadas.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 28#^19|Gn 28,19]] — O primeiro nome de Betel permite comparar promessa e retorno.
+- [[Gênesis 31#^19|Gn 31,19]] — A presença dos ídolos na história torna a retirada deles narrativamente significativa.
+- [[Gênesis 32#^28|Gn 32,28]] — O nome Israel já havia sido recebido no encontro noturno.
+- [[Gênesis 49#^4|Gn 49,4]] — A ação de Rúben será retomada na avaliação de sua precedência.
+- [[Gênesis 25#^9|Gn 25,9]] — Outro par de irmãos havia se reunido no sepultamento do pai.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Nome e continuidade na leitura antiga
+
+*A cidade de Deus* XVI, 39 é uma referência específica ao nome Israel; não constitui comentário detalhado a cada morte de Gn 35. Seu alcance deve ser mantido distinto da análise editorial de luto, purificação e memória apresentada nesta nota.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). A repetição do nome pode ser estudada no próprio texto antes de se propor uma reconstrução de tradições literárias.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O capítulo possui mudanças de foco e reúne retomadas, mortes, nascimento e genealogia. Essa composição encerra etapas da vida de Jacó e prepara a geração dos filhos. A renovação da promessa convive com perdas reais; a presença divina não é narrada como isenção de toda dor.
+
+A repetição do nome Israel em Gn 32 e 35 é matéria legítima de investigação literária. A análise pode discutir sua composição, mas não exige apagar um dos episódios. O sinal erguido em Betel deve ser distinguido dos objetos estrangeiros retirados da casa: objetos materiais não possuem todos a mesma função religiosa.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 35#^1|Gn 35,1]] e [[Gênesis 35#^29|Gn 35,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 35#^2|Gn 35,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Comparar o voto de Gn 28 com o retorno de Gn 35.
+- [ ] Distinguir sinal memorial e objeto de culto tratado como divindade.
+- [ ] Identificar como o capítulo conserva a memória das mulheres que morrem.
+- [ ] Relacionar a ação de Rúben à avaliação posterior de Gn 49.
+- [ ] Examinar a coexistência entre promessa renovada e experiência de luto.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

@@ -68,15 +68,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 16#^1|1Mc 16,1]]:** “Tendo João ido de Gazara, contou a seu pai tudo o que Cendebeu estava a fazer.”
+- **Centro — [[1 Macabeus 16#^13|1Mc 16,13]]:** “O seu coração encheu-se de soberba; queria tornar-se senhor do país e andava maquinando uma traição contra Simão e seus filhos para os matar.”
+- **Fecho — [[1 Macabeus 16#^24|1Mc 16,24]]:** “tudo está escrito no livro dos anais do seu pontificado, começando desde o tempo em que foi constituído sumo pontífice, em lugar de seu pai.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Macabeus 16#^16|1Mc 16,16]]: “Quando Simão e seus filhos tinham bebido bem, Ptolomeu e os seus homens levantaram-se, tomaram as suas armas, acometeram…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 16#^20|1Mc 16,20]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[1 Macabeus 16#^11|1Mc 16,11]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 16#^1|1Mc 16,1]] e [[1 Macabeus 16#^24|1Mc 16,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 16#^16|1Mc 16,16]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

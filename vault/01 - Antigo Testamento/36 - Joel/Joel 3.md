@@ -62,15 +62,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Joel 3#^1|Jl 3,1]]:** “Porquanto eis que nesses dias, nesse tempo, em que eu restaurar Judá e Jerusalém,”
+- **Centro — [[Joel 3#^11|Jl 3,11]]:** “Depressa! Vinde todas as nações dos contornos, e juntai-vos! Senhor, os teus valentes.”
+- **Fecho — [[Joel 3#^21|Jl 3,21]]:** “Lavarei o seu sangue, que não tinha ainda lavado; e o Senhor habitará em Sião.”
+
+**Temas a examinar no contexto:**
+
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Joel 3#^14|Jl 3,14]]: “Povos, povos, (comparecei) no vale do julgamento, porque o dia do Senhor está perto, (comparecei) no vale do julgamento.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[Joel 3#^19|Jl 3,19]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Joel 3#^1|Jl 3,1]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Joel 3#^16|Jl 3,16]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[1 Tessalonicenses 4#^16|1Ts 4,16]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+- [[2 Pedro 3#^13|2Pd 3,13]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Joel — profecia e apelo à conversão.
+
+A calamidade e o dia do Senhor dão lugar ao apelo comunitário e à promessa do Espírito.
+
+**Chave de leitura:** Conferir a numeração própria de Joel nesta fonte antes de seguir referências de edições com quatro capítulos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Joel|Estudo de Joel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Joel 3#^1|Jl 3,1]] e [[Joel 3#^21|Jl 3,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Joel 3#^14|Jl 3,14]], o vocabulário ligado a [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Conferir a numeração própria de Joel nesta fonte antes de seguir referências de edições com quatro capítulos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

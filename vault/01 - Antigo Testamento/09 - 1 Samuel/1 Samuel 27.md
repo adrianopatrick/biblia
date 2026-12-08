@@ -44,15 +44,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 27#^1|1Sm 27,1]]:** “Davide disse no seu coração: Por fim, algum dia cairei nas mãos de Saul; não será melhor que eu fuja e me salve no pais dos Filisteus, para que Saul perca de todo as esperanças e cesse de…”
+- **Centro — [[1 Samuel 27#^7|1Sm 27,7]]:** “O número de dias que Davide habitou nas terras dos Filisteus, foi de quatro meses.”
+- **Fecho — [[1 Samuel 27#^12|1Sm 27,12]]:** “Aquis acreditava em Davide, dizendo: Ele tem feito muito mal a Israel, seu povo, por isso estará sempre ao meu serviço.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[1 Samuel 27#^5|1Sm 27,5]]: “Davide disse a Aquis: Se eu encontrei graça diante dos teus olhos, seja-me dado lugar numa das cidades deste país, onde eu…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 27#^1|1Sm 27,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Samuel 27#^8|1Sm 27,8]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 27#^1|1Sm 27,1]] e [[1 Samuel 27#^12|1Sm 27,12]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 27#^5|1Sm 27,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Saul|Saul]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

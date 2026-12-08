@@ -62,15 +62,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Abdias 1#^1|Ab 1,1]]:** “Visão de Abdias. Isto diz o Senhor Deus a Edom: Eis o que ouvimos do Senhor, que um mensageiro foi enviado a dizer às nações: Levantai-vos e partamos todos contra Edom, para o combater.”
+- **Centro — [[Abdias 1#^11|Ab 1,11]]:** “No dia em que, diante de ti (sem te importares com isso), bárbaros faziam prisioneiro o seu exército, em que estrangeiros entravam pelas suas portas e deitavam sortes sobre Jerusalém, tu…”
+- **Fecho — [[Abdias 1#^21|Ab 1,21]]:** “Subirão salvadores ao monte de Sião para julgar o monte de Esaú, e o império pertencerá ao Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Abdias 1#^7|Ab 1,7]]: “Expulsaram-te até à fronteira; todos os teus aliados zombaram de ti; os (que se diziam) teus amigos subjugaram-te; os que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Abdias 1#^8|Ab 1,8]]: “Acaso naquele dia não farei desaparecer os sábios da Idumeia, diz o Senhor, e a inteligência do monte de Esaú?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Abdias 1#^10|Ab 1,10]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Abdias 1#^11|Ab 1,11]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Abdias 1#^19|Ab 1,19]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Abdias 1#^17|Ab 1,17]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Abdias — oráculo profético.
+
+A violência contra o povo irmão e a responsabilidade de Edom são postas sob o julgamento divino.
+
+**Chave de leitura:** Identificar os povos mencionados e evitar transportar diretamente rivalidades antigas para conflitos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Abdias|Estudo de Abdias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Abdias 1#^1|Ab 1,1]] e [[Abdias 1#^21|Ab 1,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Abdias 1#^7|Ab 1,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar os povos mencionados e evitar transportar diretamente rivalidades antigas para conflitos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

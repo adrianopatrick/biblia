@@ -78,15 +78,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 34#^1|Nm 34,1]]:** “o Senhor falou a Moisés, dizendo:”
+- **Centro — [[Números 34#^15|Nm 34,15]]:** “isto é, duas tribos e meia, receberam a sua parte daquém do Jordão defronte de Jericó, para a banda do oriente.”
+- **Fecho — [[Números 34#^29|Nm 34,29]]:** “Estes são aqueles a quem o Senhor mandou que dividissem entre os filhos de Israel a terra de Canaan.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 34#^1|Nm 34,1]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 34#^17|Nm 34,17]]); [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[Números 34#^20|Nm 34,20]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 34#^5|Nm 34,5]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Números 34#^12|Nm 34,12]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Números 34#^15|Nm 34,15]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/04 - Números/Números 33|Números 33]] — unidade anterior.
+- [[01 - Antigo Testamento/04 - Números/Números 35|Números 35]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 34#^1|Nm 34,1]] e [[Números 34#^29|Nm 34,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

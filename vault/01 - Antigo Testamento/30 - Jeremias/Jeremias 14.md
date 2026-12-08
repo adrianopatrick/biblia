@@ -64,15 +64,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 14#^1|Jr 14,1]]:** “Palavra do Senhor, que foi dirigida a Jeremias por ocasião da seca.”
+- **Centro — [[Jeremias 14#^12|Jr 14,12]]:** “Quando jejuarem, não ouvirei as suas preces; se me oferecerem holocaustos e oblações não os aceitarei. Com efeito, quero destruí-los pela espada, pela fome e pela peste.”
+- **Fecho — [[Jeremias 14#^22|Jr 14,22]]:** “Porventura há entre os vãos ídolos das gentes alguns que façam chover? Ou podem (por si mesmos) os Céus dar as chuvas? Não és tu que as envias, tu, Senhor, nosso Deus? Em ti esperamos,…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 14#^22|Jr 14,22]]: “Porventura há entre os vãos ídolos das gentes alguns que façam chover? Ou podem (por si mesmos) os Céus dar as chuvas? Não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Jeremias 14#^21|Jr 14,21]]: “Não nos desprezes, por amor do teu nome, não permitas que seja ultrajado por causa de nós (o templo que é) o trono da tua…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Jeremias 14#^12|Jr 14,12]]: “Quando jejuarem, não ouvirei as suas preces; se me oferecerem holocaustos e oblações não os aceitarei. Com efeito, quero…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Jeremias 14#^7|Jr 14,7]]: “Se as nossas iniquidades dão testemunho contra nós, tu, Senhor, usa connosco de clemência, por amor do teu nome. Sim muitas…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 14#^1|Jr 14,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 14#^2|Jr 14,2]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Jeremias 14#^19|Jr 14,19]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 14#^1|Jr 14,1]] e [[Jeremias 14#^22|Jr 14,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 14#^22|Jr 14,22]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -90,15 +90,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Baruc 2#^1|Br 2,1]]:** “Por isso o Senhor nosso Deus cumpriu a palavra, que tinha pronunciado contra nós, contra os nossos juízes, que julgaram Israel, contra os nossos reis, contra os nossos príncipes e contra…”
+- **Centro — [[Baruc 2#^18|Br 2,18]]:** “mas a alma que está triste, por causa da grandeza do mal, e anda encurvada e abatida, de olhos enfraquecidos, a alma faminta, é que te dá, ó Senhor, glória e justiça.”
+- **Fecho — [[Baruc 2#^35|Br 2,35]]:** “Farei com eles uma aliança eterna, para que eu seja o seu Deus, e eles sejam o meu povo, e não removerei jamais o meu povo, os filhos de Israel, da terra que lhes dei.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Baruc 2#^23|Br 2,23]]: “tirarei das cidades de Judá e de Jerusalém toda a voz de regozijo e de alegria, o cantar do esposo e o cantar da esposa, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Baruc 2#^35|Br 2,35]]: “Farei com eles uma aliança eterna, para que eu seja o seu Deus, e eles sejam o meu povo, e não removerei jamais o meu povo,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Baruc 2#^14|Br 2,14]]: “Ouve, Senhor, as nossas preces, as nossas orações livra-nos por amor de ti mesmo, e faze que achemos graça diante da face…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Baruc 2#^6|Br 2,6]]: “Ao Senhor nosso Deus pertence a justiça, mas a nós e a nossos pais a confusão de rosto, como se está vendo neste dia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Baruc 2#^27|Br 2,27]]: “Procedeste connosco ó Senhor, nosso Deus, segundo a tua bondade, conforme toda a tua grande misericórdia.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Baruc 2#^2|Br 2,2]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Baruc 2#^34|Br 2,34]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Baruc 2#^34|Br 2,34]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Baruc 2#^34|Br 2,34]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Baruc 2#^11|Br 2,11]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Baruc 2#^2|Br 2,2]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Baruc 2#^21|Br 2,21]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Baruc — confissão, instrução e consolação.
+
+A confissão comunitária, o apelo à sabedoria e a esperança de Jerusalém orientam a comunidade em crise.
+
+**Chave de leitura:** Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Baruc|Estudo de Baruc]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Baruc 2#^1|Br 2,1]] e [[Baruc 2#^35|Br 2,35]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Baruc 2#^23|Br 2,23]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

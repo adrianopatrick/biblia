@@ -164,15 +164,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Baruc 6#^1|Br 6,1]]:** “Por causa dos pecados que cometestes diante de Deus, sereis levados cativos a Babilônia, por Nabucodonosor, rei dos Babilônios.”
+- **Centro — [[Baruc 6#^37|Br 6,37]]:** “Não podem compadecer-se da viúva ou fazer bem ao órfão.”
+- **Fecho — [[Baruc 6#^72|Br 6,72]]:** “O homem justo que não tem ídolos vale mais do que eles, porque estará longe de opróbrios.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Baruc 6#^3|Br 6,3]]: “Ora, ides ver em Babilônia que são levados aos ombros deuses de prata, de ouro e de madeira, que metem medo às gentes.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Baruc 6#^27|Br 6,27]]: “Os seus sacerdotes vendem tais oferendas, para seu proveito; as suas mulheres tomam também uma parte que salgam (para…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Baruc 6#^67|Br 6,67]]: “Mais do que eles valem os animais, que podem refugiar-se debaixo dum coberto e ser úteis a si próprios.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Baruc 6#^28|Br 6,28]]: “As mulheres grávidas e no seu estado de impureza tocam os sacrifícios deles. Sabendo vós, pois. por estas coisas, que não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Baruc 6#^44|Br 6,44]]: “Todas as coisas que se fazem com estes deuses são mentira. Como se pode, pois, crer ou dizer que são deuses?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Baruc 6#^1|Br 6,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Baruc — confissão, instrução e consolação.
+
+A confissão comunitária, o apelo à sabedoria e a esperança de Jerusalém orientam a comunidade em crise.
+
+**Chave de leitura:** Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Baruc|Estudo de Baruc]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Baruc 6#^1|Br 6,1]] e [[Baruc 6#^72|Br 6,72]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Baruc 6#^3|Br 6,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Babilônia|Babilônia]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as partes do livro e ler a Carta de Jeremias no capítulo 6 desta edição. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

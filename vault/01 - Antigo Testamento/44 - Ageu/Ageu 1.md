@@ -48,15 +48,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ageu 1#^1|Ag 1,1]]:** “No segundo ano do reinado de Dario, no sexto mês, no primeiro dia do mês, foi dirigida a palavra do Senhor, por intermédio do profeta Ageu, a Zorobabel, filho de Salatiel, governador de…”
+- **Centro — [[Ageu 1#^8|Ag 1,8]]:** “Subi ao monte, levai madeira e reedificai a minha casa; ela me será agradável, e eu serei nela glorificado, diz o Senhor.”
+- **Fecho — [[Ageu 1#^14|Ag 1,14]]:** “(Ao mesmo tempo) o Senhor suscitou o espírito de Zorobabel, filho de Salatiel, governador de Judá, e o espírito de Josué sumo sacerdote, filho de Josedec e o espírito do resto de todo o…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Ageu 1#^11|Ag 1,11]]: “Chamei a seca sobre a terra, sobre os montes, sobre o trigo, sobre o vinho, sobre o azeite, sobre tudo o que a terra produz,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Josué|Josué]] ([[Ageu 1#^1|Ag 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ageu — exortações proféticas.
+
+O chamado à reconstrução do templo examina as prioridades da comunidade após o retorno.
+
+**Chave de leitura:** Relacionar o templo ao horizonte concreto da comunidade; não usar o texto como promessa automática de enriquecimento.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ageu|Estudo de Ageu]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ageu 1#^1|Ag 1,1]] e [[Ageu 1#^14|Ag 1,14]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Ageu 1#^11|Ag 1,11]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Josué|Josué]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar o templo ao horizonte concreto da comunidade; não usar o texto como promessa automática de enriquecimento. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

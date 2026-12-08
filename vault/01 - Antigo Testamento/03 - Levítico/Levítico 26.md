@@ -110,15 +110,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Levítico 26#^1|Lv 26,1]]:** “Eu sou o Senhor vosso Deus: não fareis ídolos para vós, nem esculturas nem levantareis colunas, nem na vossa terra poreis alguma pedra adornada de figuras para a adorardes, porque Eu sou o…”
+- **Centro — [[Levítico 26#^23|Lv 26,23]]:** “Se nem ainda assim quiserdes corrigir-vos, mas se andardes contra mim,”
+- **Fecho — [[Levítico 26#^45|Lv 26,45]]:** “e lembrar-me-ei da minha antiga aliança, quando os tirei da terra do Egipto, à vista das gentes, para ser o seu Deus. Eu sou o Senhor. Estas são as ordenações e os preceitos e as leis que o…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Levítico 26#^1|Lv 26,1]]: “Eu sou o Senhor vosso Deus: não fareis ídolos para vós, nem esculturas nem levantareis colunas, nem na vossa terra poreis…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Levítico 26#^6|Lv 26,6]]: “Eu darei paz dentro dos vossas limites: dormireis, e não haverá quem vos aterre. Afastarei de vós os animais nocivos, e a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Levítico 26#^9|Lv 26,9]]: “Olharei para vós, e vos farei crescer; multiplicar-vos-ei, e ratificarei a minha aliança convosco.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Levítico 26#^41|Lv 26,41]]: “também me pus contra eles e os fiz vir para terra inimiga. Se então humilharem o seu coração incircunciso e pedirem perdão…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Levítico 26#^3|Lv 26,3]]: “Se andardes conforme os meus preceitos, se guardardes os meus mandamentos e os praticardes, eu vos darei as chuvas nos seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Levítico 26#^45|Lv 26,45]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Levítico 26#^42|Lv 26,42]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Levítico 26#^42|Lv 26,42]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Levítico 26#^42|Lv 26,42]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Levítico 26#^45|Lv 26,45]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Levítico 26#^45|Lv 26,45]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Levítico — legislação cultual e de santidade.
+
+Sacrifícios, sacerdócio, pureza ritual e santidade organizam a vida de Israel em torno da presença divina.
+
+**Chave de leitura:** Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Levítico|Estudo de Levítico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Levítico 26#^1|Lv 26,1]] e [[Levítico 26#^45|Lv 26,45]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Levítico 26#^1|Lv 26,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Pureza ritual e culpa moral não são sinônimos; não transformar automaticamente as normas de Israel em preceitos cristãos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

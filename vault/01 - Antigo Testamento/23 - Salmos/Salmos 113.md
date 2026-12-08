@@ -72,15 +72,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Salmos 113#^1|Sl 113,1]]:** “Aleluia. Quando Israel saiu do Egipto, a casa de Jacob do meio dum povo bárbaro,”
+- **Centro — [[Salmos 113#^14|Sl 113,14]]:** “Têm ouvidos, e não ouvem; têm nariz, e não cheiram. (115,6)”
+- **Fecho — [[Salmos 113#^26|Sl 113,26]]:** “Mas nós (que vivemos) é que bendizemos o Senhor, desde agora e eternamente. (115,18)”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Salmos 113#^12|Sl 113,12]]: “Os seus ídolos são prata e ouro, obra das mãos dos homens. (115,4)”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Salmos 113#^17|Sl 113,17]]: “A casa de Israel confia no Senhor: ele é o seu auxílio e o seu escudo. (115,9)”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Salmos 113#^9|Sl 113,9]]: “Não a nós, Senhor, não a nós, mas ao teu nome dá (toda) a glória, por tua misericórdia e por tua fidelidade. (115,1)”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Salmos 113#^1|Sl 113,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Salmos 113#^18|Sl 113,18]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Salmos 113#^1|Sl 113,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Salmos 113#^3|Sl 113,3]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Obra para consulta:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Exposições dos Salmos*. Procurar no [catálogo inglês](https://www.newadvent.org/fathers/1801.htm) o título **Psalm 114 e 115** para o Salmo 113 desta fonte.
+
+A correspondência de numeração é explicitada em [[07 - Patrística/Agostinho - Exposições dos Salmos|Agostinho - Exposições dos Salmos]]. Esta indicação não atribui ao autor um resumo ainda não conferido.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Salmos — poesia e oração.
+
+Louvor, lamento, confiança, súplica e memória da aliança constituem uma escola de oração.
+
+**Chave de leitura:** Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Salmos|Estudo de Salmos]].
+
+A numeração bíblica desta página é a do JSON fixado; não substituir pelo título inglês da exposição patrística.
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Salmos 113#^1|Sl 113,1]] e [[Salmos 113#^26|Sl 113,26]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Salmos 113#^12|Sl 113,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

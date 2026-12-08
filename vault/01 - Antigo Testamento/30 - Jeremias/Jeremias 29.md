@@ -84,15 +84,69 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 29#^1|Jr 29,1]]:** “Eis as palavras da carta que o profeta Jeremias enviou de Jerusalém aos anciãos que ficaram no cativeiro, aos sacerdotes, aos profetas e a todo o povo, que Nabucodonosor tinha deportado de…”
+- **Centro — [[Jeremias 29#^17|Jr 29,17]]:** “Assim fala o Senhor dos exércitos: Vou enviar contra eles a espada, a fome e a peste; trata-los-ei como figos maus, que se não podem comer, porque são muito maus.”
+- **Fecho — [[Jeremias 29#^32|Jr 29,32]]:** “portanto isto diz o Senho: Eis que castigarei Semeias, Neelamita, e a sua geração; não haverá dele descendente que viva no meio deste povo, e não verá o bem (ou a liberdade) que concederei…”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 29#^1|Jr 29,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Jeremias 29#^1|Jr 29,1]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 29#^1|Jr 29,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/30 - Jeremias/Jeremias 28|Jeremias 28]] — unidade anterior.
+- [[01 - Antigo Testamento/30 - Jeremias/Jeremias 30|Jeremias 30]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 29#^1|Jr 29,1]] e [[Jeremias 29#^32|Jr 29,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jeremias|Jeremias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

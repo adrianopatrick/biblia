@@ -64,15 +64,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lamentações 2#^1|Lm 2,1]]:** “ALEF. Como cobriu o Senhor de escuridão, no seu furor, a filha de Sião? Precipitou do céu sobre a terra a glória de Israel; não se lembrou do estrado de seus pés, no dia do seu furor.”
+- **Centro — [[Lamentações 2#^12|Lm 2,12]]:** “LAMED. Eles diziam a suas mães: Onde está o trigo e o vinho? - quando, como feridos, iam desfalecendo nas praças da cidade, quando entregavam as suas almas no regaço de suas mães.”
+- **Fecho — [[Lamentações 2#^22|Lm 2,22]]:** “TAU. Chamaste, como a um dia de solenidade, os que deviam aterrar-me de todas as partes; não houve no dia do furor do Senhor quem escapasse, quem ficasse com vida; aqueles que acarinhei e…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Lamentações 2#^7|Lm 2,7]]: “ZAIN. O Senhor perdeu a estima pelo seu altar, sentiu repulsa pelo seu santuário, entregou nas mãos dos Inimigos os muros…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Lamentações 2#^21|Lm 2,21]]: “SIN. Jazem por terra, nas ruas, a criança e o velho; as minhas virgens e os meus jovens caíram mortos à espada; tu os…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Lamentações 2#^2|Lm 2,2]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Lamentações 2#^10|Lm 2,10]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Lamentações 2#^1|Lm 2,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lamentações — poesia de lamentação.
+
+A ruína de Jerusalém é transformada em lamento, exame da dor e súplica.
+
+**Chave de leitura:** Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Lamentações|Estudo de Lamentações]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lamentações 2#^1|Lm 2,1]] e [[Lamentações 2#^22|Lm 2,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lamentações 2#^7|Lm 2,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

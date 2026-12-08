@@ -124,15 +124,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 32#^1|Dt 32,1]]:** “Ouvi, ó céus, o que vou dizer, ouça a terra as palavras da minha boca!”
+- **Centro — [[Deuteronômio 32#^27|Dt 32,27]]:** “Contudo diferi (executar isto) por causa da arrogância dos inimigos; para que os seus inimigos se não ensoberbecessem, e dissessem: Foi a nossa mão poderosa, e não o Senhor, que fez todas…”
+- **Fecho — [[Deuteronômio 32#^52|Dt 32,52]]:** “Tu verás, defronte de ti a terra que eu darei aos filhos de Israel, mas não entrarás nela.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Deuteronômio 32#^6|Dt 32,6]]: “É este o agradecimento que dás ao Senhor, povo louco e insensato? Não é ele teu Pai, que te criou, que te fez, que te formou?”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 32#^16|Dt 32,16]]: “Provocaram-no com deuses estranhos, e excitaram-no à ira com as suas abominações.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Deuteronômio 32#^41|Dt 32,41]]: “Se eu afiar como o raio a minha espada, e a minha mão tomar a justiça, eu me vingarei dos meus inimigos, e darei o pago aos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Deuteronômio 32#^35|Dt 32,35]]: “A mim pertence a vingança, eu lhes darei o pago a seu tempo, quando o seu pé resvalar; está próximo o dia da (sua) perdição,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Deuteronômio 32#^6|Dt 32,6]]: “É este o agradecimento que dás ao Senhor, povo louco e insensato? Não é ele teu Pai, que te criou, que te fez, que te formou?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Deuteronômio 32#^44|Dt 32,44]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Deuteronômio 32#^9|Dt 32,9]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Deuteronômio 32#^50|Dt 32,50]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Deuteronômio 32#^44|Dt 32,44]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Deuteronômio 32#^47|Dt 32,47]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Deuteronômio 32#^49|Dt 32,49]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 32#^1|Dt 32,1]] e [[Deuteronômio 32#^52|Dt 32,52]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 32#^6|Dt 32,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

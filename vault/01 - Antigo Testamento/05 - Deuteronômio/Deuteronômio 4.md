@@ -118,15 +118,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 4#^1|Dt 4,1]]:** “Agora, ó Israel, ouve os preceitos e as determinações que eu te ensino, para que, observando-os, vivas e entres na posse da terra que o Senhor Deus de vossos pais vos há-de dar.”
+- **Centro — [[Deuteronômio 4#^25|Dt 4,25]]:** “Se tiverdes filhos e netos, e, após longa permanência nessa terra, vos corromperdes e fizerdes para vós ídolos de qualquer espécie, cometendo o mal diante do Senhor vosso Deus, de modo que…”
+- **Fecho — [[Deuteronômio 4#^49|Dt 4,49]]:** “com toda a planície do lado oriental do Jordão, até ao mar do deserto, e até às faldas do monte Fasga.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Deuteronômio 4#^19|Dt 4,19]]: “não suceda que, levantando os olhos ao céu, e vendo o sol, a lua, e todas as estrelas do céu, caiais em erro, adorando e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 4#^7|Dt 4,7]]: “Não há outra nação tão grande, que tenha deuses tão próximos a si, como o nosso Deus, que está presente a todas as nossas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Deuteronômio 4#^13|Dt 4,13]]: “Ele mostrou-vos o seu pacto, que ordenou que observásseis, e os dez mandamentos, que escreveu em duas tábuas de pedra.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Deuteronômio 4#^37|Dt 4,37]]: “Visto que amou teus pais, escolheu a sua posteridade depois deles, e tirou-te do Egipto, caminhando diante de ti com o seu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Deuteronômio 4#^1|Dt 4,1]]: “Agora, ó Israel, ouve os preceitos e as determinações que eu te ensino, para que, observando-os, vivas e entres na posse da…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Deuteronômio 4#^41|Dt 4,41]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Deuteronômio 4#^20|Dt 4,20]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Deuteronômio 4#^21|Dt 4,21]]); [[04 - Lugares Bíblicos/Horeb|Horeb]] ([[Deuteronômio 4#^10|Dt 4,10]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Deuteronômio 4#^48|Dt 4,48]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 4#^1|Dt 4,1]] e [[Deuteronômio 4#^49|Dt 4,49]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 4#^19|Dt 4,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

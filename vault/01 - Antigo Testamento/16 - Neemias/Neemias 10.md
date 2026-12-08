@@ -98,15 +98,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 10#^1|Ne 10,1]]:** “Os que assinaram foram: Neemias, o governador, filho de Haquelai, Sedecias,”
+- **Centro — [[Neemias 10#^20|Ne 10,20]]:** “Megfias, Mosolão, Hazir,”
+- **Fecho — [[Neemias 10#^39|Ne 10,39]]:** “Com efeito, os filhos de Israel e os filhos de Levi, levarão as primícias do trigo, do vinho e do azeite, à casa do tesouro; ali estarão os vasos consagrados, e os sacerdotes, os cantores,…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Neemias 10#^33|Ne 10,33]]: “para os pães da proposição, para a oblação perpétua, para o holocausto perpétuo, para os sacrifícios dos sábados, das…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Neemias 10#^29|Ne 10,29]]: “todos os que tinham discernimento, juntaram-se a seus irmãos, os principais entre eles, e prometeram, sob juramento, que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Neemias 10#^29|Ne 10,29]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Neemias 10#^38|Ne 10,38]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Neemias 10#^9|Ne 10,9]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Neemias 10#^2|Ne 10,2]]); [[03 - Personagens Bíblicos/Daniel|Daniel]] ([[Neemias 10#^6|Ne 10,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 10#^1|Ne 10,1]] e [[Neemias 10#^39|Ne 10,39]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 10#^33|Ne 10,33]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

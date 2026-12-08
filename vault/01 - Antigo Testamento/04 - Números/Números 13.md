@@ -88,15 +88,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 13#^1|Nm 13,1]]:** “Depois disto-o povo partiu de Haseroth, e levantou as tendas no deserto de Faran.”
+- **Centro — [[Números 13#^18|Nm 13,18]]:** “Moisés, pois, enviou-os a reconhecer a terra de Canaan, e disse-lhes: Subi pela parte do meio-dia e, quando tiverdes chegado aos montes,”
+- **Fecho — [[Números 13#^34|Nm 13,34]]:** “Até gigantes lá vimos, filhos de Enac, da raça dos gigantes, comparados com os quais nós parecemos gafanhotos.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 13#^2|Nm 13,2]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Números 13#^27|Nm 13,27]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 13#^17|Nm 13,17]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 13#^23|Nm 13,23]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Números 13#^30|Nm 13,30]]); [[04 - Lugares Bíblicos/Canaã|Canaã]] ([[Números 13#^2|Nm 13,2]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/04 - Números/Números 12|Números 12]] — unidade anterior.
+- [[01 - Antigo Testamento/04 - Números/Números 14|Números 14]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 13#^1|Nm 13,1]] e [[Números 13#^34|Nm 13,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

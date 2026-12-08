@@ -60,15 +60,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Deuteronômio 30#^1|Dt 30,1]]:** “Quando, pois, vierem sobre ti todas estas coisas, quando trouxeres à memória a bênção ou a maldição, que eu pus diante ide ti, quando tu, tocado de arrependimento no teu coração, no meio de…”
+- **Centro — [[Deuteronômio 30#^11|Dt 30,11]]:** “Este mandamento, que eu hoje te prescrevo, não está sobre ti, nem longe de ti,”
+- **Fecho — [[Deuteronômio 30#^20|Dt 30,20]]:** “amando o Senhor teu Deus, obedecendo à sua voz, permanecendo unido a ele, porque nisso está a tua vida e a origem dos teus longos dias que passarás na terra que o Senhor jurou dar a teus…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Deuteronômio 30#^17|Dt 30,17]]: “Se, porém, o teu coração se afastar, se não quiseres obedecer, e, seduzido pelo erro, adorareis os deuses estranhos; e os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Deuteronômio 30#^2|Dt 30,2]]: “voltares para ele e obedeceres aos seus mandamentos, tu e os teus filhos, com todo o teu coração, com toda a tua alma, como…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Deuteronômio 30#^20|Dt 30,20]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Deuteronômio 30#^20|Dt 30,20]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Deuteronômio 30#^20|Dt 30,20]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Deuteronômio 30#^18|Dt 30,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Deuteronômio — discursos de aliança e legislação.
+
+Moisés dirige a Israel uma releitura da caminhada e da Lei antes da entrada na terra.
+
+**Chave de leitura:** Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Deuteronômio|Estudo de Deuteronômio]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Deuteronômio 30#^1|Dt 30,1]] e [[Deuteronômio 30#^20|Dt 30,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Deuteronômio 30#^17|Dt 30,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala, a geração interpelada e a ligação entre memória, amor a Deus e justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

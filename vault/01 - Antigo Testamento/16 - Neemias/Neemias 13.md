@@ -82,15 +82,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 13#^1|Ne 13,1]]:** “Naquele dia leu-se no livro de Moisés na presença do povo, e achou-se escrito nele que os Amonitas e os Moabitas nunca deviam entrar na assembleia de Deus,”
+- **Centro — [[Neemias 13#^16|Ne 13,16]]:** “Havia também Tirios estabelecidos na cidade, que traziam peixe e mercadorias de toda a espécie, para vender em Jerusalém, aos filhos de Judá, nos sábados.”
+- **Fecho — [[Neemias 13#^31|Ne 13,31]]:** “e que restabeleci a oblação da lenha e das primícias, aos tempos devidos. Lembra-te de mim, Deus meu, para meu bem. Assim seja.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Neemias 13#^19|Ne 13,19]]: “Mandei, pois, que quando descessem as sombras sobre as portas de Jerusalém, na véspera do sábado, se fechassem as mesmas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Neemias 13#^31|Ne 13,31]]: “e que restabeleci a oblação da lenha e das primícias, aos tempos devidos. Lembra-te de mim, Deus meu, para meu bem. Assim…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Neemias 13#^2|Ne 13,2]]: “porque não tinham ido ao encontro dos filhos de Israel, com pão e água, e porque subornaram contra eles Balaão, para os…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Neemias 13#^22|Ne 13,22]]: “Ordenei também aos Levitas que se purificassem, que fossem guardar as portas e santificar o dia de sábado. Também por isso…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Neemias 13#^1|Ne 13,1]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Neemias 13#^26|Ne 13,26]]); [[03 - Personagens Bíblicos/Tobias|Tobias]] ([[Neemias 13#^4|Ne 13,4]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Neemias 13#^6|Ne 13,6]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Neemias 13#^6|Ne 13,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 13#^1|Ne 13,1]] e [[Neemias 13#^31|Ne 13,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Neemias 13#^19|Ne 13,19]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -122,15 +122,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O Verbo e o início do testemunho.** O prólogo situa a vinda de Jesus na relação eterna do Verbo com Deus e na criação. O testemunho de João e os primeiros encontros traduzem o anúncio inicial em reconhecimento e seguimento.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 1#^1|Jo 1,1]]:** “No princípio existia o Verbo, e o Verbo estava junto de Deus, e o Verbo era Deus.”
+- **Centro — [[João 1#^26|Jo 1,26]]:** “João respondeu-lhes: "Eu baptizo em água, mas no meio de vós está quem vós não conheceis.”
+- **Fecho — [[João 1#^51|Jo 1,51]]:** “E acrescentou: "Em verdade, em verdade vos digo, vereis o céu aberto, e os anjos de Deus subindo e descendo sobre o Filho do homem."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[João 1#^25|Jo 1,25]]: “Interrogaram-no, dizendo: "Como baptizas, pois, se não és o Cristo, nem Elias, nem o profeta?"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[João 1#^14|Jo 1,14]]: “E o Verbo se fez carne, e habitou entre nós; e nós vimos a sua glória, glória como de Filho Unigénito do Pai, cheio de graça…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 1#^35|Jo 1,35]]: “Ao outro dia João lá estava novamente com dois de seus discípulos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 1#^14|Jo 1,14]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[João 1#^33|Jo 1,33]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[João 1#^17|Jo 1,17]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[João 1#^21|Jo 1,21]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[João 1#^23|Jo 1,23]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[João 1#^40|Jo 1,40]]); [[03 - Personagens Bíblicos/João Batista|João Batista]] ([[João 1#^29|Jo 1,29]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 1#^19|Jo 1,19]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[João 1#^45|Jo 1,45]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 1#^43|Jo 1,43]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Colossenses 1#^15|Cl 1,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 1#^2|Hb 1,2]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 1, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 1#^1|Jo 1,1]] e [[João 1#^51|Jo 1,51]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O Verbo e o início do testemunho”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 1#^25|Jo 1,25]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

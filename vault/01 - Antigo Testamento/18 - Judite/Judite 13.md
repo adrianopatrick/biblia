@@ -82,15 +82,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Judite 13#^1|Jt 13,1]]:** “Quando se fez tarde, os criados de Holofernes retiraram-se apressados para os seus quartos, Vagao fechou as portas da câmara e foi-se embora.”
+- **Centro — [[Judite 13#^16|Jt 13,16]]:** “Acendendo luminárias, juntaram-se todos ao redor dela. Judit, subindo a um lugar mais alto, ordenou que se fizesse silêncio. Quando todos se calaram,”
+- **Fecho — [[Judite 13#^31|Jt 13,31]]:** “Tu és bendita do teu Senhor em todas as tendas de Jacob, porque entre todos os povos que ouvirem o teu nome, o Deus de Israel será glorificado em ti.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Judite 13#^1|Jt 13,1]]: “Quando se fez tarde, os criados de Holofernes retiraram-se apressados para os seus quartos, Vagao fechou as portas da câmara…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Judite 13#^6|Jt 13,6]]: “Judit, em pé diante do leito, orando com lágrimas, movendo os lábios em silêncio,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Judite 13#^18|Jt 13,18]]: “cumpriu por meio de mim, sua serva, a misericórdia que tinha prometido à casa de Israel; matou esta noite pela minha mão o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Judite 13#^25|Jt 13,25]]: “Hoje engrandeceu o teu nome tanto, que nunca o teu louvor se apartará da boca dos que se lembrarem eternamente do poder do…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Judite 13#^31|Jt 13,31]]); [[03 - Personagens Bíblicos/Judite|Judite]] ([[Judite 13#^8|Jt 13,8]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Judite 13#^7|Jt 13,7]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Judite — narrativa de libertação.
+
+Judite assume o risco de intervir na crise de sua cidade, enquanto a narrativa destaca oração, coragem e libertação.
+
+**Chave de leitura:** Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Judite|Estudo de Judite]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Judite 13#^1|Jt 13,1]] e [[Judite 13#^31|Jt 13,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Judite 13#^1|Jt 13,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Evitar fixar uma cronologia a partir de identificações históricas discutidas; observar a construção literária da crise. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

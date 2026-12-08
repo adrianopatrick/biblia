@@ -48,15 +48,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[3 João 1#^1|3Jo 1,1]]:** “O Ancião ao caríssimo Gaio, a quem eu amo na verdade.”
+- **Centro — [[3 João 1#^8|3Jo 1,8]]:** “Nós, pois, devemos receber estes tais, para cooperarmos com eles na (propagação da) verdade.”
+- **Fecho — [[3 João 1#^14|3Jo 1,14]]:** “porque espero ver-te, era breve, e falaremos de viva voz. A paz seja contigo. Os amigos saúdam-te. Tu saúda (também) os amigos, cada um em particular.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[3 João 1#^6|3Jo 1,6]]: “os quais deram testemunho da tua caridade diante da Igreja; farás bem em prover às suas viagens de um modo digno de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[3 João 1#^6|3Jo 1,6]]: “os quais deram testemunho da tua caridade diante da Igreja; farás bem em prover às suas viagens de um modo digno de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 3 João — carta breve.
+
+O acolhimento de missionários e o contraste entre condutas de líderes tratam da cooperação na verdade.
+
+**Chave de leitura:** Reconhecer os personagens e o conflito local antes de generalizar a advertência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 3 João|Estudo de 3 João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[3 João 1#^1|3Jo 1,1]] e [[3 João 1#^14|3Jo 1,14]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[3 João 1#^6|3Jo 1,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Caridade|Caridade]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer os personagens e o conflito local antes de generalizar a advertência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

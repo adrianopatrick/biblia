@@ -56,15 +56,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Coríntios 3#^1|2Cor 3,1]]:** “Começamos de novo a recomendar-nos a nós mesmos? Ou temos porventura necessidade, como alguns, de cartas de recomendação para vós ou de vós?”
+- **Centro — [[2 Coríntios 3#^10|2Cor 3,10]]:** “Com efeito, o que resplandeceu nesta parte, não foi glorioso, em comparação da glória sublime (reservada aos ministros da nova lei),”
+- **Fecho — [[2 Coríntios 3#^18|2Cor 3,18]]:** “Todos nós, pois, vendo de cara descoberta como num espelho a glória do Senhor, somos transformados na mesma imagem, de glória em glória, pela ação do Senhor que é Espírito.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Coríntios 3#^6|2Cor 3,6]]: “o qual também nos fez idôneos ministros da nova Aliança, não pela letra (da lei), mas pelo Espírito, porque a letra mata,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Coríntios 3#^9|2Cor 3,9]]: “De facto, se o ministério (da lei antiga, não obstante ser ocasião) de condenação, foi glorioso, de muito maior glória é o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Coríntios 3#^3|2Cor 3,3]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[2 Coríntios 3#^3|2Cor 3,3]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Coríntios 3#^7|2Cor 3,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Coríntios — carta apostólica.
+
+O ministério apostólico é apresentado entre reconciliação, fraqueza, generosidade e defesa de sua autenticidade.
+
+**Chave de leitura:** Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Coríntios|Estudo de 2 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Coríntios 3#^1|2Cor 3,1]] e [[2 Coríntios 3#^18|2Cor 3,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Coríntios 3#^6|2Cor 3,6]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

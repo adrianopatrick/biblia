@@ -104,15 +104,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Missão, amor ao próximo e escuta.** O envio dos discípulos, a parábola do samaritano e a visita a Marta e Maria compõem formas concretas de acolhida. A pergunta pelo próximo é devolvida como responsabilidade de tornar-se próximo de quem sofre.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 10#^1|Lc 10,1]]:** “Depois disto, o Senhor escolheu outros setenta e dois mandou-os dois a dois adiante de si por todas as cidades e lugares onde ele estava para ir.”
+- **Centro — [[Lucas 10#^22|Lc 10,22]]:** “Todas as coisas me foram entregues por meu Pai; e ninguém sabe quem é o Filho, senão o Pai, nem quem é o Pai, senão o Filho, e aquele a quem o Filho quiser revelar."”
+- **Fecho — [[Lucas 10#^42|Lc 10,42]]:** “Entretanto uma só coisa é necessária. Maria escolheu a melhor parte, que lhe não será tirada."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Lucas 10#^13|Lc 10,13]]: “Ai de ti, Corozain! Ai de ti, Betsaida! Porque, se em Tiro e em Sidónia se tivessem operado as maravilhas que se têm operado…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Lucas 10#^33|Lc 10,33]]: “Um samaritano, porém, que ia de viagem, chegou perto dele, e, quando o viu, moveu-se de compaixão.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Lucas 10#^9|Lc 10,9]]: “curai os enfermos que nela houver, e dizei-lhes: Está próximo de vós o reino de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Lucas 10#^25|Lc 10,25]]: “Eis que se levantou um doutor da lei, e lhe disse para o tentar: "Mestre, que devo eu fazer para alcançar a vida eterna?"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Lucas 10#^23|Lc 10,23]]: “Depois, tendo-se voltado para seus discípulos, disse: "Ditosos os olhos que vêem o que vós vedes.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 10#^21|Lc 10,21]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Lucas 10#^21|Lc 10,21]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Lucas 10#^30|Lc 10,30]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[Lucas 10#^15|Lc 10,15]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Lucas 10#^30|Lc 10,30]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 19#^18|Lv 19,18]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Mateus 22#^37|Mt 22,37]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Tiago 2#^15|Tg 2,15]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 10#^1|Lc 10,1]] e [[Lucas 10#^42|Lc 10,42]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Missão, amor ao próximo e escuta”, e quais exigem maior aprofundamento?
+- [ ] Em [[Lucas 10#^13|Lc 10,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

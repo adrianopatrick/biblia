@@ -86,15 +86,137 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 18#^1|Gn 18,1]]:** “O Senhor apareceu (a Abraão) na cadeia de Mambré, quando ele estava assentado à porta da sua tenda, no maior calor do dia.”
+- **Centro — [[Gênesis 18#^17|Gn 18,17]]:** “Senhor disse: acaso poderei eu ocultar a Abraão o que estou para fazer.”
+- **Fecho — [[Gênesis 18#^33|Gn 18,33]]:** “O Senhor retirou-se, depois que cessou de falar com Abraão, e Abraão voltou para casa.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Gênesis 18#^7|Gn 18,7]]: “Ele correu à manada, tomou um novilho dos mais tenros e melhores, e deu-o a um criado, o qual se apressou a cozê-lo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Gênesis 18#^19|Gn 18,19]]: “Escolhi-o, com efeito, para ordenar a seus filhos e à sua casa, depois dele, que guardem os caminhos do Senhor e que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Gênesis 18#^10|Gn 18,10]]: “E (um deles) disse-lhe: tornarei, a vir ter contigo neste mesmo tempo no próximo ano, e Sara, tua mulher, terá um filho.…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Gênesis 18#^3|Gn 18,3]]: “dizendo-lhes: Senhor, se achei graça diante dos teus olhos, não passes (sem parar junto do) teu Servo;”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 18#^1|Gn 18,1]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Gênesis 18#^6|Gn 18,6]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 18,1–8 — A acolhida assume trabalho concreto
+
+Abraão corre, oferece descanso e organiza a refeição com Sara e um servo. A hospitalidade não é apenas disposição interior: envolve tempo, alimento e participação da casa. A narrativa alterna maneiras de apresentar a visita; essa complexidade deve ser observada antes de fixar uma identificação simplificada de cada visitante.
+
+### Gn 18,9–15 — A promessa encontra o riso
+
+A palavra sobre o nascimento alcança Sara, que reconhece os limites de sua condição. O riso expõe a distância entre possibilidade humana e promessa divina. A pergunta sobre a capacidade de Deus não elimina o corpo ou o tempo: afirma a liberdade da iniciativa divina numa situação considerada encerrada.
+
+### Gn 18,16–21 — Eleição e justiça
+
+A confiança concedida a Abraão é associada ao compromisso de praticar justiça e direito. A eleição não é imunidade ética; tem consequências para a vida da casa. O clamor ligado a Sodoma impede tratar o destino da cidade apenas como curiosidade do patriarca: há injustiça que exige ser considerada.
+
+### Gn 18,22–33 — A intercessão pelos outros
+
+Abraão pergunta pela relação entre justos e culpados e reduz progressivamente o número. A ousadia é acompanhada de reconhecimento da própria condição. A cena não apresenta uma fórmula para controlar Deus por negociação; dramatiza uma oração que não se fecha no próprio benefício e expõe uma questão de justiça.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Hebreus 13#^2|Hb 13,2]] — A hospitalidade pode acolher mensageiros sem reconhecê-los de início.
+- [[Lucas 1#^37|Lc 1,37]] — A possibilidade divina reaparece no contexto de outra anunciação; distinguir as histórias.
+- [[Gênesis 19#^29|Gn 19,29]] — O relato seguinte retoma a relação entre Abraão e a preservação de Ló.
+- [[Êxodo 32#^11|Ex 32,11]] — Moisés intercede em uma crise do povo, com circunstâncias diferentes.
+- [[Tiago 5#^16|Tg 5,16]] — A oração em favor de outros integra a vida comunitária.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — A visita e a forma da revelação
+
+*A cidade de Deus* XVI, 29 aborda os visitantes e a promessa. É uma referência a conferir antes de igualar diretamente os três homens a três pessoas divinas. A iconografia e a leitura trinitária cristã possuem história de recepção; não dispensam distinguir mensageiros, manifestação divina e o dogma da Trindade.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). A narrativa de Gênesis deve ser lida por inteiro, inclusive sua continuação com os dois mensageiros em Gn 19.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O capítulo reúne acolhida, promessa e intercessão. A visita à tenda prepara o anúncio do nascimento; a partida para Sodoma abre um diálogo sobre justiça. A vida doméstica e a responsabilidade pelo destino de outros aparecem na mesma unidade.
+
+Os gestos de hospitalidade pertencem ao mundo narrado e não fornecem, isoladamente, uma regra para todo comportamento social. A pergunta pelos justos não deve ser transformada num cálculo moderno de quantos inocentes tornam aceitável punir uma população. Consultar [CIC 2571](https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap1_2566-2649_po.html) para a recepção da hospitalidade e da intercessão de Abraão.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 18#^1|Gn 18,1]] e [[Gênesis 18#^33|Gn 18,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 18#^7|Gn 18,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Identificar a participação de cada pessoa da casa na hospitalidade.
+- [ ] Comparar os risos de Abraão e Sara no conjunto de Gn 17–21.
+- [ ] Distinguir a alternância narrativa entre Senhor e visitantes de uma fórmula dogmática pronta.
+- [ ] Reconstruir a pergunta de justiça que orienta a intercessão.
+- [ ] Examinar por que interceder não significa controlar a decisão divina.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

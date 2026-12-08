@@ -114,15 +114,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Marcos 15#^1|Mc 15,1]]:** “Logo pela manhã, tiveram conselho os príncipes dos sacerdotes com os anciães, os escribas e com todo o Sinédrio. Manietando Jesus, o levaram e entregaram a Pilatos.”
+- **Centro — [[Marcos 15#^24|Mc 15,24]]:** “Tendo-o crucificado, dividiram os seus vestidos, lançando sortes sobre eles, para ver a parte que cada um levaria.”
+- **Fecho — [[Marcos 15#^47|Mc 15,47]]:** “Entretanto Maria Madalena e Maria, mãe de José, estavam observando onde era depositado.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[Marcos 15#^6|Mc 15,6]]: “Ora ele costumava no dia da festa (de Páscoa) soltar-lhes um dos presos, qualquer que eles pedissem.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Marcos 15#^43|Mc 15,43]]: “foi José de Arimateia, membro ilustre do Sinédrio, que também esperava o reino de Deus, apresentou-se corajosamente a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Marcos 15#^1|Mc 15,1]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Marcos 15#^35|Mc 15,35]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Marcos 15#^41|Mc 15,41]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Marcos 15#^41|Mc 15,41]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+- [[Mateus 13#^44|Mt 13,44]] — Aproximação temática: Reino de Deus. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Marcos — evangelho.
+
+A missão de Jesus se desenvolve entre sinais, incompreensão dos discípulos e o caminho da cruz.
+
+**Chave de leitura:** Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Marcos|Estudo de Marcos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Marcos 15#^1|Mc 15,1]] e [[Marcos 15#^47|Mc 15,47]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Marcos 15#^6|Mc 15,6]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar quem reconhece Jesus e como o discipulado é redefinido pela paixão. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

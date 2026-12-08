@@ -82,15 +82,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 45#^1|Eclo 45,1]]:** “Moisés foi amado de Deus e dos homens; a sua memória está em bênção.”
+- **Centro — [[Eclesiástico 45#^16|Eclo 45,16]]:** “Dele se não vestiu pessoa alguma doutra família, mas só os seus filhos e os seus netos, por todo o decurso das idades.”
+- **Fecho — [[Eclesiástico 45#^31|Eclo 45,31]]:** “(Deus) também fez uma aliança (semelhante) com o rei Davide, filho de Jessé, da tribo de Judá, constituindo-o herdeiro (do reino), a ele e à sua linhagem, a fim de dar sabedoria ao nosso…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Eclesiástico 45#^6|Eclo 45,6]]: “Deu-lhe os seus preceitos, frente a frente; e a lei da vida e da ciência, para ensinar a sua aliança a Jacob, e as suas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Eclesiástico 45#^17|Eclo 45,17]]: “Os seus sacrifícios eram diariamente consumidos pelo fogo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Eclesiástico 45#^4|Eclo 45,4]]: “Pela sua fé e mansidão o santificou, e o escolheu dentre todos os homens.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Eclesiástico 45#^31|Eclo 45,31]]: “(Deus) também fez uma aliança (semelhante) com o rei Davide, filho de Jessé, da tribo de Judá, constituindo-o herdeiro (do…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Eclesiástico 45#^3|Eclo 45,3]]: “Glorificou-o diante dos reis, prescreveu-lhe preceitos diante do seu povo, e fez-lhe ver a sua glória.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Eclesiástico 45#^1|Eclo 45,1]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Eclesiástico 45#^6|Eclo 45,6]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Eclesiástico 45#^7|Eclo 45,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 45#^1|Eclo 45,1]] e [[Eclesiástico 45#^31|Eclo 45,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 45#^6|Eclo 45,6]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

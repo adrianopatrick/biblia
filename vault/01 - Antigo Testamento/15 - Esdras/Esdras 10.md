@@ -108,15 +108,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Esdras 10#^1|Esd 10,1]]:** “Enquanto Esdras, chorando, fazia esta oração e esta confissão, prostrado diante do templo de Deus, uma grande multidão de Israel, de homens, mulheres e meninos, juntou-se ao pé dele, e o…”
+- **Centro — [[Esdras 10#^23|Esd 10,23]]:** “Dos filhos dos Levitas: Jozabed, Semei e Celaia, chamado também Calila, Falaia, Judà e Eliezer.”
+- **Fecho — [[Esdras 10#^44|Esd 10,44]]:** “Todos estes tinham tomado mulheres estrangeiras, e destas havia algumas que tinham tido filhos.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Esdras 10#^3|Esd 10,3]]: “façamos um pacto com o Senhor nosso Deus, de que lançaremos fora todas as mulheres e os filhos nascidos delas,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Esdras 10#^1|Esd 10,1]]: “Enquanto Esdras, chorando, fazia esta oração e esta confissão, prostrado diante do templo de Deus, uma grande multidão de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Esdras 10#^2|Esd 10,2]]: “Então Sequenias, filho de Jeiel, dos filhos de Elão, respondeu a Esdras: Nós prevaricámos contra o nosso Deus, tomámos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Esdras 10#^3|Esd 10,3]]: “façamos um pacto com o Senhor nosso Deus, de que lançaremos fora todas as mulheres e os filhos nascidos delas,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Sara|Sara]] ([[Esdras 10#^40|Esd 10,40]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Esdras 10#^18|Esd 10,18]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Esdras 10#^7|Esd 10,7]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Esdras — narrativa do retorno e documentos.
+
+O retorno do exílio, a reconstrução do templo e a leitura da Lei reorganizam a comunidade.
+
+**Chave de leitura:** Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Esdras|Estudo de Esdras]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Esdras 10#^1|Esd 10,1]] e [[Esdras 10#^44|Esd 10,44]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Esdras 10#^3|Esd 10,3]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Sara|Sara]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

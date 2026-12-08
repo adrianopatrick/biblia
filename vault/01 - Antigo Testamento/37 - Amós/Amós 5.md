@@ -74,15 +74,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Amós 5#^1|Am 5,1]]:** “Ouvi esta palavra, que é a lamentação que faço sobre vós, ó casa de Israel! Ela caiu e não tornará mais a levantar-se,”
+- **Centro — [[Amós 5#^14|Am 5,14]]:** “Buscai o bem, e não o mal, para que vivais e o Senhor Deus dos exércitos estará convosco, como vós dizeis (que está).”
+- **Fecho — [[Amós 5#^27|Am 5,27]]:** “Eu vos deportarei para além de Damasco (para a Assíria), diz o Senhor, cujo nome é Deus dos exércitos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Amós 5#^8|Am 5,8]]: “Aquele que criou as Plêiades e o Orião, que transforma as trevas em luz da aurora e muda o dia em noite, que chama as águas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Amós 5#^26|Am 5,26]]: “Vós sim, levastes o tabernáculo de Sakut, vosso rei, e Kevan, vosso ídolo, a estrela do vosso deus (Saturno), coisas que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Amós 5#^11|Am 5,11]]: “Portanto, já que esmagais o pobre e lhe impondes tributos de trigo, não habitareis nas casas de pedra de silharia, que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Amós 5#^22|Am 5,22]]: “Se me ofereceis os vossos holocaustos e os vossos presentes, não os aceito; não ponho os olhos nas vítimas gordas, que me…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Amós 5#^7|Am 5,7]]: “Convertem o direito em absinto, e abandonam a justiça na terra!”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Betel|Betel]] ([[Amós 5#^5|Am 5,5]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[Amós 5#^27|Am 5,27]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Amós — oráculos de denúncia e visões.
+
+A crítica à injustiça e ao culto sem retidão confronta a segurança religiosa do povo.
+
+**Chave de leitura:** Ler as denúncias sociais junto com os destinatários concretos e a exigência de justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Amós|Estudo de Amós]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]; [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Amós 5#^1|Am 5,1]] e [[Amós 5#^27|Am 5,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Amós 5#^8|Am 5,8]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Betel|Betel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler as denúncias sociais junto com os destinatários concretos e a exigência de justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

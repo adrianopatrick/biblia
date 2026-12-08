@@ -94,15 +94,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Reis 23#^1|2Rs 23,1]]:** “Eles referiram ao rei o que a profetiza tinha dito. O rei mandou juntar em sua presença todos a anciães de Judá e de Jerusalém”
+- **Centro — [[2 Reis 23#^19|2Rs 23,19]]:** “Destruiu também Josias todos os santuários dos lugares altos, que havia nas cidade da Samaria, os quais os reis de Israel tinham edificado, com irritação do Senhor, e fez-lhes tudo o que…”
+- **Fecho — [[2 Reis 23#^37|2Rs 23,37]]:** “Ele fez o mal diante do Senhor, segundo tudo o que tinham feito seus pais.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Reis 23#^6|2Rs 23,6]]: “Mandou que se levasse o ídolo de Astarte da casa do Senhor para fora de Jerusalém, para o vale do Cedron; queimou-o aí,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Reis 23#^2|2Rs 23,2]]: “e foi ao templo do Senhor, com todos os homens de Judá e todos os que habitavam em Jerusalém, os sacerdotes e os profetas, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[2 Reis 23#^21|2Rs 23,21]]: “O rei deu esta ordem a todo o povo; Celebrai a Páscoa em honra do Senhor vosso Deus, do modo que está escrito no livro desta…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Reis 23#^9|2Rs 23,9]]: “Nem os sacerdotes dos altos (dali em diante) subiam ao altar do Senhor em Jerusalém, mas comiam semente do pão ázimo o no…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Reis 23#^3|2Rs 23,3]]: “O rei pôs-se em pé sobre a tribuna e fez a aliança, diante do Senhor, de que (todos) andariam pelo caminho do Senhor e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Reis 23#^25|2Rs 23,25]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[2 Reis 23#^8|2Rs 23,8]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[2 Reis 23#^13|2Rs 23,13]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[2 Reis 23#^31|2Rs 23,31]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Reis 23#^29|2Rs 23,29]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Reis 23#^1|2Rs 23,1]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[2 Reis 23#^18|2Rs 23,18]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[2 Reis 23#^4|2Rs 23,4]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Reis — narrativa monárquica e profética.
+
+A atuação de Eliseu e a história dos reinos conduzem às quedas de Samaria e Jerusalém.
+
+**Chave de leitura:** Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Reis|Estudo de 2 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Reis 23#^1|2Rs 23,1]] e [[2 Reis 23#^37|2Rs 23,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Reis 23#^6|2Rs 23,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

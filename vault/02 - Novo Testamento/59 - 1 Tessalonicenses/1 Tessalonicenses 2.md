@@ -60,15 +60,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Tessalonicenses 2#^1|1Ts 2,1]]:** “Efetivamente sabeis, irmãos, que a nossa ida a vós não foi sem fruto,”
+- **Centro — [[1 Tessalonicenses 2#^11|1Ts 2,11]]:** “assim como sabeis de que maneira a cada um de vós, como um pai a seus filhos,”
+- **Fecho — [[1 Tessalonicenses 2#^20|1Ts 2,20]]:** “Sim, vós sois a nossa glória e a nossa alegria.”
+
+**Temas a examinar no contexto:**
+
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[1 Tessalonicenses 2#^2|1Ts 2,2]]: “pois, tendo primeiro sofrido e tolerado afrontas, como sabeis, em Filipos, tivemos confiança em nosso Deus para vos pregar o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Tessalonicenses 2#^7|1Ts 2,7]]); [[03 - Personagens Bíblicos/Paulo|Paulo]] ([[1 Tessalonicenses 2#^18|1Ts 2,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Tessalonicenses — carta apostólica.
+
+A memória da evangelização, a vida santa e a esperança na vinda do Senhor encorajam a comunidade.
+
+**Chave de leitura:** Ler a esperança escatológica como consolação e responsabilidade, sem calcular datas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Tessalonicenses|Estudo de 1 Tessalonicenses]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Tessalonicenses 2#^1|1Ts 2,1]] e [[1 Tessalonicenses 2#^20|1Ts 2,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Tessalonicenses 2#^2|1Ts 2,2]], o vocabulário ligado a [[08 - História da Salvação/Igreja e missão|Igreja e missão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler a esperança escatológica como consolação e responsabilidade, sem calcular datas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

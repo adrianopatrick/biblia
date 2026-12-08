@@ -74,15 +74,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Sabedoria 12#^1|Sb 12,1]]:** “O teu espírito incorruptível está em todos os seres.”
+- **Centro — [[Sabedoria 12#^14|Sb 12,14]]:** “Não há rei nem tirano que possa levantar-se contra ti a pedir contas daqueles que castigaste.”
+- **Fecho — [[Sabedoria 12#^27|Sb 12,27]]:** “Irritados pelo que sofriam, sentindo-se atormentados pelas mesmas coisas que julgavam deuses, ao verem que antes recusavam conhecer reconheceram-no como verdadeiro Deus. Por isso caiu sobre…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Sabedoria 12#^24|Sb 12,24]]: “Porque andaram largo tempo vagabundos, no caminho do erro, tendo por deuses os mais vis de entre os animais, deixando-se…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Sabedoria 12#^9|Sb 12,9]]: “Não porque não pudesses sujeitar pela guerra os ímpios aos justos, ou destruí-los duma vez pelos animais cruéis, ou com uma…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Sabedoria 12#^21|Sb 12,21]]: “com quanto cuidado não julgarás tu os teus filhos, a cujos pais concedeste com juramentos, a tua aliança repleta de boas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Sabedoria 12#^10|Sb 12,10]]: “mas, castigando-os pouco a pouco, davas-lhes lugar de fazer penitência, embora não Ignorasses que a sua raça era má, que a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Sabedoria 12#^13|Sb 12,13]]: “Não há outro Deus senão tu, que de todas as coisas tens cuidado, para mostrares que não há injustiça nos teus juízos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Sabedoria — discurso sapiencial.
+
+Justiça, destino dos justos, busca da sabedoria e releitura do êxodo são articulados como instrução de vida.
+
+**Chave de leitura:** Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Sabedoria|Estudo de Sabedoria]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Sabedoria 12#^1|Sb 12,1]] e [[Sabedoria 12#^27|Sb 12,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Sabedoria 12#^24|Sb 12,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Identificar as mudanças entre exortação, oração e releitura da história, sem pressupor uma narrativa contínua. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

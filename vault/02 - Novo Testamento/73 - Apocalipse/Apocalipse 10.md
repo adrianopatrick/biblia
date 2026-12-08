@@ -42,15 +42,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Apocalipse 10#^1|Ap 10,1]]:** “Depois vi um outro anjo forte, que descia do céu, vestido de uma nuvem, e com o arco-íris sobre a sua cabeça; o seu rosto era como o sol, e as suas pernas como colunas de fogo.”
+- **Centro — [[Apocalipse 10#^6|Ap 10,6]]:** “e jurou por aquele que vive pelos séculos dos séculos, que criou o céu e tudo o que há nele, a terra e tudo o que nela há, o mar e tudo o que há nele (jurou) que não haveria mais tempo…”
+- **Fecho — [[Apocalipse 10#^11|Ap 10,11]]:** “Então disse-me: "É necessário que ainda profetizes a muitos povos, nações, (homens de diversas) línguas e reis."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[Apocalipse 10#^6|Ap 10,6]]: “e jurou por aquele que vive pelos séculos dos séculos, que criou o céu e tudo o que há nele, a terra e tudo o que nela há, o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Apocalipse 10#^6|Ap 10,6]]: “e jurou por aquele que vive pelos séculos dos séculos, que criou o céu e tudo o que há nele, a terra e tudo o que nela há, o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Apocalipse — profecia em linguagem apocalíptica.
+
+Visões, cartas e liturgia celeste sustentam o testemunho de Cristo e a esperança na nova criação.
+
+**Chave de leitura:** Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Apocalipse|Estudo de Apocalipse]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Apocalipse 10#^1|Ap 10,1]] e [[Apocalipse 10#^11|Ap 10,11]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Apocalipse 10#^6|Ap 10,6]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

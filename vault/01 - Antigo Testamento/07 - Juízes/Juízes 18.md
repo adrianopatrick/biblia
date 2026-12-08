@@ -82,15 +82,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Juízes 18#^1|Jz 18,1]]:** “Naqueles dias não havia rei em Israel, e a tribo de Dan buscava uma possessão para habitar nela, porque até então não tinha recebido a sua sorte entre as outras tribos.”
+- **Centro — [[Juízes 18#^16|Jz 18,16]]:** “Entretanto os seiscentos homens, armados como estavam, ficaram à porta.”
+- **Fecho — [[Juízes 18#^31|Jz 18,31]]:** “O ídolo de Micas ficou entre eles, durante todo o tempo que a casa de Deus esteve em Silo. Naqueles dias não havia rei em Israel (para pôr termo a estas desordens).”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Juízes 18#^18|Jz 18,18]]: “Os que tinham entrado, tomaram a escultura, o éfode, os ídolos e a imagem de fundição. O sacerdote disse-lhes: Que fazeis…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Juízes 18#^30|Jz 18,30]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Juízes — narrativas dos juízes.
+
+A sucessão de infidelidades, opressões e libertações apresenta a instabilidade de Israel antes da monarquia.
+
+**Chave de leitura:** O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Juízes|Estudo de Juízes]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Juízes 18#^1|Jz 18,1]] e [[Juízes 18#^31|Jz 18,31]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Juízes 18#^18|Jz 18,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] O relato de uma ação não significa aprovação moral; acompanhar especialmente o agravamento da violência. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

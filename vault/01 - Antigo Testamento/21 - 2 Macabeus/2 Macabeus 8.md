@@ -92,15 +92,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 8#^1|2Mc 8,1]]:** “Entretanto Judas Macabeu e os seus companheiros entravam às escondidas nas povoações, convocando os seus parentes: tomando consigo os que se mantinham firmes na religião judaica,…”
+- **Centro — [[2 Macabeus 8#^19|2Mc 8,19]]:** “Lembrou-lhes também o socorro dado por Deus a seus pais, como (por exemplo) quando do exército de Senaquerib tinham perecido cento e oitenta mil homens;”
+- **Fecho — [[2 Macabeus 8#^36|2Mc 8,36]]:** “Ele, que prometera aos Romanos que lhes pagaria o tributo com o que tirasse da venda dos cativos de Jerusalém, publicava então que os Judeus tinham um protector (Deus), e que por isso eram…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[2 Macabeus 8#^28|2Mc 8,28]]: “Depois do sábado, repartiram dos despojos com as vítimas da perseguição, com as viúvas e com os órfãos, reservando o resto…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[2 Macabeus 8#^15|2Mc 8,15]]: “Quando não fosse por amor deles, (que Deus os salvasse) ao menos em consideração da aliança feita com seus país, e porque o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Macabeus 8#^29|2Mc 8,29]]: “Executadas estas coisas, fizeram todos a sua oração em comum, conjurando o misericordioso Senhor que se reconciliasse…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Macabeus 8#^13|2Mc 8,13]]: “Alguns deles, deixando-se possuir de medo e não confiando na justiça de Deus, fugiram para diversos lugares.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Macabeus 8#^3|2Mc 8,3]]: “que tivesse compaixão da cidade, que estava destruída, e, em breve, completamente arrasada, e que ouvisse a voz do sangue…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Timóteo|Timóteo]] ([[2 Macabeus 8#^30|2Mc 8,30]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Macabeus 8#^31|2Mc 8,31]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[2 Macabeus 8#^20|2Mc 8,20]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[2 Macabeus 8#^35|2Mc 8,35]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 8#^1|2Mc 8,1]] e [[2 Macabeus 8#^36|2Mc 8,36]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 8#^28|2Mc 8,28]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Timóteo|Timóteo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

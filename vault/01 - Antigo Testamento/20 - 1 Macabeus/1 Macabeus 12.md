@@ -128,15 +128,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 12#^1|1Mc 12,1]]:** “Jónatas, vendo que as circunstâncias lhe eram favoráveis, escolheu certos homens e enviou-os a Roma, a confirmar e renovar a amizade com os Romanos.”
+- **Centro — [[1 Macabeus 12#^28|1Mc 12,28]]:** “Os inimigos, ao saberem que Jónatas com os seus se conservavam prestes para o combate, tiveram medo, ficaram apavorados e acenderam fogos no seu acampamento.”
+- **Fecho — [[1 Macabeus 12#^54|1Mc 12,54]]:** “Não têm chefe nem quem os auxilie; ataquemo-los pois, agora, e apaguemos a sua memória entre os homens.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Macabeus 12#^3|1Mc 12,3]]: “Foram (os seus embaixadores) a Roma e entraram no senado, onde disseram: Jónatas, sumo sacerdote, e o povo judeu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Macabeus 12#^11|1Mc 12,11]]: “Em todo o tempo sem interrupção, nos dias solenes e nos outros dias sagrados, nos lembramos de vós nos sacrifícios que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Macabeus 12#^11|1Mc 12,11]]: “Em todo o tempo sem interrupção, nos dias solenes e nos outros dias sagrados, nos lembramos de vós nos sacrifícios que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Macabeus 12#^29|1Mc 12,29]]: “Mas Jónatas e os que com ele estavam não deram fé da sua retirada, até pela manhã, porque viam as fogueiras acesas.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[1 Macabeus 12#^21|1Mc 12,21]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 12#^25|1Mc 12,25]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[1 Macabeus 12#^47|1Mc 12,47]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[1 Macabeus 12#^1|1Mc 12,1]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[1 Macabeus 12#^32|1Mc 12,32]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 12#^1|1Mc 12,1]] e [[1 Macabeus 12#^54|1Mc 12,54]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 12#^3|1Mc 12,3]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

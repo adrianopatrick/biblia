@@ -164,15 +164,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Salmos 77#^1|Sl 77,1]]:** “Maskil De Asaf. Escuta, povo meu, o meu ensinamento; inclina os teus ouvidos às palavras da minha boca.”
+- **Centro — [[Salmos 77#^37|Sl 77,37]]:** “O seu coração não era recto com ele, nem eram fiéis à sua aliança.”
+- **Fecho — [[Salmos 77#^72|Sl 77,72]]:** “E ele apascentou-os segundo a integridade do seu coração, e com a prudência das suas mãos os conduziu.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Salmos 77#^58|Sl 77,58]]: “Excitaram-no à ira nas suas colinas, e com os ídolos que esculpiram inflamaram-lhe o zelo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Salmos 77#^64|Sl 77,64]]: “Os seus sacerdotes pereceram à espada, e as suas viúvas não derramaram lágrimas.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Salmos 77#^50|Sl 77,50]]: “Abriu caminho à sua ira, não os preservou da morte, e entregou os seus animais à peste.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Salmos 77#^10|Sl 77,10]]: “Não guardaram a aliança feita com Deus, recusaram andar na sua lei,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Salmos 77#^44|Sl 77,44]]: “quando converteu em sangue os seus rios e os seus arrolos, para que não pudessem beber deles.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Salmos 77#^5|Sl 77,5]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Salmos 77#^12|Sl 77,12]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Salmos 77#^68|Sl 77,68]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Obra para consulta:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Exposições dos Salmos*. Procurar no [catálogo inglês](https://www.newadvent.org/fathers/1801.htm) o título **Psalm 78** para o Salmo 77 desta fonte.
+
+A correspondência de numeração é explicitada em [[07 - Patrística/Agostinho - Exposições dos Salmos|Agostinho - Exposições dos Salmos]]. Esta indicação não atribui ao autor um resumo ainda não conferido.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Salmos — poesia e oração.
+
+Louvor, lamento, confiança, súplica e memória da aliança constituem uma escola de oração.
+
+**Chave de leitura:** Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Salmos|Estudo de Salmos]].
+
+A numeração bíblica desta página é a do JSON fixado; não substituir pelo título inglês da exposição patrística.
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Salmos 77#^1|Sl 77,1]] e [[Salmos 77#^72|Sl 77,72]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Salmos 77#^58|Sl 77,58]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar quem fala e a quem se dirige; conservar a numeração desta fonte, sem aplicar referências de outra edição automaticamente. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -220,15 +220,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Fidelidade diante do poder e louvor na provação.** A recusa da adoração da estátua conduz à ameaça e ao livramento. Esta edição inclui a oração e o cântico dos três jovens, que devem ser lidos como parte do capítulo católico completo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Daniel 3#^1|Dn 3,1]]:** “Fez o rei Nabucodonosor uma estátua de ouro, de sessenta côvados de alto e seis de largo, e pô-la na planície de Dura, na província de Babilónia.”
+- **Centro — [[Daniel 3#^51|Dn 3,51]]:** “Então aqueles três (jovens), como por uma só boca, louvavam a Deus na fornalha, glorificavam-no nestes termos;”
+- **Fecho — [[Daniel 3#^100|Dn 3,100]]:** “Quão grandes os seus sinais, quão poderosas as suas maravilhas. O seu reino é um reino eterno, e o seu império estende-se de geração em geração.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Daniel 3#^12|Dn 3,12]]: “Não obstante isto, há (três) homens Judeus, que constituíste superintendentes dos negócios da província de Babilônia,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Daniel 3#^81|Dn 3,81]]: “Animais selvagens e rebanhos, bem-dizei o Senhor, louvai-o e exaltai-o por todos os séculos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Daniel 3#^34|Dn 3,34]]: “Não nos abandones para sempre, por amor do teu nome, não destruas a tua aliança (com Israel);”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Daniel 3#^38|Dn 3,38]]: “Já não há príncipe, nem chefe, nem profeta, nem holocausto, nem sacrifício, nem oblação, nem incenso, nem lugar em que te…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Daniel 3#^25|Dn 3,25]]: “Azarias de pé, abrindo a sua boca no meio do fogo, orou, dizendo assim:”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Daniel 3#^35|Dn 3,35]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Daniel 3#^35|Dn 3,35]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Daniel 3#^28|Dn 3,28]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Daniel 3#^1|Dn 3,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Atos dos Apóstolos 5#^29|At 5,29]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Hebreus 11#^34|Hb 11,34]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Daniel — narrativas de fidelidade e visões.
+
+Narrativas de resistência na corte e visões da soberania divina sustentam a fidelidade em meio à perseguição.
+
+**Chave de leitura:** Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Daniel|Estudo de Daniel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Daniel 3#^1|Dn 3,1]] e [[Daniel 3#^100|Dn 3,100]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Fidelidade diante do poder e louvor na provação”, e quais exigem maior aprofundamento?
+- [ ] Em [[Daniel 3#^12|Dn 3,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa e linguagem apocalíptica; incluir Susana, Bel e o Dragão e o cântico do capítulo 3. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -64,15 +64,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 13#^1|Is 13,1]]:** “Oráculo sobre Babilônia, revelado a Isaías, filho de Amós. 2”
+- **Centro — [[Isaías 13#^12|Is 13,12]]:** “Castigarei a terra por suas maldades, e os ímpios por sua iniquidade; porei fim à insolência dos soberbos, humilharei a arrogância dos opressores.”
+- **Fecho — [[Isaías 13#^22|Is 13,22]]:** “entre (as minas dos) seus palácios uivarão chacais, e lobos nas suas casas de prazer.”
+
+**Temas a examinar no contexto:**
+
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Isaías 13#^6|Is 13,6]]: “Soltai gritos, porque o dia do Senhor está perto: virá do Omnipotente como uma assolação.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Isaías 13#^1|Is 13,1]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Isaías 13#^1|Is 13,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[1 Tessalonicenses 4#^16|1Ts 4,16]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+- [[2 Pedro 3#^13|2Pd 3,13]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 13#^1|Is 13,1]] e [[Isaías 13#^22|Is 13,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 13#^6|Is 13,6]], o vocabulário ligado a [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Isaías|Isaías]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

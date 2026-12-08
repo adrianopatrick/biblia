@@ -96,15 +96,81 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Coração novo e Espírito.** A promessa de purificação e renovação não é apresentada como conquista autônoma do povo. A iniciativa divina transforma a relação com a terra, com a vida e com os mandamentos.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Ezequiel 36#^1|Ez 36,1]]:** “Tu, filho de homem, profetiza acerca dos montes de Israel. Dize-lhes: Montes de Israel, ouvi a palavra do Senhor:”
+- **Centro — [[Ezequiel 36#^20|Ez 36,20]]:** “Tendo chegado às nações para onde foram (dispersos), desonraram o meu santo nome, pois que se dizia deles: Este é o povo do Senhor, estes são os que saíram da sua terra.”
+- **Fecho — [[Ezequiel 36#^38|Ez 36,38]]:** “como um rebanho santo, como o rebanho de Jerusalém nas suas festas; assim é que as cidades arruinadas serão cheias dum rebanho de homens. E saber-se-á que eu sou o Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Ezequiel 36#^18|Ez 36,18]]: “Então derramei a minha indignação sobre eles, por causa do sangue que derramaram sobre a terra, e dos ídolos com que a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Ezequiel 36#^11|Ez 36,11]]: “Multiplicarei em vós homens e animais; eles serão numerosos e fecundos; farei que sejais habitados como dantes, dar-vos-ei…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Ezequiel 36#^21|Ez 36,21]]: “E eu perdoei-lhes por amor do meu santo nome, o qual a casa de Israel profanou entre as nações, para onde tinha ido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Ezequiel 36#^27|Ez 36,27]]: “Porei em vós o meu espírito e farei que andeis nos meus preceitos, que guardeis as minhas leis e as pratiqueis.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Ezequiel|Ezequiel]] ([[Ezequiel 36#^26|Ez 36,26]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Ezequiel 36#^38|Ez 36,38]]); [[04 - Lugares Bíblicos/Éden|Éden]] ([[Ezequiel 36#^35|Ez 36,35]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 50#^12|Sl 50,12]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Romanos 8#^9|Rm 8,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Ezequiel — visões e ações simbólicas proféticas.
+
+A presença de Deus, a responsabilidade, o juízo e a restauração do povo são apresentados em visões e gestos simbólicos.
+
+**Chave de leitura:** Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Ezequiel|Estudo de Ezequiel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Ezequiel 36#^1|Ez 36,1]] e [[Ezequiel 36#^38|Ez 36,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Coração novo e Espírito”, e quais exigem maior aprofundamento?
+- [ ] Em [[Ezequiel 36#^18|Ez 36,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Ezequiel|Ezequiel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não interpretar automaticamente imagens proféticas como projetos técnicos ou previsões de eventos atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

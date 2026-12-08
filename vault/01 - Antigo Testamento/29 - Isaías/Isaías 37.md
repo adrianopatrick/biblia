@@ -96,15 +96,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 37#^1|Is 37,1]]:** “Aconteceu que, tendo ouvido isto, o rei Ezequias rasgou as suas vestes, cobriu-se de saco e entrou na casa do Senhor.”
+- **Centro — [[Isaías 37#^20|Is 37,20]]:** “Agora, Senhor nosso Deus, salva-nos da sua mão, e conheçam todos os reinos da terra que só tu és o Senhor (o Deus verdadeiro).”
+- **Fecho — [[Isaías 37#^38|Is 37,38]]:** “E aconteceu que, enquanto ele adorava no templo o seu deus Nesroch, Adrameleeh e Sarasar, seus filhos, o mataram à espada e fugiram para a terra de Ararat. Reinou seu filho Assaradão em seu…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Isaías 37#^12|Is 37,12]]: “Porventura os deuses das gentes livraram aqueles povos que meus pais destruíram: Gozam, Haram, Resef e os filhos de Eden,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Isaías 37#^4|Is 37,4]]: “O Senhor teu Deus talvez terá ouvido as palavras de Rabsaces, que foi enviado pelo rei dos Assírios, seu amo, para blasfemar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Isaías 37#^28|Is 37,28]]: “Eu conheço (bem) a tua habitação, a tua saída e a tua entrada, o teu furor insensato contra mim.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Isaías 37#^2|Is 37,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Isaías 37#^25|Is 37,25]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Isaías 37#^10|Is 37,10]]); [[04 - Lugares Bíblicos/Nínive|Nínive]] ([[Isaías 37#^37|Is 37,37]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Isaías 37#^22|Is 37,22]]); [[04 - Lugares Bíblicos/Éden|Éden]] ([[Isaías 37#^12|Is 37,12]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 37#^1|Is 37,1]] e [[Isaías 37#^38|Is 37,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 37#^12|Is 37,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Isaías|Isaías]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

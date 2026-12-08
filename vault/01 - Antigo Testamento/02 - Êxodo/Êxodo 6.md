@@ -80,15 +80,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Êxodo 6#^1|Ex 6,1]]:** “O Senhor disse a Moisés: Agora verás o que eu farei a Faraó: (obrigado) por mão poderosa, deixará sair (os filhos de Israel) (obrigado) por mão poderosa os expulsará da sua terra.”
+- **Centro — [[Êxodo 6#^16|Ex 6,16]]:** “E estes são os nomes dos filhos de Levi, com as suas descendências: Gerson, Caath e Merari. Os anos da vida de Levi foram cento e trinta e sete.”
+- **Fecho — [[Êxodo 6#^30|Ex 6,30]]:** “Moisés respondeu ao Senhor: Tenho dificuldade em falar: como ouvirá Faraó?”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Êxodo 6#^4|Ex 6,4]]: “Fiz aliança com eles para lhes dar a terra de Canaan, a terra da sua peregrinação, na qual foram forasteiros.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Êxodo 6#^1|Ex 6,1]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Êxodo 6#^3|Ex 6,3]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Êxodo 6#^3|Ex 6,3]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Êxodo 6#^3|Ex 6,3]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Êxodo 6#^13|Ex 6,13]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[Êxodo 6#^15|Ex 6,15]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Êxodo 6#^11|Ex 6,11]]); [[04 - Lugares Bíblicos/Canaã|Canaã]] ([[Êxodo 6#^4|Ex 6,4]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Êxodo — narrativa de libertação e legislação da aliança.
+
+A libertação do Egito conduz à aliança no Sinai e à construção do santuário, lugar da presença de Deus no meio do povo.
+
+**Chave de leitura:** Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Êxodo|Estudo de Êxodo]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Êxodo 6#^1|Ex 6,1]] e [[Êxodo 6#^30|Ex 6,30]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Êxodo 6#^4|Ex 6,4]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar libertação, culto e responsabilidade; não isolar as leis da aliança que lhes dá contexto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

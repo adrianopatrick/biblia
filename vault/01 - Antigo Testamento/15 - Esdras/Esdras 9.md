@@ -50,15 +50,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Esdras 9#^1|Esd 9,1]]:** “Terminadas estas coisas, vieram à minha presença os chefes, dizendo: O povo de Israel, os sacerdotes e os Levitas não se separaram dos povos deste país; imitam as abominações deles, isto é,…”
+- **Centro — [[Esdras 9#^8|Esd 9,8]]:** “Agora por um pouco, por um momento, foram admitidos os nossos rogos pelo Senhor nosso Deus, deixando-nos algumas relíquias e dando-nos um abrigo no seu santo lugar, para fazer brilhar…”
+- **Fecho — [[Esdras 9#^15|Esd 9,15]]:** “Senhor Deus de Israel, tu és justo; nós fomos deixados, para sermos salvos, como hoje o vemos. Aqui estamos diante de ti com o nosso pecado (para que o perdoes), porque depois disto, não se…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Esdras 9#^4|Esd 9,4]]: “Juntaram-se ao pé de mim todos os que temiam a palavra do Deus de Israel, por causa da transgressão daqueles que tinham…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Esdras 9#^9|Esd 9,9]]: “de facto, nós somos escravos, mas o nosso Deus não nos desamparou no meio da nossa escravidão, antes nos fez achar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Esdras 9#^10|Esd 9,10]]: “Agora, Deus nosso, que diremos depois disto? Nós abandonámos (novamente) os teus mandamentos,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Esdras 9#^9|Esd 9,9]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Esdras — narrativa do retorno e documentos.
+
+O retorno do exílio, a reconstrução do templo e a leitura da Lei reorganizam a comunidade.
+
+**Chave de leitura:** Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Esdras|Estudo de Esdras]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Esdras 9#^1|Esd 9,1]] e [[Esdras 9#^15|Esd 9,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Esdras 9#^4|Esd 9,4]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir documentos citados, ações narradas e questões de identidade comunitária no período do retorno. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

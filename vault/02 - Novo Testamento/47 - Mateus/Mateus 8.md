@@ -88,15 +88,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 8#^1|Mt 8,1]]:** “Tendo Jesus descido do monte, uma grande multidão o seguiu.”
+- **Centro — [[Mateus 8#^18|Mt 8,18]]:** “Vendo-se Jesus rodeado por uma grande multidão, ordenou que passassem para a outra margem do lago.”
+- **Fecho — [[Mateus 8#^34|Mt 8,34]]:** “Então toda a cidade saiu ao encontro de Jesus, e, quando o viram, pediram-lhe que se retirasse do seu território.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Mateus 8#^5|Mt 8,5]]: “Tendo entrado em Cafarnaum, aproximou-se dele um centurião, e fez-lhe uma súplica,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Mateus 8#^10|Mt 8,10]]: “Jesus, ouvindo estas palavras, admirou-se, e disse para os que o seguiam: "Em verdade vos digo: Não achei fé tão grande em…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 8#^21|Mt 8,21]]: “Um outro dos seus discípulos disse-lhe: "Senhor, deixa-me ir primeiro sepultar meu pai."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Reino de Deus|Reino de Deus]] — [[Mateus 8#^11|Mt 8,11]]: “Digo-vos, pois, que virão muitos do Oriente e do Ocidente, e se sentarão com Abraão, Isaac e Jacob no reino dos céus,”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 8#^1|Mt 8,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Mateus 8#^4|Mt 8,4]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Mateus 8#^11|Mt 8,11]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Mateus 8#^11|Mt 8,11]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Mateus 8#^11|Mt 8,11]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Mateus 8#^17|Mt 8,17]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[Mateus 8#^14|Mt 8,14]]); [[04 - Lugares Bíblicos/Cafarnaum|Cafarnaum]] ([[Mateus 8#^5|Mt 8,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 8#^1|Mt 8,1]] e [[Mateus 8#^34|Mt 8,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 8#^5|Mt 8,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

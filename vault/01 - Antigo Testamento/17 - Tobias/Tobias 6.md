@@ -64,15 +64,72 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Tobias 6#^1|Tb 6,1]]:** “Partiu, pois, Tobias, seguido do seu cão, e parou na primeira pousada junto do rio Tigre.”
+- **Centro — [[Tobias 6#^12|Tb 6,12]]:** “Todos os seus bens te devem pertencer, mas é preciso que a recebas por mulher.”
+- **Fecho — [[Tobias 6#^22|Tb 6,22]]:** “Passada a terceira noite, tomarás a donzela no temor do Senhor, levado mais pelo desejo de ter filhos, do que por sensualidade, a fim de conseguires nos teus filhos a bênção reservada à…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Tobias 6#^18|Tb 6,18]]: “Porém tu, quando a tiveres recebido, tendo entrado na câmara, viverás com ela em continência durante três dias, e não…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Tobias 6#^22|Tb 6,22]]); [[03 - Personagens Bíblicos/Sara|Sara]] ([[Tobias 6#^11|Tb 6,11]]); [[03 - Personagens Bíblicos/Tobias|Tobias]] ([[Tobias 6#^1|Tb 6,1]]); [[03 - Personagens Bíblicos/Rafael|Rafael]] ([[Tobias 6#^16|Tb 6,16]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Tobias — narrativa sapiencial familiar.
+
+As famílias de Tobit e Sara atravessam sofrimento, oração e cura; a missão de Rafael conduz o encontro e o retorno.
+
+**Chave de leitura:** Atentar à pedagogia da oração, da esmola e do matrimônio; não reduzir o livro a um itinerário geográfico.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Tobias|Estudo de Tobias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Tobias 6#^1|Tb 6,1]] e [[Tobias 6#^22|Tb 6,22]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Tobias 6#^18|Tb 6,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Atentar à pedagogia da oração, da esmola e do matrimônio; não reduzir o livro a um itinerário geográfico. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

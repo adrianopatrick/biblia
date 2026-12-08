@@ -62,15 +62,76 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Apocalipse 16#^1|Ap 16,1]]:** “E ouvi uma grande voz (que saía) do templo, a qual dizia aos sete anjos: "Ide e derramai sobre a terra as sete taças da ira de Deus."”
+- **Centro — [[Apocalipse 16#^11|Ap 16,11]]:** “e blasfemaram do Deus do céu por causa das suas dores e das suas úlceras, e não se arrependeram das suas obras.”
+- **Fecho — [[Apocalipse 16#^21|Ap 16,21]]:** “E caiu do céu sobre os homens uma grande descarga de saraiva, do peso de um talento; e os homens blasfemaram de Deus, por causa da praga da saraiva, porque a praga desta saraiva é…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Apocalipse 16#^7|Ap 16,7]]: “E ouvi o altar que dizia: "Sim, Senhor Deus omnipotente, são verdadeiros e justos os teus juízos."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Apocalipse 16#^15|Ap 16,15]]: “Eis que venho como um ladrão (diz o Senhor)! Bem-aventurado aquele que vigia e guarda os seus vestidos (da graça e da fé),…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Apocalipse 16#^15|Ap 16,15]]: “Eis que venho como um ladrão (diz o Senhor)! Bem-aventurado aquele que vigia e guarda os seus vestidos (da graça e da fé),…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Apocalipse 16#^19|Ap 16,19]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Apocalipse — profecia em linguagem apocalíptica.
+
+Visões, cartas e liturgia celeste sustentam o testemunho de Cristo e a esperança na nova criação.
+
+**Chave de leitura:** Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Apocalipse|Estudo de Apocalipse]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Apocalipse 16#^1|Ap 16,1]] e [[Apocalipse 16#^21|Ap 16,21]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Apocalipse 16#^7|Ap 16,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Babilônia|Babilônia]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir imagem, visão e exortação; não reduzir símbolos a um calendário de notícias atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

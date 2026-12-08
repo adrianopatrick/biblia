@@ -88,15 +88,130 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 44#^1|Gn 44,1]]:** “José ordenou ao despenseiro da sua casa: Enche de trigo os seus sacos, quanto eles podem levar, e põe o dinheiro de cada um na boca do saco.”
+- **Centro — [[Gênesis 44#^18|Gn 44,18]]:** “Então Judá, aproximando-se (de José), cheio de ânimo disse: Peço-te, meu senhor, que permitas ao teu servo dizer uma palavra aos teus ouvidos, e que não te agastes com o teu servo, porque…”
+- **Fecho — [[Gênesis 44#^34|Gn 44,34]]:** “Não posso tornar para meu pai sem o menino, para que eu não seja testemunha da aflição que o oprimirá.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Gênesis 44#^32|Gn 44,32]]: “Seja eu mesmo teu próprio escravo, eu que, sob minha fé, o recebi, e obriguei minha pessoa, dizendo: Se eu o não tornar a…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 44#^1|Gn 44,1]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 44,1–13 — Um objeto produz nova acusação
+
+A taça é colocada no saco de Benjamim por ordem de José. O leitor sabe que o furto não ocorreu, mas os irmãos não possuem essa informação. O retorno com roupas rasgadas contrasta com a decisão antiga de abandonar José: agora o perigo de um não é resolvido pela partida tranquila dos demais.
+
+### Gn 44,14–17 — Culpa antiga e inocência presente
+
+A fala de Judá sobre a culpa exposta não prova que Benjamim furtou a taça. O capítulo permite distinguir consciência de um mal anterior e responsabilidade pela acusação atual. A condição de pecador não autoriza condenar alguém por um ato que não cometeu.
+
+### Gn 44,18–31 — Contar a história do pai
+
+Judá reconstrói a relação entre o pai e o filho mais novo. O discurso dá ao sofrimento de Jacó um espaço que os irmãos haviam negado ao vender José. A transformação se percebe na atenção ao efeito da perda sobre outra pessoa, não apenas no medo da própria pena.
+
+### Gn 44,32–34 — Colocar-se no lugar do irmão
+
+Judá oferece a própria liberdade para que Benjamim regresse. O homem que sugerira vender José agora recusa voltar sem o irmão. A mudança não apaga o primeiro crime, mas dá ao relato um sinal concreto de responsabilidade assumida. A comparação cristológica deve permanecer tipológica, sem identificar toda a história de Judá com Cristo.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 37#^26|Gn 37,26]] — A antiga proposta de Judá ajuda a medir a inversão da atitude.
+- [[Gênesis 43#^9|Gn 43,9]] — A oferta atual cumpre a garantia dada ao pai.
+- [[Gênesis 38#^26|Gn 38,26]] — O reconhecimento da responsabilidade já havia começado em outro conflito.
+- [[João 15#^13|Jo 15,13]] — Aproximação temática à entrega em favor de outro; não citação explícita de Gênesis.
+- [[Gálatas 6#^2|Gl 6,2]] — O cuidado do peso alheio oferece uma aplicação comunitária.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### O alcance da tipologia de José
+
+Crisóstomo, na *Homilia XVI sobre Atos*, fornece uma leitura cristológica do percurso de José, mas o recorte conferido não apresenta uma exposição versículo a versículo do discurso de Judá. Por isso, a comparação da oferta de substituição com textos cristãos é identificada aqui como elaboração editorial.
+
+Fonte de conjunto: [Homilia XVI](https://www.newadvent.org/fathers/210116.htm). Qualquer atribuição de uma tipologia específica de Judá a um Padre exige referência adicional própria.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O discurso de Judá é o centro dramático da prova final. A narrativa usa um furto encenado para revelar atitudes reais, o que exige distinguir os níveis. A taça não é evidência verdadeira de culpa, e a referência à adivinhação faz parte da fala e da posição encenada por José; não institui uma prática religiosa aprovada.
+
+A comparação com a venda inicial é decisiva para entender a progressão: os irmãos têm novamente a possibilidade de partir deixando o favorecido em servidão. O texto mostra uma resposta diferente. Isso não torna a encenação um método universal de justiça ou de cura das relações.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 44#^1|Gn 44,1]] e [[Gênesis 44#^34|Gn 44,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 44#^32|Gn 44,32]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/José do Egito|José do Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Distinguir a culpa do passado da acusação falsa no presente.
+- [ ] Comparar a resposta coletiva com a partida depois da venda de José.
+- [ ] Identificar como o discurso de Judá dá lugar ao sofrimento do pai.
+- [ ] Relacionar sua oferta à garantia feita em Gn 43.
+- [ ] Distinguir comparação cristológica editorial e interpretação patrística documentada.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

@@ -94,15 +94,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Reis 19#^1|2Rs 19,1]]:** “O rei Ezequias, tendo ouvido isto, rasgou as suas vestes, cobriu-se de saco e entrou na casa do Senhor.”
+- **Centro — [[2 Reis 19#^19|2Rs 19,19]]:** “Salva-nos, agora Senhor nosso Deus, dos suas mãos, para que todos os reinos da terra saibam que só tu és o Senhor Deus.”
+- **Fecho — [[2 Reis 19#^37|2Rs 19,37]]:** “Enquanto, certo dia, adorava no templo o seu deus Nesroque, Adrameleque e Serasar, seus filhos, mataram-no com a espada e fugiram para a terra dos Arméaios. Seu filho Assaradão reinou em…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Reis 19#^12|2Rs 19,12]]: “Porventura os deuses das gentes livraram os povos que meus pais devastaram, a saber: Gozan, Haran, Resef, e os filhos de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Reis 19#^4|2Rs 19,4]]: “O Senhor teu Deus talvez tenha ouvido as palavras do copeiro-mór, a quem enviou o rei dos Assírios, seu amo, para blasfemar…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[2 Reis 19#^34|2Rs 19,34]]: “Eu protegerei esta cidade e a salvarei por amor de mim e por amor do meu servo Davide.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[2 Reis 19#^2|2Rs 19,2]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[2 Reis 19#^24|2Rs 19,24]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[2 Reis 19#^10|2Rs 19,10]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[2 Reis 19#^21|2Rs 19,21]]); [[04 - Lugares Bíblicos/Éden|Éden]] ([[2 Reis 19#^12|2Rs 19,12]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Reis — narrativa monárquica e profética.
+
+A atuação de Eliseu e a história dos reinos conduzem às quedas de Samaria e Jerusalém.
+
+**Chave de leitura:** Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Reis|Estudo de 2 Reis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Reis 19#^1|2Rs 19,1]] e [[2 Reis 19#^37|2Rs 19,37]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Reis 19#^12|2Rs 19,12]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Isaías|Isaías]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os dois reinos e observar como a narrativa associa poder, culto e ruptura da aliança. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -76,15 +76,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Jeremias 46#^1|Jr 46,1]]:** “Palavra do Senhor, que foi dirigida ao profeta Jeremias sobre as nações.”
+- **Centro — [[Jeremias 46#^15|Jr 46,15]]:** “Por que ficou derrubado o teu valente? Não se pôde ter de pé, porque o Senhor o lançou por terra.”
+- **Fecho — [[Jeremias 46#^28|Jr 46,28]]:** “Não temas, servo meu Jacob, diz o Senhor, porque eu sou contigo. Hei-de consumir todas as nações, para as quais te desterrei; a ti, porém, não te consumirei, mas castigar-te-ei com medida,…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Jeremias 46#^25|Jr 46,25]]: “O Senhor dos exércitos, o Deus de Israel, disse: Eis que castigarei Amon de Nó, Faraó, o Egito, os seus deuses e os seus…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[Jeremias 46#^10|Jr 46,10]]: “Será o dia do Senhor Deus dos exércitos, dia de vingança, em que se vingará dos seus inimigos. A espada devorará,…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Jeremias 46#^27|Jr 46,27]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[Jeremias 46#^1|Jr 46,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Jeremias 46#^2|Jr 46,2]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[Jeremias 46#^2|Jr 46,2]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[1 Tessalonicenses 4#^16|1Ts 4,16]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+- [[2 Pedro 3#^13|2Pd 3,13]] — Aproximação temática: Esperança e consumação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Jeremias — oráculos, narrativas e lamentos.
+
+Jeremias confronta a infidelidade de Judá e atravessa a crise de Jerusalém, anunciando também restauração e nova aliança.
+
+**Chave de leitura:** Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Jeremias|Estudo de Jeremias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Jeremias 46#^1|Jr 46,1]] e [[Jeremias 46#^28|Jr 46,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Jeremias 46#^25|Jr 46,25]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as vozes do profeta, de Deus e dos adversários, além das mudanças de cenário narrativo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

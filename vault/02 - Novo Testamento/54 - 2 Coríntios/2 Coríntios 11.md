@@ -86,15 +86,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Coríntios 11#^1|2Cor 11,1]]:** “Oxalá que suportásseis um pouco da minha insipiência! Mas enfim tolerai-me!”
+- **Centro — [[2 Coríntios 11#^17|2Cor 11,17]]:** “O que vou dizer, para minha glória, não o digo segundo Deus, mas como que por loucura.”
+- **Fecho — [[2 Coríntios 11#^33|2Cor 11,33]]:** “mas desceram-me numa alcofa por uma janela, ao longo da muralha, e assim escapei das suas mãos.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[2 Coríntios 11#^2|2Cor 11,2]]: “Tenho por vós um zelo de Deus. Porquanto desposei-vos para vos apresentar, como virgem pura, a um único esposo, a Cristo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[2 Coríntios 11#^15|2Cor 11,15]]: “Não é, pois, muito que os seus ministros se transformem em ministros de justiça. Mas o seu fim será segundo as suas obras.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Coríntios 11#^10|2Cor 11,10]]: “(Asseguro-vos) pela verdade de Cristo que está em mim, que esta glória (de pregar gratuitamente) não me será tirada nas…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[2 Coríntios 11#^4|2Cor 11,4]]: “Porque se alguém vier pregar-vos um Cristo diferente do que vos pregamos, ou se vos oferecer um Espírito diferente do que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[2 Coríntios 11#^16|2Cor 11,16]]: “Repito: ninguém me tome por insensato, mas deixai-me parecê-lo, a fim de me gloriar ainda um pouco.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[2 Coríntios 11#^2|2Cor 11,2]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[2 Coríntios 11#^22|2Cor 11,22]]); [[03 - Personagens Bíblicos/Eva|Eva]] ([[2 Coríntios 11#^3|2Cor 11,3]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[2 Coríntios 11#^32|2Cor 11,32]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Coríntios — carta apostólica.
+
+O ministério apostólico é apresentado entre reconciliação, fraqueza, generosidade e defesa de sua autenticidade.
+
+**Chave de leitura:** Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Coríntios|Estudo de 2 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Coríntios 11#^1|2Cor 11,1]] e [[2 Coríntios 11#^33|2Cor 11,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Coríntios 11#^2|2Cor 11,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

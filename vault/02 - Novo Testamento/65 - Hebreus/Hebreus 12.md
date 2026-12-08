@@ -78,15 +78,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Hebreus 12#^1|Hb 12,1]]:** “Por isso nós, também, estando cercados por uma tão grande nuvem de testemunhas, deixando todo o peso que nos detém e o pecado que nos envolve, corramos com paciência na carreira que nos é…”
+- **Centro — [[Hebreus 12#^15|Hb 12,15]]:** “Atendei a que ninguém falte à graça de Deus, a que nenhuma raiz amarga brotando para fora, sirva de embaraço (Dt 29, 17) e por ela sejam muitos contaminados.”
+- **Fecho — [[Hebreus 12#^29|Hb 12,29]]:** “Em realidade, o nosso Deus é um fogo devorador (Dt 4, 24).”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Hebreus 12#^27|Hb 12,27]]: “Ora quando diz: Ainda uma vez, declara que as coisas abaladas passarão, por serem criaturas, para que permaneçam as que são…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Hebreus 12#^24|Hb 12,24]]: “e de Jesus, mediador da nova aliança, e do sangue purificador, que fala melhor que o de Abel.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Hebreus 12#^2|Hb 12,2]]: “pondo os olhos no autor e consumador da fé, Jesus, o qual, tendo-lhe sido proposto gozo, sofreu a cruz, não fazendo caso da…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Hebreus 12#^11|Hb 12,11]]: “Na verdade toda a correção no presente não parece um motivo de gozo, mas de tristeza; porém, depois dará frutos de paz e de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Hebreus 12#^15|Hb 12,15]]: “Atendei a que ninguém falte à graça de Deus, a que nenhuma raiz amarga brotando para fora, sirva de embaraço (Dt 29, 17) e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Hebreus 12#^2|Hb 12,2]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Hebreus 12#^21|Hb 12,21]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Hebreus 12#^22|Hb 12,22]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Hebreus 12#^22|Hb 12,22]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Hebreus — homilia e exortação.
+
+O sacerdócio e a entrega de Cristo fundamentam a nova aliança e o apelo à perseverança.
+
+**Chave de leitura:** Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Hebreus|Estudo de Hebreus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Hebreus 12#^1|Hb 12,1]] e [[Hebreus 12#^29|Hb 12,29]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Hebreus 12#^27|Hb 12,27]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

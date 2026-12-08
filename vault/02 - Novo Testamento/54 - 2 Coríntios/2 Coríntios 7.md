@@ -52,15 +52,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Coríntios 7#^1|2Cor 7,1]]:** “Tendo, pois, estas promessas, meus caríssimos, purifiquemo-nos de toda a imundície da carne e do espírito, levando ao fim a santificação no temor de Deus.”
+- **Centro — [[2 Coríntios 7#^9|2Cor 7,9]]:** “agora folgo, não de vos ter entristecido, mas de que a vossa tristeza vos levou à penitência. Entristecestes-vos segundo Deus, de sorte que em nada recebestes detrimento de nós,”
+- **Fecho — [[2 Coríntios 7#^16|2Cor 7,16]]:** “Eu me alegro de poder contar em tudo convosco.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[2 Coríntios 7#^9|2Cor 7,9]]: “agora folgo, não de vos ter entristecido, mas de que a vossa tristeza vos levou à penitência. Entristecestes-vos segundo…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[2 Coríntios 7#^11|2Cor 7,11]]: “Vede, pois, o que produziu em vós essa tristeza, segundo Deus: quanta solicitude (em reparar a vossa negligência), que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[2 Coríntios 7#^11|2Cor 7,11]]: “Vede, pois, o que produziu em vós essa tristeza, segundo Deus: quanta solicitude (em reparar a vossa negligência), que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Mateus 28#^19|Mt 28,19]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+- [[Atos dos Apóstolos 1#^8|At 1,8]] — Aproximação temática: Igreja e missão. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Coríntios — carta apostólica.
+
+O ministério apostólico é apresentado entre reconciliação, fraqueza, generosidade e defesa de sua autenticidade.
+
+**Chave de leitura:** Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Coríntios|Estudo de 2 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Coríntios 7#^1|2Cor 7,1]] e [[2 Coríntios 7#^16|2Cor 7,16]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Coríntios 7#^9|2Cor 7,9]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Acompanhar as mudanças de tom e o contexto de conflito sem atribuir toda expressão a uma regra abstrata. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

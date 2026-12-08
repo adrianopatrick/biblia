@@ -70,15 +70,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Pedro 1#^1|1Pd 1,1]]:** “Pedro, Apóstolo de Jesus Cristo, aos eleitos que são estrangeiros dispersos pelo Ponto, Galácia, Capadócia, Ásia e Bilínia,”
+- **Centro — [[1 Pedro 1#^13|1Pd 1,13]]:** “Portanto, cingidos os rins da vossa mente, sendo sóbrios, esperai inteiramente naquela graça (da vida eterna), que vos será oferecida na manifestação de Jesus Cristo.”
+- **Fecho — [[1 Pedro 1#^25|1Pd 1,25]]:** “mas a palavra do Senhor permanece eternamente (Is 40, 6-8). Ora esta palavra é a que vos foi anunciada.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Pedro 1#^20|1Pd 1,20]]: “designado (por Deus para nosso Salvador) antes da criação do mundo, e manifestado nos últimos tempos por amor de vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Pedro 1#^5|1Pd 1,5]]: “a quem o poder de Deus guarda pela fé para a salvação, que está preparada para se manifestar no último tempo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[1 Pedro 1#^3|1Pd 1,3]]: “Bendito seja Deus, o Pai de Nosso Senhor Jesus Cristo, que, segundo a sua grande misericórdia, nos regenerou para uma…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[1 Pedro 1#^20|1Pd 1,20]]: “designado (por Deus para nosso Salvador) antes da criação do mundo, e manifestado nos últimos tempos por amor de vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[1 Pedro 1#^2|1Pd 1,2]]: “a esses que foram eleitos segundo a presciência de Deus Pai, e santificados pelo Espírito (Santo), para prestarem obediência…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Pedro 1#^1|1Pd 1,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[1 Pedro 1#^12|1Pd 1,12]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[1 Pedro 1#^1|1Pd 1,1]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Pedro — carta apostólica.
+
+A esperança pascal sustenta comunidades chamadas a viver com santidade e firmeza diante do sofrimento.
+
+**Chave de leitura:** Não usar as exortações à perseverança para justificar abuso ou impedir proteção às vítimas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Pedro|Estudo de 1 Pedro]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Pedro 1#^1|1Pd 1,1]] e [[1 Pedro 1#^25|1Pd 1,25]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Pedro 1#^20|1Pd 1,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não usar as exortações à perseverança para justificar abuso ou impedir proteção às vítimas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

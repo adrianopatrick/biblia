@@ -56,15 +56,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Neemias 8#^1|Ne 8,1]]:** “Desta forma, pois, quando chegou o sétimo mês, os filhos de Israel estavam nas suas cidades. Congregou-se, então, todo o povo como um só homem na praça que está diante da porta das Aguas, e…”
+- **Centro — [[Neemias 8#^10|Ne 8,10]]:** “(Neemias) disse-lhes: Ide, comei carnes gordas, bebei vinho misturado com mel, e mandai quinhões aos que não têm nada preparado para si, porque este é um dia santo do Senhor; não estejais…”
+- **Fecho — [[Neemias 8#^18|Ne 8,18]]:** “(Esdras) leu o livro da lei de Deus todos os dias, desde o primeiro até o último; celebraram esta solenidade durante sete dias, e no oitavo dia houve uma reunião solene, segundo o rito.”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Neemias 8#^1|Ne 8,1]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Neemias 8#^7|Ne 8,7]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Neemias 8#^15|Ne 8,15]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/16 - Neemias/Neemias 7|Neemias 7]] — unidade anterior.
+- [[01 - Antigo Testamento/16 - Neemias/Neemias 9|Neemias 9]] — unidade posterior.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Neemias — memórias e narrativa comunitária.
+
+A reconstrução das muralhas e as reformas de Neemias tratam da restauração de Jerusalém e da vida comum.
+
+**Chave de leitura:** Ler reconstrução material, justiça social e escuta da Lei em conjunto.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Neemias|Estudo de Neemias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Neemias 8#^1|Ne 8,1]] e [[Neemias 8#^18|Ne 8,18]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler reconstrução material, justiça social e escuta da Lei em conjunto. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

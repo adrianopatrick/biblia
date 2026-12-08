@@ -180,15 +180,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Promessa, acolhida e louvor.** As anunciações e os cânticos situam a vinda de Jesus na esperança de Israel. A resposta de Maria deve ser lida junto da iniciativa divina e do serviço que sua visita torna concreto.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lucas 1#^1|Lc 1,1]]:** “Visto que muitos já empreenderam pôr em ordem a narração das coisas que entre nós se cumpriram,”
+- **Centro — [[Lucas 1#^41|Lc 1,41]]:** “Aconteceu que, apenas Isabel ouviu a saudação de Maria, o menino saltou no seu ventre, e Isabel ficou cheia do Espírito Santo;”
+- **Fecho — [[Lucas 1#^80|Lc 1,80]]:** “Ora o menino crescia e se fortificava no espírito. E habitou nos desertos até ao dia da sua manifestação a Israel.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Lucas 1#^5|Lc 1,5]]: “Houve no tempo de Herodes, rei da Judeia, um sacerdote chamado Zacarias, da turma de Abias, e sua mulher era da descendência…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Lucas 1#^72|Lc 1,72]]: “para exercer a sua misericórdia a favor de nossos pais, e lembrar-se da sua santa aliança,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Lucas 1#^11|Lc 1,11]]: “Apareceu-lhe um anjo do Senhor, posto de pé ao lado direito do altar do incenso.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Lucas 1#^10|Lc 1,10]]: “Toda a multidão do povo estava fazendo oração da parte de fora, à hora do incenso.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Lucas 1#^75|Lc 1,75]]: “(andando) diante dele com santidade e justiça, durante todos os dias da nossa vida.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Lucas 1#^31|Lc 1,31]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Lucas 1#^15|Lc 1,15]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Lucas 1#^55|Lc 1,55]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Lucas 1#^32|Lc 1,32]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Lucas 1#^5|Lc 1,5]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Lucas 1#^27|Lc 1,27]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Lucas 1#^17|Lc 1,17]]); [[03 - Personagens Bíblicos/Maria, mãe de Jesus|Maria, mãe de Jesus]] ([[Lucas 1#^38|Lc 1,38]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[Lucas 1#^26|Lc 1,26]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[Lucas 1#^26|Lc 1,26]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[1 Samuel 2#^1|1Sm 2,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 18#^14|Gn 18,14]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Mateus 1#^21|Mt 1,21]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lucas — evangelho.
+
+A missão de Jesus destaca misericórdia, oração, ação do Espírito e o caminho para Jerusalém.
+
+**Chave de leitura:** Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Lucas|Estudo de Lucas]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lucas 1#^1|Lc 1,1]] e [[Lucas 1#^80|Lc 1,80]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Promessa, acolhida e louvor”, e quais exigem maior aprofundamento?
+- [ ] Em [[Lucas 1#^5|Lc 1,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os destinatários das parábolas e a relação literária com Atos dos Apóstolos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

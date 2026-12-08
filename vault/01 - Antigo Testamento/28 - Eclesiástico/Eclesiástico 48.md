@@ -76,15 +76,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Eclesiástico 48#^1|Eclo 48,1]]:** “Surgiu depois o profeta Elias, como um fogo. As suas palavras ardiam como um facho.”
+- **Centro — [[Eclesiástico 48#^15|Eclo 48,15]]:** “Em sua vida fez prodígios, e na morte operou maravilhas.”
+- **Fecho — [[Eclesiástico 48#^28|Eclo 48,28]]:** “mostrou o que devia acontecer, e as coisas ocultas antes que sucedessem.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Eclesiástico 48#^16|Eclo 48,16]]: “Com todas estas maravilhas o povo não fez penitência, não se afastou dos seus pecados, até que foi expulso da sua terra, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Eclesiástico 48#^2|Eclo 48,2]]: “Fez vir sobre eles a fome. Os que o irritavam pela sua inveja foram reduzidos a um pequeno número, porque não podiam…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Eclesiástico 48#^10|Eclo 48,10]]); [[03 - Personagens Bíblicos/Elias|Elias]] ([[Eclesiástico 48#^1|Eclo 48,1]]); [[03 - Personagens Bíblicos/Eliseu|Eliseu]] ([[Eclesiástico 48#^13|Eclo 48,13]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Eclesiástico 48#^23|Eclo 48,23]]); [[04 - Lugares Bíblicos/Sinai|Sinai]] ([[Eclesiástico 48#^7|Eclo 48,7]]); [[04 - Lugares Bíblicos/Horeb|Horeb]] ([[Eclesiástico 48#^7|Eclo 48,7]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Eclesiástico 48#^20|Eclo 48,20]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Eclesiástico — instrução sapiencial.
+
+Conselhos de vida, louvor da sabedoria e memória dos antepassados unem sabedoria e tradição de Israel.
+
+**Chave de leitura:** Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções.
+
+**Lugar no percurso:** [[08 - História da Salvação/Sabedoria e oração|Sabedoria e oração]]. Visão do livro: [[08 - História da Salvação/Estudo de Eclesiástico|Estudo de Eclesiástico]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Eclesiástico 48#^1|Eclo 48,1]] e [[Eclesiástico 48#^28|Eclo 48,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Eclesiástico 48#^16|Eclo 48,16]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Reconhecer as unidades de instrução e seus contextos sociais; conferir a numeração antes de comparar traduções. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

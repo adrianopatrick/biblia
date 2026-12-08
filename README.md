@@ -12,7 +12,7 @@ Vault em português com **73 livros (46 AT + 27 NT), 1.334 capítulos e 35.816 v
 
 Referência: `[[João 19#^17|João 19,17]]`. Transclusão: `![[João 19#^17]]`. Os IDs de bloco correspondem à numeração original. Graph View e backlinks mostram as conexões. Cada capítulo tem navegação anterior/posterior, inclusive entre livros; os extremos da Bíblia têm apenas a direção disponível.
 
-Ative o recurso nativo **Templates**, se necessário, e selecione `99 - Templates`. A configuração inicial acompanha o Vault e não é sobrescrita. Use **Templates: inserir template** numa nota nova. As áreas temáticas possuem índices e modelos; comentários, relações teológicas e estudos são preenchidos pelo leitor a partir de fontes verificadas. Não há citações patrísticas, texto integral do Catecismo ou comentários exegéticos gerados.
+Ative o recurso nativo **Templates**, se necessário, e selecione `99 - Templates`. A configuração inicial acompanha o Vault e não é sobrescrita. Use **Templates: inserir template** numa nota nova. As áreas temáticas possuem índices, modelos e subsídios editoriais de estudo. As anotações originais do leitor são preservadas. O material distingue concordância lexical, comentário editorial, referência de método e comentário patrístico específico; não há transcrição integral do Catecismo nem citações patrísticas inventadas.
 
 ## Fonte, licença e auditoria prévia
 
@@ -127,3 +127,57 @@ A lista começa ausente: todos os links entregues resolvem. Exemplos dentro de c
 ## Licenciamento do projeto
 
 Os arquivos originais preservam a licença upstream em `sources/LICENSE`. O código novo deste projeto é distribuído sob MIT, conforme `LICENSE`. Anotações pessoais criadas pelo leitor não recebem licença automaticamente por esses avisos.
+
+
+## Estudos dos capítulos e catálogo temático
+
+A ampliação solicitada a partir do modelo pessoal de Gênesis 1 acrescenta **estudo inicial aos outros 1.333 capítulos**, sem alterar o texto bíblico, as propriedades YAML ou o progresso. Há **192 notas de apoio**, incluindo **30 temas**, **60 notas de pessoas/lugares**, orientações para os **73 livros**, etapas da história da salvação, mapa de conexões, fichas do Catecismo e referências patrísticas. Dignidade da pessoa humana e Responsabilidade pela criação foram classificadas em Doutrina e Sacramentos; Jesus Cristo e Espírito Santo são identificados como pessoas divinas, não personagens humanos.
+
+O modelo pessoal em Gênesis 1 foi mantido. Uma nota separada, `08 - História da Salvação/Conferência das referências de Gênesis 1.md`, registra duas correspondências nesta fonte: Sl 103,30 para a renovação da terra pelo Espírito e Sb 11,25 para o amor de Deus a tudo o que existe. A única restauração no texto bíblico de Gênesis 1 foi a grafia original “movia-Se”, autorizada pelo leitor.
+
+### Alcance editorial
+
+- Todos os demais capítulos recebem material nas cinco seções existentes. Os trechos de abertura, centro e fecho são **amostras textuais**, não uma divisão exegética demonstrada.
+- **95 capítulos** possuem um eixo e comentário editorial específico selecionado. Nos demais, a orientação articula contexto do livro, ocorrências do capítulo, conexões temáticas e questões de leitura. Essa camada inicial **não equivale a uma análise aprofundada individual de todos os versículos**.
+- A concordância indica o primeiro versículo por capítulo para cada nome ou vocabulário catalogado. Nomes ambíguos, como José e Maria, têm restrições para reduzir identificações indevidas. O catálogo não pretende identificar todas as pessoas da Bíblia.
+- Relação temática não significa citação direta, profecia ou cumprimento. Água não implica automaticamente Batismo; pão não implica automaticamente Eucaristia. As ligações tipológicas pertinentes são selecionadas explicitamente.
+- A seção patrística distingue referências específicas, como os tratados de Agostinho sobre João, de critérios gerais de leitura. Quando não há comentário específico conferido, isso é informado. O script não inventa uma homilia para preencher a seção.
+- As fichas do Catecismo fornecem intervalos e links oficiais. Elas não afirmam que todo parágrafo do intervalo comenta todo versículo relacionado.
+- Os localizadores das exposições dos Salmos explicitam a diferença de numeração entre o catálogo inglês e o JSON. Não renumeram o texto bíblico e não representam colação integral das obras patrísticas.
+
+Os dados editoriais estão em `scripts/data/books.tsv`, `topics.tsv`, `entities.tsv` e `chapters.tsv`. São tabelas delimitadas por `|` (apesar da extensão histórica `.tsv`); o leitor de temas preserva as alternativas `|` dentro das expressões regulares. As passagens são identificadas por `ID_DO_LIVRO:capítulo:versículo` e conferidas contra o JSON antes da gravação. O registro auxiliar de consultas fica em `sources/study-references.json`; consultas bloqueadas não são apresentadas como fontes lidas. Não foram importados textos de outra Bíblia.
+
+### Manter os estudos sem perder alterações
+
+```sh
+python3 scripts/studies.py plan
+python3 scripts/studies.py generate
+python3 scripts/studies.py validate
+```
+
+Faça backup externo antes de aplicar os estudos a um Vault real. `plan` é somente leitura. `generate` é uma **inserção única e aditiva**, executada separadamente da geração bíblica: insere subsídios antes do conteúdo existente das seções, preenche páginas vazias, acrescenta catálogos aos índices e classifica as duas páginas indicadas acima caso ainda estejam na pasta de anotações. Não remove conteúdo pessoal.
+
+O marcador `ESTUDO-INICIAL:v1` indica que a inserção já ocorreu; ele não cria uma região atualizada automaticamente. Notas e estudos já preenchidos são preservados integralmente em execuções seguintes, inclusive se o leitor os editar. Não remover o marcador para forçar atualizações. Alterar os catálogos não reescreve estudos existentes: revisões editoriais posteriores exigem migração aditiva, revisão e backup.
+
+O script verifica todos os blocos bíblicos antes de escrever e interrompe diante de divergências, marcadores inválidos ou conflitos de classificação. Não há opção de força. Cada escrita é atômica, mas o conjunto de arquivos não é uma transação global; feche edições concorrentes durante a aplicação.
+
+Os testes dos estudos usam apenas cópias temporárias e verificam cobertura, links, classificação, preservação de texto bíblico, YAML, anotações, progresso, alterações posteriores do usuário e idempotência. A regeneração bíblica continua preservando os estudos acrescentados.
+
+
+## Aprofundamento de Gênesis, capítulos 3–50
+
+Gênesis 1 foi preservado como modelo pessoal; Gênesis 2 foi mantido sem alteração por orientação expressa do leitor. Os **48 capítulos seguintes** possuem agora redação própria de aprofundamento, além dos subsídios iniciais existentes. Cada um contém pelo menos quatro unidades de análise de passagens, referências cruzadas explicadas, contexto, distinção das leituras patrísticas e cinco questões específicas. O material novo possui de 530 a 775 palavras por capítulo, além do texto bíblico e dos estudos anteriores; a extensão não é usada como prova automática de equivalência de qualidade.
+
+As referências patrísticas distinguem três situações: comentário específico verificado, referência ao conjunto de uma narrativa e ausência de exposição específica localizada. Nenhum comentário foi inventado para ocultar a terceira situação. Interpretação tipológica, hipótese histórica, leitura editorial e doutrina não são apresentados como se fossem a mesma coisa. As remissões bíblicas usam a numeração desta fonte; diferenças foram explicitadas, por exemplo, nos finais de Gn 5, 32, 37 e 50.
+
+O conteúdo autoral está em `scripts/data/genesis-deep/03.md` a `50.md`. A auditoria bibliográfica e os hashes dessas redações estão em `sources/genesis-study-audit.json`; isso não altera o manifesto nem a fonte do texto bíblico. As fichas patrísticas de apoio ficam em `07 - Patrística`.
+
+```sh
+python3 scripts/deepen.py plan
+python3 scripts/deepen.py apply
+python3 scripts/deepen.py validate
+```
+
+O comando `plan` apenas planeja. `apply` acrescenta material **ao final de cada seção**, conservando literalmente o conteúdo anterior, os campos YAML e as caixas. Antes de aplicar a um Vault real, faça backup externo. O comando confere os blocos bíblicos do livro e interrompe se houver divergências. Os capítulos 1 e 2 não são escritos. O marcador `APROFUNDAMENTO:GENESIS:v1` identifica inserção única; ele não cria uma região sobrescrita em atualizações. Material já inserido, inclusive alterações posteriores do leitor, não é substituído automaticamente.
+
+Este módulo cobre somente Gênesis, por orientação expressa do leitor. Os demais livros permanecem com o estudo inicial descrito acima, sem ampliação nesta etapa. O leitor avançará no aprofundamento deles conforme sua leitura; não há continuação automática para Êxodo ou outro livro. Eles não são considerados aprofundados apenas porque possuem as cinco seções preenchidas.

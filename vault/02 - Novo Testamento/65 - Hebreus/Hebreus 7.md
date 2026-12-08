@@ -76,15 +76,77 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Hebreus 7#^1|Hb 7,1]]:** “Este Melquisedeque, rei de Salém, sacerdote de Deus Altíssimo, saiu ao encontro de Abraão, quando ele voltava de destroçar os (quatro) reis, e o abençoou;”
+- **Centro — [[Hebreus 7#^15|Hb 7,15]]:** “E isto ainda é mais manifesto, se se levanta outro sacerdote à semelhança de Melquisedeque,”
+- **Fecho — [[Hebreus 7#^28|Hb 7,28]]:** “Porquanto a lei constituiu sumos sacerdotes a homens sujeitos à fraqueza, mas a palavra do juramento, que é posterior à lei, constitui (pontífice) o Filho (de Deus, que é) perfeito…”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Hebreus 7#^22|Hb 7,22]]: “Jesus tornou-se por isso mesmo o fiador de uma aliança melhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Hebreus 7#^13|Hb 7,13]]: “Ora (Cristo), aquele de quem isto se diz, pertence a outra tribo, da qual ninguém serviu ao altar,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Hebreus 7#^2|Hb 7,2]]: “a ele deu Abraão o dízimo de todos os despojos; (o seu nome) primeiramente se interpreta rei de justiça, e depois rei de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Hebreus 7#^16|Hb 7,16]]: “o qual não foi feito (sacerdote) segundo a lei de um mandamento carnal, mas segundo o poder de uma vida imperecível.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Hebreus 7#^13|Hb 7,13]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Hebreus 7#^14|Hb 7,14]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Hebreus 7#^1|Hb 7,1]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Hebreus 7#^11|Hb 7,11]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Hebreus — homilia e exortação.
+
+O sacerdócio e a entrega de Cristo fundamentam a nova aliança e o apelo à perseverança.
+
+**Chave de leitura:** Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Hebreus|Estudo de Hebreus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Hebreus 7#^1|Hb 7,1]] e [[Hebreus 7#^28|Hb 7,28]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Hebreus 7#^22|Hb 7,22]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Examinar como o texto relê Escritura, santuário e sacrifício, evitando depreciar o povo judeu. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

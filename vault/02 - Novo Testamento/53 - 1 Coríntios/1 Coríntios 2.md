@@ -52,15 +52,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Coríntios 2#^1|1Cor 2,1]]:** “Eu, pois, quando fui ter convosco, Irmãos, anunciar-vos o testemunho de Deus, não fui com sublimidade de estilo ou de sabedoria.”
+- **Centro — [[1 Coríntios 2#^9|1Cor 2,9]]:** “Mas, como está escrito: Nem o olho viu, nem o ouvido ouviu, nem entrou no coração do homem (Is 64, 4), o que Deus preparou para aqueles que o amam;”
+- **Fecho — [[1 Coríntios 2#^16|1Cor 2,16]]:** “De fato, quem conheceu o pensamento do Senhor, para que o possa instruir (Is 40, 13)? Nós, porém, temos o pensamento de Cristo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Coríntios 2#^5|1Cor 2,5]]: “para que a vossa fé se não baseie sobre a sabedoria dos homens, mas sobre o poder de Deus.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[1 Coríntios 2#^1|1Cor 2,1]]: “Eu, pois, quando fui ter convosco, Irmãos, anunciar-vos o testemunho de Deus, não fui com sublimidade de estilo ou de…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Coríntios 2#^2|1Cor 2,2]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[1 Coríntios 2#^11|1Cor 2,11]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Provérbios 1#^7|Pr 1,7]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+- [[Jó 28#^28|Jó 28,28]] — Aproximação temática: Sabedoria. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Coríntios — carta apostólica.
+
+Conflitos comunitários levam Paulo a tratar de unidade, moral, culto, carismas e ressurreição.
+
+**Chave de leitura:** Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Coríntios|Estudo de 1 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Coríntios 2#^1|1Cor 2,1]] e [[1 Coríntios 2#^16|1Cor 2,16]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Coríntios 2#^5|1Cor 2,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Fé|Fé]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

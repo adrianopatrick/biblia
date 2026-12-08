@@ -104,15 +104,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 32#^1|Nm 32,1]]:** “Os filhos de Ruben e de Gad tinham muitos rebanhos e uma imensa riqueza em gados. Tendo visto que as terras de Jazer e de Galaad eram próprias para sustentar animais,”
+- **Centro — [[Números 32#^22|Nm 32,22]]:** “e todo o pais lhe fique submetido; então sereis irrepreensíveis diante do Senhor e diante de Israel, e possuireis as terras que desejais, diante do Senhor.”
+- **Fecho — [[Números 32#^42|Nm 32,42]]:** “Foi também Nobe, e tomou Canath com as suas aldeias e chamou-a Nobe, do seu nome.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Números 32#^1|Nm 32,1]]: “Os filhos de Ruben e de Gad tinham muitos rebanhos e uma imensa riqueza em gados. Tendo visto que as terras de Jazer e de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Números 32#^5|Nm 32,5]]: “pedimos-te, se achamos graça diante de ti, que dês a teus servos a sua posse, e não nos faças passar o Jordão.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 32#^2|Nm 32,2]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Números 32#^11|Nm 32,11]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Números 32#^11|Nm 32,11]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Números 32#^11|Nm 32,11]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 32#^12|Nm 32,12]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Números 32#^11|Nm 32,11]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Números 32#^5|Nm 32,5]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 32#^1|Nm 32,1]] e [[Números 32#^42|Nm 32,42]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Números 32#^1|Nm 32,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

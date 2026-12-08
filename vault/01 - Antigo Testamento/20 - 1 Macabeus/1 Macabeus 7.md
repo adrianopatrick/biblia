@@ -120,15 +120,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 7#^1|1Mc 7,1]]:** “No ano cento e cinqüenta e um, Demétrio, filho de Seleuco, saiu da cidade de Roma e foi com um pequeno número de homens para uma cidade marítima, onde começou a reinar.”
+- **Centro — [[1 Macabeus 7#^26|1Mc 7,26]]:** “Então o rei mandou Nicanor, um dos seus mais ilustres generais, inimigo declarado de Israel, e deu-lhe ordem de acabar com este povo.”
+- **Fecho — [[1 Macabeus 7#^50|1Mc 7,50]]:** “Depois disto, o país de Judá esteve em descanso durante um pequeno número de dias.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[1 Macabeus 7#^17|1Mc 7,17]]: “Entregaram (aos animais) a carne dos teus santos derramaram o seu sangue ao redor de Jerusalém, sem haver quem os sepultasse.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Macabeus 7#^33|1Mc 7,33]]: “Depois disto, Nicanor subiu ao monte Sião. Saíram do templo alguns dos sacerdotes com anciães do povo, para o saudarem em…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Macabeus 7#^37|1Mc 7,37]]: “Tu, Senhor, escolheste esta casa a fim de que nela fosse invocado o teu nome, como casa de oração e de súplica para o teu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Macabeus 7#^18|1Mc 7,18]]: “Então todo o povo foi tomado de grande temor e espanto, pois diziam: Não há entre eles verdade nem justiça, porque violaram…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[1 Macabeus 7#^14|1Mc 7,14]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 7#^17|1Mc 7,17]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Macabeus 7#^33|1Mc 7,33]]); [[04 - Lugares Bíblicos/Roma|Roma]] ([[1 Macabeus 7#^1|1Mc 7,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 7#^1|1Mc 7,1]] e [[1 Macabeus 7#^50|1Mc 7,50]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 7#^17|1Mc 7,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Aarão|Aarão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

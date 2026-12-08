@@ -168,15 +168,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 11#^1|1Mc 11,1]]:** “Depois disto, o rei do Egipto ajuntou um exército inumerável, como a areia que está sobre a praia do mar, e um grande número de naus, procurando apoderar-se do reino de Alexandre por…”
+- **Centro — [[1 Macabeus 11#^38|1Mc 11,38]]:** “O rei Demétrio, vendo que a terra estava sossegada diante dele e que nada lhe resistia, licenciou todo o seu exército, mandando cada um para sua casa, excepto as tropas estrangeiras, que…”
+- **Fecho — [[1 Macabeus 11#^74|1Mc 11,74]]:** “Morreram naquele dia três mil homens do exército estrangeiro. Jónatas voltou para Jerusalém.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[1 Macabeus 11#^9|1Mc 11,9]]: “Enviou embaixadores a Demétrio, que lhe dissessem: Anda, façamos aliança um com outro, e eu te darei minha filha que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[1 Macabeus 11#^28|1Mc 11,28]]: “Jónatas suplicou ao rei que concedesse Imunidade de tributos à Judeia e às três toparquias da gamaria, prometendo-lhe…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[1 Macabeus 11#^49|1Mc 11,49]]: “Quando os da cidade viram que os Judeus se tinham apoderado dela, fazendo o que queriam, perderam a coragem e com…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Macabeus 11#^1|1Mc 11,1]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 11#^7|1Mc 11,7]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[1 Macabeus 11#^63|1Mc 11,63]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Macabeus 11#^37|1Mc 11,37]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[1 Macabeus 11#^13|1Mc 11,13]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[1 Macabeus 11#^62|1Mc 11,62]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 11#^1|1Mc 11,1]] e [[1 Macabeus 11#^74|1Mc 11,74]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 11#^9|1Mc 11,9]], o vocabulário ligado a [[06 - Profecias e Tipologias/Aliança|Aliança]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Egito|Egito]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

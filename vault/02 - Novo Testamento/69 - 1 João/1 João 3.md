@@ -68,15 +68,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 João 3#^1|1Jo 3,1]]:** “Considerai que amor nos mostrou o Pai (em querer) que sejamos chamados filhos de Deus! E nós o somos. O mundo não nos conhece, porque não o conhece a ele.”
+- **Centro — [[1 João 3#^13|1Jo 3,13]]:** “Não vos admireis, irmãos, de que o mundo vos tenha ódio.”
+- **Fecho — [[1 João 3#^24|1Jo 3,24]]:** “O que observa os seus mandamentos, está em Deus, e Deus nele; pelo Espírito que nos deu, sabemos que ele permanece em nós.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 João 3#^7|1Jo 3,7]]: “Filhinhos, ninguém vos seduza. Aquele que pratica a justiça, é justo, como também ele é justo.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[1 João 3#^1|1Jo 3,1]]: “Considerai que amor nos mostrou o Pai (em querer) que sejamos chamados filhos de Deus! E nós o somos. O mundo não nos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[1 João 3#^9|1Jo 3,9]]: “Todo o que nasceu de Deus, não comete o pecado, porque a semente de Deus (que é a graça santificante) permanece nele: não…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Esperança e consumação|Esperança e consumação]] — [[1 João 3#^15|1Jo 3,15]]: “Todo o que tem ódio a seu irmão é um homicida, e vós sabeis que a vida eterna não tem morada em nenhum homicida.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[1 João 3#^22|1Jo 3,22]]: “tudo o que lhe pedirmos, receberemos dele, porque guardamos os seus mandamentos e fazemos o que é agradável a seus olhos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 João 3#^23|1Jo 3,23]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 João — exortação apostólica.
+
+A comunhão com Deus é examinada pela confissão de Cristo, pelo amor fraterno e pela vida na verdade.
+
+**Chave de leitura:** Observar os contrastes retóricos e sua função de discernimento comunitário.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 João|Estudo de 1 João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 João 3#^1|1Jo 3,1]] e [[1 João 3#^24|1Jo 3,24]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 João 3#^7|1Jo 3,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Justiça|Justiça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Observar os contrastes retóricos e sua função de discernimento comunitário. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -112,15 +112,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 22#^1|Mt 22,1]]:** “Jesus, tomando a palavra, tornou-lhes a falar em parábolas, dizendo:”
+- **Centro — [[Mateus 22#^24|Mt 22,24]]:** “dizendo: "Mestre, Moisés disse: Se morrer algum homem sem ter filhos, seu irmão case-se com sua mulher, e dê descendência a seu irmão (Dt 25, 5-6).”
+- **Fecho — [[Mateus 22#^46|Mt 22,46]]:** “Ninguém podia responder-lhe uma só palavra. E daquele dia em diante não houve mais quem ousasse interrogá-lo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Mateus 22#^24|Mt 22,24]]: “dizendo: "Mestre, Moisés disse: Se morrer algum homem sem ter filhos, seu irmão case-se com sua mulher, e dê descendência a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Mateus 22#^4|Mt 22,4]]: “Enviou de novo outros servos, dizendo: Dizei aos convidados: Eis que preparei o meu banquete, os meus touros e animais…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Mateus 22#^37|Mt 22,37]]: “Jesus disse-lhe: "Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, de todo o teu espírito (Dt 6, 4-5).”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[Mateus 22#^23|Mt 22,23]]: “Naquele dia foram ter com ele os saduceus, que negam a ressurreição, e interrogaram-no,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 22#^16|Mt 22,16]]: “Enviaram-lhe seus discípulos juntamente com os herodianos, os quais disseram: "Mestre, nós sabemos que és verdadeiro, e que…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 22#^1|Mt 22,1]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Mateus 22#^24|Mt 22,24]]); [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Mateus 22#^32|Mt 22,32]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Mateus 22#^32|Mt 22,32]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Mateus 22#^32|Mt 22,32]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Mateus 22#^42|Mt 22,42]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 6#^5|Dt 6,5]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+- [[Levítico 19#^18|Lv 19,18]] — Aproximação temática: Caridade. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 22#^1|Mt 22,1]] e [[Mateus 22#^46|Mt 22,46]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 22#^24|Mt 22,24]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -84,15 +84,133 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 32#^1|Gn 32,1]]:** “Jacob prosseguiu o caminho que levava, e saíram-lhe ao encontro uns anjos de Deus.”
+- **Centro — [[Gênesis 32#^17|Gn 32,17]]:** “Ordenou ao primeiro, dizendo: Se te encontrares com meu irmão Esaú, e ele te perguntar: De quem és? ou, para onde vais? ou, de quem são estes animais que conduzes?”
+- **Fecho — [[Gênesis 32#^32|Gn 32,32]]:** “Por esta razão os filhos de Israel até ao dia de hoje não comem o nervo da articulação da coxa, porque o anjo tinha tocado Jacob nesse nervo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[Gênesis 32#^17|Gn 32,17]]: “Ordenou ao primeiro, dizendo: Se te encontrares com meu irmão Esaú, e ele te perguntar: De quem és? ou, para onde vais? ou,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Gênesis 32#^5|Gn 32,5]]: “Tenho bois, jumentos, ovelhas, servos e servas, e mando agora uma embaixada ao meu senhor, para achar graça diante dele.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Abraão|Abraão]] ([[Gênesis 32#^9|Gn 32,9]]); [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Gênesis 32#^9|Gn 32,9]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 32#^1|Gn 32,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Gênesis 32#^10|Gn 32,10]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 32,1–8 — A promessa não elimina o medo
+
+A aproximação do território de Esaú põe Jacó diante de uma relação que deixara em conflito. A notícia dos quatrocentos homens provoca divisão dos grupos e planejamento defensivo. O medo não pode ser julgado sem a memória de Gn 27; o personagem teme consequências de sua própria história.
+
+### Gn 32,9–21 — A oração e a preparação
+
+Jacó reconhece os benefícios recebidos, pede livramento e recorda a promessa. Em seguida, organiza presentes e mensagens. A ação prática não substitui a oração nem é necessariamente sua negação: o texto apresenta ambas enquanto ele procura uma aproximação possível com o irmão.
+
+### Gn 32,22–29 — A luta que deixa uma marca
+
+A travessia culmina na solidão e numa luta de identidade deliberadamente enigmática. O nome novo e a bênção vêm junto da ferida. O encontro não é um procedimento para vencer Deus pela força; sua linguagem narrativa exige distinguir o adversário descrito, o reconhecimento posterior de Jacó e as releituras proféticas.
+
+### Gn 32,30–32 — Bênção e fragilidade permanecem juntas
+
+Jacó nomeia o lugar e segue mancando. A transformação não é representada por invulnerabilidade. Ele continua a caminho do encontro com Esaú, de modo que a experiência noturna não dispensa a tarefa de enfrentar a relação ferida. O hábito alimentar mencionado fecha a cena como memória de um povo.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Oseias 12#^4|Os 12,4]] — A luta de Jacó é retomada em uma advertência profética; conferir a sequência do capítulo nesta numeração.
+- [[Gênesis 28#^15|Gn 28,15]] — A presença prometida acompanha o retorno, mas não elimina todas as crises.
+- [[Gênesis 33#^4|Gn 33,4]] — O desfecho do encontro não coincide com o temor de Jacó.
+- [[2 Coríntios 12#^9|2Cor 12,9]] — Aproximação temática entre graça e fragilidade, sem afirmar citação do episódio.
+- [[Lucas 18#^1|Lc 18,1]] — A perseverança na oração é um ponto de comparação espiritual, não explicação literal da luta.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Agostinho — O nome Israel
+
+*A cidade de Deus* XVI, 39 comenta o nome Israel e a luta. A interpretação é figurativa e cristológica, devendo ser reconhecida como recepção patrística. A explicação espiritual do nome não substitui automaticamente sua análise filológica.
+
+Fonte: [Agostinho, livro XVI](https://www.newadvent.org/fathers/120116.htm). Para a leitura da oração de Jacó como combate da fé, consultar [CIC 2573](https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap1_2566-2649_po.html).
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+O episódio articula travessia de rio, nome de lugar, mudança de nome e costume alimentar. Essa densidade ajuda a compreender por que não se esgota num relato de luta física. A identificação do adversário é construída pelo texto e por sua recepção; não se deve completar a narrativa com uma descrição imaginária de aparência, técnica ou duração não informadas.
+
+A numeração desta fonte termina em 32 e difere de edições em que o episódio é deslocado por um versículo. Por isso, referências copiadas precisam ser conferidas. Na sequência narrativa, a experiência diante de Deus prepara, sem substituir, o reencontro com o irmão.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 32#^1|Gn 32,1]] e [[Gênesis 32#^32|Gn 32,32]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Gênesis 32#^17|Gn 32,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Abraão|Abraão]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Relacionar o medo atual à história de Gn 27.
+- [ ] Comparar a oração com os preparativos e presentes.
+- [ ] Distinguir as informações do narrador e a interpretação que Jacó dá ao encontro.
+- [ ] Examinar como ferida, nome novo e bênção se articulam.
+- [ ] Conferir a numeração ao comparar Gênesis, Oseias e o Catecismo.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

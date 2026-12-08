@@ -66,15 +66,70 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Números 27#^1|Nm 27,1]]:** “Então aproximaram-se as filhas de Salfaad, filho Hefer, filho de Galaad, filho de Maquir, filho de Manassés, que foi filho de José; seus nomes eram Maala, Noa, Hegla, Melca e Tersa.”
+- **Centro — [[Números 27#^12|Nm 27,12]]:** “O Senhor disse também a Moisés: Sobe a este monte Abarim, e contempla de lá a terra que eu hei-de dar aos filhos de Israel.”
+- **Fecho — [[Números 27#^23|Nm 27,23]]:** “Impostas as mãos sobre a sua cabeça, declarou-lhe tudo o que o Senhor tinha mandado.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[Números 27#^20|Nm 27,20]]: “tu lhe darás os preceitos à vista de todos, e uma parte da tua glória, para que toda a congregação dos filhos de Israel o…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Números 27#^2|Nm 27,2]]); [[03 - Personagens Bíblicos/Aarão|Aarão]] ([[Números 27#^13|Nm 27,13]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Números 27#^18|Nm 27,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^2|Ex 20,2]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+- [[Deuteronômio 5#^6|Dt 5,6]] — Aproximação temática: Mandamentos. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Números — narrativa do deserto, censos e legislação.
+
+O caminho entre Sinai e a terra prometida reúne organização do povo, conflitos, intercessão e preparação de uma nova geração.
+
+**Chave de leitura:** Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor.
+
+**Lugar no percurso:** [[08 - História da Salvação/Êxodo e aliança|Êxodo e aliança]]. Visão do livro: [[08 - História da Salvação/Estudo de Números|Estudo de Números]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Números 27#^1|Nm 27,1]] e [[Números 27#^23|Nm 27,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Números 27#^20|Nm 27,20]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir os recenseamentos, os itinerários e os episódios de resistência; observar a função de Moisés como intercessor. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

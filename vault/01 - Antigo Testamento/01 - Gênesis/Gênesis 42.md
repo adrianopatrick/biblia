@@ -96,15 +96,127 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Gênesis 42#^1|Gn 42,1]]:** “Jacob, tendo ouvido dizer que no Egito se vendia de comer, disse a seus filhos: Por que estais a olhar uns para os outros?”
+- **Centro — [[Gênesis 42#^20|Gn 42,20]]:** “Trazei-me vosso irmão mais novo, para que eu possa verificar ás vossas palavras, e não sejais condenados à morte. Eles fizeram como (José) lhes tinha dito;”
+- **Fecho — [[Gênesis 42#^38|Gn 42,38]]:** “Ele, porém, disse: Meu filho não irá convosco: seu irmão morreu, e ele ficou só; se lhe acontecer alguma desgraça na terra para onde ides, fareis descer os meus cabelos brancos com (essa)…”
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Gênesis 42#^1|Gn 42,1]]); [[03 - Personagens Bíblicos/José do Egito|José do Egito]] ([[Gênesis 42#^3|Gn 42,3]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Gênesis 42#^1|Gn 42,1]]).
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### Gn 42,1–8 — A necessidade reúne quem estava separado
+
+A fome conduz os irmãos ao homem que haviam vendido, sem que o reconheçam. As prostrações retomam a linguagem dos sonhos. O cumprimento narrativo não encerra o problema moral: os irmãos precisam confrontar o que fizeram, e José precisa decidir como exercer o poder que agora possui.
+
+### Gn 42,9–20 — A prova e sua ambiguidade
+
+A acusação de espionagem e a exigência de trazer Benjamim produzem medo e prisão. José afirma temer a Deus, mas suas medidas ainda precisam ser examinadas pelo desenvolvimento da narrativa. O texto não transforma qualquer intimidação exercida por uma vítima em meio moralmente perfeito de reconciliação.
+
+### Gn 42,21–25 — O sofrimento que não foi ouvido
+
+Os irmãos recordam a aflição de José e a recusa de escutá-lo. O leitor percebe uma mudança: aquilo que antes foi silenciado recebe nome. José compreende e chora sem se revelar. O reencontro envolve memória, reconhecimento da culpa e vulnerabilidade, não apenas transferência de alimentos.
+
+### Gn 42,26–38 — A casa continua ferida pelo medo
+
+O dinheiro devolvido é recebido como ameaça, e Jacó teme perder Benjamim. A oferta de Rúben, que põe os próprios filhos em jogo, não constitui reparação justa. A tentativa de tranquilizar o pai por meio de outras vidas mostra como a família ainda busca respostas inadequadas para uma crise antiga.
 
 ## Referências cruzadas
 
+### Subsídios de estudo
+
+A leitura do contexto imediato é a primeira comparação disponível:
+
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 41|Gênesis 41]] — unidade anterior.
+- [[01 - Antigo Testamento/01 - Gênesis/Gênesis 43|Gênesis 43]] — unidade posterior.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [[Gênesis 37#^8|Gn 37,8]] — Os sonhos dão ao encontro um significado que os irmãos ainda não reconhecem.
+- [[Gênesis 37#^24|Gn 37,24]] — A recordação da aflição deve ser relacionada à violência real sofrida.
+- [[Gênesis 43#^9|Gn 43,9]] — Judá apresentará uma responsabilidade diferente da proposta por Rúben.
+- [[Gênesis 44#^33|Gn 44,33]] — A disposição de substituir Benjamim permitirá observar a transformação da resposta.
+- [[2 Coríntios 7#^10|2Cor 7,10]] — Aproximação sobre tristeza e conversão, sem reduzir toda angústia a arrependimento já consumado.
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+### O segundo encontro na recepção de Atos
+
+Crisóstomo comenta o reconhecimento de José no conjunto de At 7,11–13. A *Homilia XVI* fornece uma leitura do percurso, não uma aprovação isolada de cada prova imposta aos irmãos. A diferença é importante para não atribuir a um Padre uma ética dos meios que não foi verificada.
+
+Fonte: [Homilia XVI sobre Atos](https://www.newadvent.org/fathers/210116.htm). Ver [[Crisóstomo - José na Homilia XVI sobre Atos]] para a distinção entre tipologia e julgamento de cada decisão narrativa.
 
 ## Contexto histórico e exegético
 
+### Subsídios de estudo
+
+**Livro e forma literária:** Gênesis — narrativa das origens e dos patriarcas.
+
+A criação, a ruptura humana e as promessas aos patriarcas conduzem a narrativa até a presença da família de Jacó no Egito.
+
+**Chave de leitura:** Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra.
+
+**Lugar no percurso:** [[08 - História da Salvação/Origens e patriarcas|Origens e patriarcas]]. Visão do livro: [[08 - História da Salvação/Estudo de Gênesis|Estudo de Gênesis]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
+
+
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+A trama depende do reconhecimento desigual: José conhece os irmãos, mas eles não sabem quem os interroga. O tradutor reforça essa assimetria. O leitor, que sabe mais, acompanha a passagem da culpa silenciada à memória expressa.
+
+A fome cria a ocasião do encontro, mas a reconciliação exigirá mais que satisfação da necessidade material. A narrativa se estende por vários capítulos justamente para mostrar esse processo. Não se deve transformar uma sequência particular de testes em método terapêutico ou pastoral para obrigar culpados a reconhecer uma falta.
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Gênesis 42#^1|Gn 42,1]] e [[Gênesis 42#^38|Gn 42,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir as narrativas das origens das histórias patriarcais; acompanhar bênção, descendência e terra. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
+
+
+### Aprofundamento de Gênesis — redação editorial
+
+- [ ] Identificar o que cada personagem sabe e o que permanece oculto.
+- [ ] Localizar o momento em que a recusa de escutar José é finalmente reconhecida.
+- [ ] Distinguir culpa reconhecida, medo de punição e reconciliação.
+- [ ] Comparar as garantias oferecidas por Rúben e Judá.
+- [ ] Avaliar a relação entre poder, prova e responsabilidade na conduta de José.
+
+
+<!-- APROFUNDAMENTO:GENESIS:v1 -->

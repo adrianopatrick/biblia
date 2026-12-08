@@ -134,15 +134,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A vida diante da morte.** A morte de Lázaro permite que o relato una a dor real de Jesus à afirmação de que ele é ressurreição e vida. O sinal conduz tanto à fé como ao agravamento da decisão de eliminá-lo.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 11#^1|Jo 11,1]]:** “Estava enfermo um homem, chamado Lázaro, de Betânia, aldeia de Maria e de Marta, sua irmã.”
+- **Centro — [[João 11#^29|Jo 11,29]]:** “Ela, logo que ouviu isto, levantou-se rapidamente, e foi ter com ele.”
+- **Fecho — [[João 11#^57|Jo 11,57]]:** “Ora os pontífices e fariseus tinham passado ordem que quem soubesse onde ele estava, o denunciasse para o prenderem.”
+
+**Temas a examinar no contexto:**
+
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 11#^55|Jo 11,55]]: “Estava próxima a Páscoa dos Judeus, e muitos daquela terra subiram a Jerusalém antes da Páscoa para se purificarem.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 11#^25|Jo 11,25]]: “Jesus disse-lhe: "Eu sou a ressurreição e a vida; o que crê em mim, ainda que esteja morto, viverá;”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[João 11#^15|Jo 11,15]]: “e eu, por amor de vós, folgo não ter estado lá para que creiais; mas vamos ter com ele."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 11#^23|Jo 11,23]]: “Jesus disse-lhe: "Teu irmão há-de ressuscitar."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 11#^7|Jo 11,7]]: “Depois disto, disse a seus discípulos: "Voltemos para a Judeia."”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 11#^3|Jo 11,3]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 11#^18|Jo 11,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[João 5#^25|Jo 5,25]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 15#^20|1Cor 15,20]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Romanos 8#^11|Rm 8,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 49, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 11#^1|Jo 11,1]] e [[João 11#^57|Jo 11,57]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A vida diante da morte”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 11#^55|Jo 11,55]], o vocabulário ligado a [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

@@ -66,15 +66,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 16#^1|1Sm 16,1]]:** “O Senhor disse a Samuel: Até quando chorarás tu Saul, tendo-o eu rejeitado para que não reine sobre Israel? Enche de óleo o teu (vaso feito de) chifre e vem, para eu te enviar a Isai de…”
+- **Centro — [[1 Samuel 16#^12|1Sm 16,12]]:** “Mandou-o, pois, chamar e apresentou-o (a Samuel). Ele era loiro, de olhos formosos e belo aspecto. O Senhor disse: Levanta-te, unge-o, porque é esse mesmo (que eu escolhi).”
+- **Fecho — [[1 Samuel 16#^23|1Sm 16,23]]:** “Todas as vezes que o espírito maligno, enviado pelo Senhor, se apoderava de Saul, Davide tomava a harpa, tocava-a com a mão, e Saul sentia alívio, achava-se melhor, porque o espírito…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Samuel 16#^18|1Sm 16,18]]: “Respondendo um dos seus criados, disse: Eu vi um dos filhos de Isai de Belém, que sabe tocar (harpa); é dotado de grande…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Samuel 16#^5|1Sm 16,5]]: “Ele respondeu: É de paz; vim para fazer um sacrifício ao Senhor; purificai-vos e vinde comigo ao sacrifício. Ele purificou…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[1 Samuel 16#^22|1Sm 16,22]]: “Saul mandou dizer a Isaí: Fique Davide junto de mim, porque achou graça diante dos meus olhos.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 16#^1|1Sm 16,1]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 16#^1|1Sm 16,1]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[1 Samuel 16#^13|1Sm 16,13]]); [[04 - Lugares Bíblicos/Belém|Belém]] ([[1 Samuel 16#^1|1Sm 16,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 16#^1|1Sm 16,1]] e [[1 Samuel 16#^23|1Sm 16,23]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 16#^18|1Sm 16,18]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

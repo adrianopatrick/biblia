@@ -88,15 +88,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Isaías 10#^1|Is 10,1]]:** “Ai dos que decretam leis iníquas, dos que escrevem (sentenças de) injustiça,”
+- **Centro — [[Isaías 10#^18|Is 10,18]]:** “A glória do seu bosque e dos seus campos deliciosos será consumida desde a alma até ao corpo; será como um doente que morre de definhamento.”
+- **Fecho — [[Isaías 10#^34|Is 10,34]]:** “As espessuras do bosque serão derribadas pelo ferro, e o Líbano cairá com os seus altos (cedros).”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[Isaías 10#^10|Is 10,10]]: “Como a minha mão atingiu os reinos dos falsos deuses, cujos ídolos eram mais numerosos que os de Jerusalém e de Samaria,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Isaías 10#^2|Is 10,2]]: “afastando do tribunal os pobres, despojando dos seus direitos os fracos do meu povo, fazendo das viúvas a sua presa e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Isaías 10#^1|Is 10,1]]: “Ai dos que decretam leis iníquas, dos que escrevem (sentenças de) injustiça,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sabedoria|Sabedoria]] — [[Isaías 10#^13|Is 10,13]]: “Porquanto ele disse: Pelo esforço da minha mão fiz isto, com a minha sabedoria, porque sou inteligente. Mudei os limites dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Isaías 10#^20|Is 10,20]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[Isaías 10#^29|Is 10,29]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[Isaías 10#^24|Is 10,24]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Isaías 10#^10|Is 10,10]]); [[04 - Lugares Bíblicos/Samaria|Samaria]] ([[Isaías 10#^9|Is 10,9]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[Isaías 10#^12|Is 10,12]]); [[04 - Lugares Bíblicos/Damasco|Damasco]] ([[Isaías 10#^9|Is 10,9]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Isaías — oráculos e poesia profética.
+
+Denúncia, julgamento, consolação e esperança da restauração atravessam o livro de Isaías.
+
+**Chave de leitura:** Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Isaías|Estudo de Isaías]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]; [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Isaías 10#^1|Is 10,1]] e [[Isaías 10#^34|Is 10,34]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Isaías 10#^10|Is 10,10]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jacó|Jacó]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Identificar destinatário, situação e imagens de cada oráculo; distinguir o horizonte imediato das leituras messiânicas cristãs. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

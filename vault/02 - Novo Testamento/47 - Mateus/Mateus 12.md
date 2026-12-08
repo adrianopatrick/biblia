@@ -120,15 +120,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Mateus 12#^1|Mt 12,1]]:** “Naquele tempo, num dia de sábado, passava Jesus por umas searas, e seus discípulos, tendo fome, começaram a colher espigas e a comê-las.”
+- **Centro — [[Mateus 12#^26|Mt 12,26]]:** “Ora, se Satanás lança fora a Satanás, está dividido contra si mesmo; como subsistirá, pois, o seu reino?”
+- **Fecho — [[Mateus 12#^50|Mt 12,50]]:** “Porque todo aquele que fizer a vontade de meu Pai, que está nos céus, esse é meu irmão e minha irmã e minha mãe."”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Mateus 12#^7|Mt 12,7]]: “Se vós soubésseis o que quer dizer: Quero a misericórdia e não sacrifício (Os 6, 6), jamais condenaríeis inocentes.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Mateus 12#^41|Mt 12,41]]: “Os habitantes de Nínive se levantarão no dia do juízo contra esta geração, e a condenarão, porque fizeram penitência com a…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Mateus 12#^18|Mt 12,18]]: “Eis o meu servo, que eu escolhi, o meu amado, em quem a minha alma pôs as suas complacências. Farei repousar sobre ele o meu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Mateus 12#^7|Mt 12,7]]: “Se vós soubésseis o que quer dizer: Quero a misericórdia e não sacrifício (Os 6, 6), jamais condenaríeis inocentes.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Mateus 12#^1|Mt 12,1]]: “Naquele tempo, num dia de sábado, passava Jesus por umas searas, e seus discípulos, tendo fome, começaram a colher espigas e…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Mateus 12#^1|Mt 12,1]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Mateus 12#^28|Mt 12,28]]); [[03 - Personagens Bíblicos/Davi|Davi]] ([[Mateus 12#^3|Mt 12,3]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[Mateus 12#^42|Mt 12,42]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[Mateus 12#^17|Mt 12,17]]); [[03 - Personagens Bíblicos/Jonas|Jonas]] ([[Mateus 12#^39|Mt 12,39]]); [[04 - Lugares Bíblicos/Nínive|Nínive]] ([[Mateus 12#^41|Mt 12,41]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Mateus — evangelho.
+
+A vida, os discursos, os atos e a Páscoa de Jesus são apresentados com atenção ao cumprimento das Escrituras e à formação dos discípulos.
+
+**Chave de leitura:** Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de Mateus|Estudo de Mateus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Mateus 12#^1|Mt 12,1]] e [[Mateus 12#^50|Mt 12,50]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Mateus 12#^7|Mt 12,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir narrativa, parábola e discurso; conferir as citações do Antigo Testamento na numeração da fonte. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

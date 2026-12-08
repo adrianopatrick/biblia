@@ -74,15 +74,73 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Samuel 10#^1|1Sm 10,1]]:** “Samuel tomou um pequeno vaso de óleo, derramou-o sobre a cabeça de Saul, beijou-o e disse: O Senhor te ungiu príncipe sobre a sua herança, e tu livrarás o seu povo das mãos dos inimigos que…”
+- **Centro — [[1 Samuel 10#^14|1Sm 10,14]]:** “O tio de Saul disse-lhe a ele e ao seu criado: A onde fostes? Eles responderam: Procurar as jumentas; porém, não as tendo encontrado, fomos ter com Samuel.”
+- **Fecho — [[1 Samuel 10#^27|1Sm 10,27]]:** “Porém os filhos de Belial disseram: Porventura poderá este salvar-nos? E desprezaram-no, e não lhe levaram presentes; ele, porém, dissimulava, como se os não ouvisse.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Samuel 10#^14|1Sm 10,14]]: “O tio de Saul disse-lhe a ele e ao seu criado: A onde fostes? Eles responderam: Procurar as jumentas; porém, não as tendo…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Samuel 10#^8|1Sm 10,8]]: “Descerás primeiro que eu a Galgala; depois eu irei ter contigo, para oferecer um sacrifício e imolar vítimas pacíficas;…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Samuel|Samuel]] ([[1 Samuel 10#^1|1Sm 10,1]]); [[03 - Personagens Bíblicos/Saul|Saul]] ([[1 Samuel 10#^1|1Sm 10,1]]); [[04 - Lugares Bíblicos/Egito|Egito]] ([[1 Samuel 10#^18|1Sm 10,18]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[1 Samuel 10#^3|1Sm 10,3]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Samuel — narrativa de transição para a monarquia.
+
+Samuel, Saul e Davi marcam a passagem dos juízes à realeza e os conflitos entre poder, obediência e eleição.
+
+**Chave de leitura:** Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões.
+
+**Lugar no percurso:** [[08 - História da Salvação/Monarquia|Monarquia]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Samuel|Estudo de 1 Samuel]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Samuel 10#^1|1Sm 10,1]] e [[1 Samuel 10#^27|1Sm 10,27]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Samuel 10#^14|1Sm 10,14]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Samuel|Samuel]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a eleição de uma pessoa da aprovação de todas as suas decisões. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

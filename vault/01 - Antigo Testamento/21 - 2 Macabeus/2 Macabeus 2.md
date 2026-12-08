@@ -86,15 +86,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[2 Macabeus 2#^1|2Mc 2,1]]:** “Nos documentos referentes ao profeta Jeremias lê-se que ele ordenou aos que eram levados para o cativeiro de (Babilônia) que tomassem o fogo, como já foi referido, e que lhes fez…”
+- **Centro — [[2 Macabeus 2#^17|2Mc 2,17]]:** “Entretanto esperamos que Deus, que livrou o seu povo e que restituiu a todos a herança, o reino, o sacerdócio e o templo,”
+- **Fecho — [[2 Macabeus 2#^33|2Mc 2,33]]:** “Comecemos, pois aqui a nossa narração; para exórdio basta o que temos dito: seria um absurdo sermos difusos no exórdio da história e sucintos no corpo dela.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] — [[2 Macabeus 2#^2|2Mc 2,2]]: “ao dar-lhes um exemplar da lei, para que se não esquecessem dos preceitos do Senhor, nem se extraviassem, ao ver os ídolos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[2 Macabeus 2#^5|2Mc 2,5]]: “Tendo ali chegado, Jeremias achou uma caverna; meteu nela o tabernáculo, a arca e o altar dos perfumes, e tapou a entrada.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[2 Macabeus 2#^10|2Mc 2,10]]: “Assim como Moisés orou ao Senhor, e desceu fogo do céu que consumiu o holocausto, por semelhante modo também orou Salomão, e…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[2 Macabeus 2#^7|2Mc 2,7]]: “Quando Jeremias soube disto, repreendeu-os; Sabei, disse-lhes, que este lugar ficará incógnito, até que Deus reúna o seu…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[2 Macabeus 2#^2|2Mc 2,2]]: “ao dar-lhes um exemplar da lei, para que se não esquecessem dos preceitos do Senhor, nem se extraviassem, ao ver os ídolos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[2 Macabeus 2#^4|2Mc 2,4]]); [[03 - Personagens Bíblicos/Salomão|Salomão]] ([[2 Macabeus 2#^8|2Mc 2,8]]); [[03 - Personagens Bíblicos/Jeremias|Jeremias]] ([[2 Macabeus 2#^1|2Mc 2,1]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[2 Macabeus 2#^1|2Mc 2,1]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 20#^3|Ex 20,3]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 32#^4|Ex 32,4]] — Aproximação temática: Idolatria. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 2 Macabeus — narrativa da perseguição e do templo.
+
+O relato concentra-se na crise do templo, no martírio e na resistência, com reflexões sobre ressurreição e oração pelos mortos.
+
+**Chave de leitura:** Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 2 Macabeus|Estudo de 2 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Primeiro mandamento|CIC - Primeiro mandamento]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[2 Macabeus 2#^1|2Mc 2,1]] e [[2 Macabeus 2#^33|2Mc 2,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[2 Macabeus 2#^2|2Mc 2,2]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Idolatria|Idolatria]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Não ler como simples continuação de 1 Macabeus: as obras têm recortes narrativos parcialmente sobrepostos. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

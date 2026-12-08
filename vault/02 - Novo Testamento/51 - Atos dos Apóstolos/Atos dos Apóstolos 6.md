@@ -50,15 +50,78 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Atos dos Apóstolos 6#^1|At 6,1]]:** “Naqueles dias, crescendo o número dos discípulos, levantou-se uma murmuração dos Helenistas contra os hebreus, porque as suas viúvas eram desatendidas na distribuição quotidiana (dos…”
+- **Centro — [[Atos dos Apóstolos 6#^8|At 6,8]]:** “Estêvão, cheio de graça e de fortaleza, fazia grandes prodígios e milagres entre o povo.”
+- **Fecho — [[Atos dos Apóstolos 6#^15|At 6,15]]:** “E, fixando nele os olhos todos os que estavam sentados no Sinédrio, viram o seu rosto como o rosto de um anjo.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[Atos dos Apóstolos 6#^1|At 6,1]]: “Naqueles dias, crescendo o número dos discípulos, levantou-se uma murmuração dos Helenistas contra os hebreus, porque as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Atos dos Apóstolos 6#^4|At 6,4]]: “Nós, porém, ocupar-nos-emos totalmente na oração e no ministério da palavra."”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Atos dos Apóstolos 6#^5|At 6,5]]: “Agradou esta proposta a toda a assembleia e escolheram Estêvão, homem cheio de fé e do Espírito Santo, Filipe, Prócoro,…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Atos dos Apóstolos 6#^1|At 6,1]]: “Naqueles dias, crescendo o número dos discípulos, levantou-se uma murmuração dos Helenistas contra os hebreus, porque as…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Atos dos Apóstolos 6#^8|At 6,8]]: “Estêvão, cheio de graça e de fortaleza, fazia grandes prodígios e milagres entre o povo.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Atos dos Apóstolos 6#^14|At 6,14]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Atos dos Apóstolos 6#^3|At 6,3]]); [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Atos dos Apóstolos 6#^11|At 6,11]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[Atos dos Apóstolos 6#^7|At 6,7]]); [[04 - Lugares Bíblicos/Nazaré|Nazaré]] ([[Atos dos Apóstolos 6#^14|At 6,14]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[Atos dos Apóstolos 6#^5|At 6,5]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Atos dos Apóstolos — narrativa da missão apostólica.
+
+O testemunho da ressurreição e a ação do Espírito acompanham a missão de Jerusalém até Roma.
+
+**Chave de leitura:** Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Atos dos Apóstolos|Estudo de Atos dos Apóstolos]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Atos dos Apóstolos 6#^1|At 6,1]] e [[Atos dos Apóstolos 6#^15|At 6,15]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Atos dos Apóstolos 6#^1|At 6,1]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir discursos e narração, etapas da missão e debates sobre acolhida dos gentios. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

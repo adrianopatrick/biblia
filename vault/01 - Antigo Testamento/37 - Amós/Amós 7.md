@@ -54,15 +54,75 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Amós 7#^1|Am 7,1]]:** “Isto me mostrou o Senhor Deus: Apareceu uma nuvem de gafanhotos que ele formava, quando começava outra vez a crescer a forragem, depois de a primeira camada ter sido segada para o rei.”
+- **Centro — [[Amós 7#^9|Am 7,9]]:** “Os altos lugares de Isaac serão destruídos, os santuários (idolátricos) de Israel serão derrubados; levantar-me-ei com a espada contra a casa de Jeroboão.”
+- **Fecho — [[Amós 7#^17|Am 7,17]]:** “Por esta causa isto diz o Senhor: Tua mulher será desonrada na cidade, os teus filhos e as tuas filhas cairão à espada, e a tua terra será repartida a cordel (entre os vencedores); quanto a…”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Conversão|Conversão]] — [[Amós 7#^3|Am 7,3]]: “O Senhor arrependeu-se. Não há-de acontecer tal, disse o Senhor.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Amós 7#^2|Am 7,2]]: “Quando os gafanhotos tinham acabado de comer a erva da terra, disse eu: Senhor Deus, tem misericórdia! Como poderá resistir…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Isaac|Isaac]] ([[Amós 7#^9|Am 7,9]]); [[03 - Personagens Bíblicos/Jacó|Jacó]] ([[Amós 7#^2|Am 7,2]]); [[04 - Lugares Bíblicos/Betel|Betel]] ([[Amós 7#^10|Am 7,10]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Ezequiel 18#^30|Ez 18,30]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Marcos 1#^15|Mc 1,15]] — Aproximação temática: Conversão. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Amós — oráculos de denúncia e visões.
+
+A crítica à injustiça e ao culto sem retidão confronta a segurança religiosa do povo.
+
+**Chave de leitura:** Ler as denúncias sociais junto com os destinatários concretos e a exigência de justiça.
+
+**Lugar no percurso:** [[08 - História da Salvação/Profetas e esperança|Profetas e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Amós|Estudo de Amós]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Amós 7#^1|Am 7,1]] e [[Amós 7#^17|Am 7,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Amós 7#^3|Am 7,3]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Conversão|Conversão]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Isaac|Isaac]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler as denúncias sociais junto com os destinatários concretos e a exigência de justiça. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

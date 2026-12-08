@@ -120,15 +120,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A chegada da hora.** A unção, a entrada em Jerusalém e o pedido dos gregos conduzem ao anúncio da hora de Jesus. A imagem do grão que morre interpreta a fecundidade da entrega e o chamado ao seguimento.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 12#^1|Jo 12,1]]:** “Seis dias antes da Páscoa, Jesus foi a Betânia, onde se encontrava Lázaro, que Jesus tinha ressuscitado.”
+- **Centro — [[João 12#^26|Jo 12,26]]:** “Se alguém me quer servir, siga-me, e, onde eu estou, estará ali também o que me serve. Se alguém me servir, meu Pai o honrará.”
+- **Fecho — [[João 12#^50|Jo 12,50]]:** “Eu sei que o seu mandamento é a vida eterna. As coisas, pois, que digo, digo-as como meu Pai me disse.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[João 12#^5|Jo 12,5]]: “"Porque se não vendeu este bálsamo por trezentos dinheiros, para se dar aos pobres?"”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 12#^1|Jo 12,1]]: “Seis dias antes da Páscoa, Jesus foi a Betânia, onde se encontrava Lázaro, que Jesus tinha ressuscitado.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[João 12#^39|Jo 12,39]]: “Por isso não podiam crer, porque Isaías disse também (Is 6, 9-10):”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[João 12#^30|Jo 12,30]]: “Jesus respondeu; "Esta voz não veio por amor de mim, mas por amor de vós.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Ressurreição|Ressurreição]] — [[João 12#^1|Jo 12,1]]: “Seis dias antes da Páscoa, Jesus foi a Betânia, onde se encontrava Lázaro, que Jesus tinha ressuscitado.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 12#^1|Jo 12,1]]); [[03 - Personagens Bíblicos/Isaías|Isaías]] ([[João 12#^38|Jo 12,38]]); [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[João 12#^12|Jo 12,12]]); [[04 - Lugares Bíblicos/Galileia|Galileia]] ([[João 12#^21|Jo 12,21]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[João 12#^15|Jo 12,15]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Zacarias 9#^9|Zc 9,9]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Marcos 14#^3|Mc 14,3]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Filipenses 2#^8|Fl 2,8]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 51, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 12#^1|Jo 12,1]] e [[João 12#^50|Jo 12,50]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A chegada da hora”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 12#^5|Jo 12,5]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

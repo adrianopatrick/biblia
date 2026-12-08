@@ -60,15 +60,80 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Justiça, paciência e oração.** A denúncia da riqueza opressora é seguida pelo apelo à perseverança e à oração comunitária. A unção e a intercessão pelos enfermos se inserem nessa vida de cuidado e confiança.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Tiago 5#^1|Tg 5,1]]:** “Agora, vós, ó ricos! Chorai, soltai gritos por causa das misérias que virão sobre vós.”
+- **Centro — [[Tiago 5#^11|Tg 5,11]]:** “Vede que proclamamos bem-aventurados os que têm constância. Ouvistes falar da constância de Job e vistes o desígnio do Senhor, porque o Senhor é misericordioso e compassivo.”
+- **Fecho — [[Tiago 5#^20|Tg 5,20]]:** “saiba que aquele que reconduzir (à verdade) um pecador do erro do seu caminho, salvará uma alma da morte e cobrirá uma multidão de pecados.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Tiago 5#^13|Tg 5,13]]: “Está aflito algum de vós? Faça oração. Está alegre? Cante salmos.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[Tiago 5#^15|Tg 5,15]]: “a oração da fé salvará o enfermo e o Senhor o aliviará; se estiver com pecados, ser-lhe-ão perdoados.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[Tiago 5#^14|Tg 5,14]]: “Está entre vós algum enfermo? Chame os sacerdotes da Igreja, e estes façam orações sobre ele, ungindo-o com óleo em nome do…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Elias|Elias]] ([[Tiago 5#^17|Tg 5,17]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Marcos 6#^13|Mc 6,13]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Reis 17#^1|1Rs 17,1]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Lucas 18#^7|Lc 18,7]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^6|Gn 15,6]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+- [[Hebreus 11#^1|Hb 11,1]] — Aproximação temática: Fé. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Tiago — exortação sapiencial apostólica.
+
+A fé é examinada por suas consequências na linguagem, no cuidado dos pobres, na justiça e na oração.
+
+**Chave de leitura:** Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Tiago|Estudo de Tiago]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Tiago 5#^1|Tg 5,1]] e [[Tiago 5#^20|Tg 5,20]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “Justiça, paciência e oração”, e quais exigem maior aprofundamento?
+- [ ] Em [[Tiago 5#^13|Tg 5,13]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Elias|Elias]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar fé e ação dentro do argumento da carta, em vez de opor a passagem isoladamente a Paulo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

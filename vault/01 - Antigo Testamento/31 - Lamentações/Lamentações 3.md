@@ -152,15 +152,74 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Lamentações 3#^1|Lm 3,1]]:** “ALEF. Eu sou o homem que sentiu a miséria, debaixo da vara da sua indignação.”
+- **Centro — [[Lamentações 3#^34|Lm 3,34]]:** “LAMED. Pisar aos seus pés todos os cativos da terra,”
+- **Fecho — [[Lamentações 3#^66|Lm 3,66]]:** “TAU. Tu os perseguirás com furor e exterminarás de debaixo dos céus, ó Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Oração|Oração]] — [[Lamentações 3#^8|Lm 3,8]]: “CHIMEL. Ainda que eu clame e rogue, fica inacessível à minha oração.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Lamentações 3#^59|Lm 3,59]]: “RES. Viste, Senhor, a iniquidade deles contra mim; faze-me justiça.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Misericórdia|Misericórdia]] — [[Lamentações 3#^43|Lm 3,43]]: “SAMEC. Envolveste-te de cólera e perseguiste-nos, mataste sem misericórdia.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Lamentações 3#^22|Lm 3,22]]: “HET. Por graça do Senhor não fomos consumidos (inteiramente); sim, as suas comiserações não se esgotaram.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Salmos 129#^1|Sl 129,1]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Mateus 6#^9|Mt 6,9]] — Aproximação temática: Oração. Não implica citação direta ou cumprimento profético.
+- [[Isaías 1#^17|Is 1,17]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Amós 5#^24|Am 5,24]] — Aproximação temática: Justiça. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 34#^6|Ex 34,6]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+- [[Salmos 102#^8|Sl 102,8]] — Aproximação temática: Misericórdia. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Lamentações — poesia de lamentação.
+
+A ruína de Jerusalém é transformada em lamento, exame da dor e súplica.
+
+**Chave de leitura:** Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais.
+
+**Lugar no percurso:** [[08 - História da Salvação/Exílio e esperança|Exílio e esperança]]. Visão do livro: [[08 - História da Salvação/Estudo de Lamentações|Estudo de Lamentações]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Lamentações 3#^1|Lm 3,1]] e [[Lamentações 3#^66|Lm 3,66]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Lamentações 3#^8|Lm 3,8]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Oração|Oração]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Respeitar a linguagem de trauma e oração; não converter toda imagem de sofrimento em explicação causal para vítimas atuais. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

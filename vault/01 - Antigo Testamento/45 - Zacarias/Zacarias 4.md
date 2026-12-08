@@ -48,15 +48,67 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Zacarias 4#^1|Zc 4,1]]:** “O anjo que falava comigo voltou e despertou-me, como a um homem a quem despertam do seu sono.”
+- **Centro — [[Zacarias 4#^8|Zc 4,8]]:** “Foi-me dirigida a palavra do Senhor, nestes termos:”
+- **Fecho — [[Zacarias 4#^14|Zc 4,14]]:** “Ele explicou: Estas duas oliveiras são os dois ungidos que assistem diante do Senhor de toda a terra (como seus ministros).”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[Zacarias 4#^7|Zc 4,7]]: “Quem és tu, ó grande monte (de dificuldades)? Diante de Zorobabel, torna-te uma planície. Ele porá a pedra de remate, em…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 3#^24|Rm 3,24]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+- [[Efésios 2#^8|Ef 2,8]] — Aproximação temática: Graça. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Zacarias — visões e oráculos proféticos.
+
+Visões de restauração, liderança e esperança acompanham a reconstrução da comunidade.
+
+**Chave de leitura:** Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de Zacarias|Estudo de Zacarias]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Leitura das Escrituras|CIC - Leitura das Escrituras]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Zacarias 4#^1|Zc 4,1]] e [[Zacarias 4#^14|Zc 4,14]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[Zacarias 4#^7|Zc 4,7]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Graça|Graça]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Reconhecer a linguagem simbólica e distinguir os conjuntos de oráculos; conferir os usos cristológicos no Novo Testamento. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

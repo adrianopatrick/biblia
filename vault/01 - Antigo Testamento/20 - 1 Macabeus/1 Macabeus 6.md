@@ -146,15 +146,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Macabeus 6#^1|1Mc 6,1]]:** “Entretanto o rei Antíoco percorria as províncias superiores. Ouvindo dizer que havia na Pérsia, na (província de) Elimaida, uma cidade famosa pelas suas riquezas em prata e ouro.”
+- **Centro — [[1 Macabeus 6#^32|1Mc 6,32]]:** “Judas afastou-se da fortaleza e marchou com o seu exército para Betzacaria, para defronte do acampamento do rei.”
+- **Fecho — [[1 Macabeus 6#^63|1Mc 6,63]]:** “Dali partiu a toda a pressa e voltou para Antioquia, de que Filipe se tinha apoderado. Pelejou contra ele e recobrou a cidade, à força.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] — [[1 Macabeus 6#^17|1Mc 6,17]]: “Lísias ao saber que o rei tinha morrido, aclamou rei a Antíoco, seu filho, a quem tinha criado desde menino, e pôs-lhe o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[1 Macabeus 6#^35|1Mc 6,35]]: “Distribuíram estes animais pelas falanges, pondo em volta de cada elefante mil homens armados de cotas de malha e de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[1 Macabeus 6#^7|1Mc 6,7]]: “que tinham destruído a abominação mandada colocar por ele sobre o altar que estava em Jerusalém, e que tinham cercado o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[1 Macabeus 6#^22|1Mc 6,22]]: “Foram ter com o rei e disseram-lhe: Até quando diferes fazer-nos justiça e vingar nossos Irmãos?”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] ([[1 Macabeus 6#^7|1Mc 6,7]]); [[04 - Lugares Bíblicos/Babilônia|Babilônia]] ([[1 Macabeus 6#^4|1Mc 6,4]]); [[04 - Lugares Bíblicos/Sião|Sião]] ([[1 Macabeus 6#^48|1Mc 6,48]]); [[04 - Lugares Bíblicos/Antioquia|Antioquia]] ([[1 Macabeus 6#^63|1Mc 6,63]]).
+
+**Cuidado de interpretação:** distinguir relato, fala de personagem e juízo do narrador. A descrição de violência não autoriza sua repetição nem dispensa o exame moral do episódio.
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 1#^1|Gn 1,1]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[2 Macabeus 7#^28|2Mc 7,28]] — Aproximação temática: Criação ex nihilo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+- [[Salmos 50#^19|Sl 50,19]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Macabeus — narrativa da resistência judaica.
+
+A resistência dos Macabeus envolve perseguição, fidelidade à Lei, conflito armado e reorganização política.
+
+**Chave de leitura:** Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem.
+
+**Lugar no percurso:** [[08 - História da Salvação/Retorno e perseverança|Retorno e perseverança]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Macabeus|Estudo de 1 Macabeus]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Criação|CIC - Criação]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Macabeus 6#^1|1Mc 6,1]] e [[1 Macabeus 6#^63|1Mc 6,63]] se relacionam no desenvolvimento do capítulo?
+- [ ] Em [[1 Macabeus 6#^17|1Mc 6,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Criação ex nihilo|Criação ex nihilo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[04 - Lugares Bíblicos/Jerusalém|Jerusalém]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a defesa religiosa das escolhas diplomáticas e militares de cada personagem. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

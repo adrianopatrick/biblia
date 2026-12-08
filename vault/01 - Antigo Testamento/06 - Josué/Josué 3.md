@@ -54,15 +54,79 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A passagem do Jordão.** A arca e a caminhada do povo marcam uma passagem que recorda a libertação do Egito e abre a entrada na terra. A comparação entre travessias deve respeitar a função de cada episódio.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Josué 3#^1|Js 3,1]]:** “Josué levantando-se de madrugada, moveu o acampamento e saiu de Setim. Chegados ao Jordão, ele e todos os filhos de Israel, aí se detiveram, antes de o atravessar.”
+- **Centro — [[Josué 3#^9|Js 3,9]]:** “Josué disse aos filhos de Israel: Aproximai-vos, e ouvi a palavra do Senhor vosso Deus.”
+- **Fecho — [[Josué 3#^17|Js 3,17]]:** “Os sacerdotes, que levavam a arca da aliança do Senhor, conservavam-se quietos, de pé, sobre a terra seca, no meio do Jordão, e todo o povo ia passando pelo leito do rio, a pé enxuto.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Josué 3#^17|Js 3,17]]: “Os sacerdotes, que levavam a arca da aliança do Senhor, conservavam-se quietos, de pé, sobre a terra seca, no meio do…”. Relação selecionada para estudo.
+- [[06 - Profecias e Tipologias/Aliança|Aliança]] — [[Josué 3#^3|Js 3,3]]: “e começaram a dizer em alta voz: Logo que virdes a arca da aliança do Senhor vosso Deus levada pelos sacerdotes da linhagem…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Moisés|Moisés]] ([[Josué 3#^7|Js 3,7]]); [[03 - Personagens Bíblicos/Josué|Josué]] ([[Josué 3#^1|Js 3,1]]); [[04 - Lugares Bíblicos/Jordão|Jordão]] ([[Josué 3#^1|Js 3,1]]); [[04 - Lugares Bíblicos/Jericó|Jericó]] ([[Josué 3#^16|Js 3,16]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Êxodo 14#^22|Ex 14,22]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Josué 4#^6|Js 4,6]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Coríntios 10#^2|1Cor 10,2]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^11|Gn 9,11]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 15#^18|Gn 15,18]] — Aproximação temática: Aliança. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Josué — narrativa da entrada e distribuição da terra.
+
+A travessia do Jordão, os conflitos pela terra e sua distribuição às tribos desembocam na renovação da aliança.
+
+**Chave de leitura:** Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea.
+
+**Lugar no percurso:** [[08 - História da Salvação/Terra e juízes|Terra e juízes]]. Visão do livro: [[08 - História da Salvação/Estudo de Josué|Estudo de Josué]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Josué 3#^1|Js 3,1]] e [[Josué 3#^17|Js 3,17]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A passagem do Jordão”, e quais exigem maior aprofundamento?
+- [ ] Em [[Josué 3#^17|Js 3,17]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Moisés|Moisés]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir o sentido religioso da terra das descrições de guerra; não usar a conquista para legitimar violência contemporânea. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

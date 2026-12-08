@@ -136,15 +136,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A ressurreição de Cristo e dos mortos.** O testemunho recebido sobre a Páscoa fundamenta o argumento sobre a ressurreição dos mortos. A comparação entre Adão e Cristo e as imagens do corpo devem ser lidas como partes dessa defesa da esperança.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[1 Coríntios 15#^1|1Cor 15,1]]:** “Declaro-vos, Irmãos, o Evangelho que vos preguei, o qual recebestes, no qual perseverais,”
+- **Centro — [[1 Coríntios 15#^30|1Cor 15,30]]:** “Por que nos expomos também nós a perigos, a toda a hora?”
+- **Fecho — [[1 Coríntios 15#^58|1Cor 15,58]]:** “Portanto, meus amados Irmãos, sede firmes e constantes, trabalhando sempre cada vez mais na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[1 Coríntios 15#^29|1Cor 15,29]]: “Doutra sorte, que farão os que se baptizam pelos mortos, se absolutamente os mortos não ressuscitam? Por que se baptizam por…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Responsabilidade pela criação|Responsabilidade pela criação]] — [[1 Coríntios 15#^39|1Cor 15,39]]: “Nem toda a carne é a mesma carne, mas uma certamente é a carne dos homens, outra a dos animais, uma a das aves, outra a dos…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Pecado original|Pecado original]] — [[1 Coríntios 15#^22|1Cor 15,22]]: “Assim como todos morrem em Adão, assim também todos serão vivificados em Cristo.”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Fé|Fé]] — [[1 Coríntios 15#^14|1Cor 15,14]]: “E, se Cristo não ressuscitou, é vã a nossa pregação, é também vã a vossa fé.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Graça|Graça]] — [[1 Coríntios 15#^10|1Cor 15,10]]: “Mas, pela graça de Deus, sou o que sou, e a sua graça, que está em mim, não foi vã, antes tenho trabalhado mais que todos…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[1 Coríntios 15#^3|1Cor 15,3]]); [[03 - Personagens Bíblicos/Adão|Adão]] ([[1 Coríntios 15#^22|1Cor 15,22]]); [[04 - Lugares Bíblicos/Éfeso|Éfeso]] ([[1 Coríntios 15#^32|1Cor 15,32]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Romanos 5#^19|Rm 5,19]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 Tessalonicenses 4#^14|1Ts 4,14]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Filipenses 3#^21|Fl 3,21]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 1#^28|Gn 1,28]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 2#^15|Gn 2,15]] — Aproximação temática: Responsabilidade pela criação. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** 1 Coríntios — carta apostólica.
+
+Conflitos comunitários levam Paulo a tratar de unidade, moral, culto, carismas e ressurreição.
+
+**Chave de leitura:** Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de 1 Coríntios|Estudo de 1 Coríntios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Pecado original|CIC - Pecado original]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[1 Coríntios 15#^1|1Cor 15,1]] e [[1 Coríntios 15#^58|1Cor 15,58]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A ressurreição de Cristo e dos mortos”, e quais exigem maior aprofundamento?
+- [ ] Em [[1 Coríntios 15#^29|1Cor 15,29]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Distinguir a situação concreta de Corinto, as objeções citadas e as respostas do apóstolo. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

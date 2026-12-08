@@ -86,15 +86,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**A vida no amor e a imagem nupcial.** As exortações sobre a conduta culminam na relação entre esposos lida à luz da entrega de Cristo. O texto deve ser contextualizado e jamais empregado para autorizar coerção ou violência doméstica.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[Efésios 5#^1|Ef 5,1]]:** “Sede, pois, imitadores de Deus, como filhos muito amados.”
+- **Centro — [[Efésios 5#^17|Ef 5,17]]:** “Portanto não sejais imprudentes, mas considerai qual a vontade do Senhor.”
+- **Fecho — [[Efésios 5#^33|Ef 5,33]]:** “Por isso também cada um de vós (a exemplo de Cristo, que ama a sua Igreja) ame a sua mulher como a si mesmo, e a mulher respeite a seu marido.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Batismo|Batismo]] — [[Efésios 5#^26|Ef 5,26]]: “para a santificar, purificando-a no batismo da água pela palavra,”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Matrimônio|Matrimônio]] — [[Efésios 5#^23|Ef 5,23]]: “porque o marido é cabeça da mulher, como Cristo é cabeça da Igreja, seu corpo, do qual ele é o Salvador.”. Relação selecionada para estudo.
+- [[05 - Doutrina e Sacramentos/Sacrifício e culto|Sacrifício e culto]] — [[Efésios 5#^2|Ef 5,2]]: “Andai no amor, a exemplo de Cristo, que nos amou e se entregou a si mesmo por nós a Deus, como oferenda e sacrifício de…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Justiça|Justiça]] — [[Efésios 5#^9|Ef 5,9]]: “porque o fruto da luz consiste em toda a espécie de bondade, de justiça e de verdade.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[Efésios 5#^2|Ef 5,2]]: “Andai no amor, a exemplo de Cristo, que nos amou e se entregou a si mesmo por nós a Deus, como oferenda e sacrifício de…”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[Efésios 5#^2|Ef 5,2]]); [[03 - Personagens Bíblicos/Espírito Santo|Espírito Santo]] ([[Efésios 5#^18|Ef 5,18]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Gênesis 2#^24|Gn 2,24]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 13#^34|Jo 13,34]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Colossenses 3#^19|Cl 3,19]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[João 3#^5|Jo 3,5]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Romanos 6#^3|Rm 6,3]] — Aproximação temática: Batismo. Não implica citação direta ou cumprimento profético.
+- [[Mateus 19#^6|Mt 19,6]] — Aproximação temática: Matrimônio. Não implica citação direta ou cumprimento profético.
+- [[Levítico 1#^3|Lv 1,3]] — Aproximação temática: Sacrifício e culto. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Critério patrístico de leitura:** [[07 - Patrística/Agostinho - Critérios de interpretação|Agostinho - Critérios de interpretação]].
+
+Não foi verificado neste catálogo um comentário patrístico específico para este capítulo. A referência indicada é metodológica; não representa uma explicação atribuída a Agostinho sobre esta passagem.
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** Efésios — carta apostólica.
+
+A unidade em Cristo reúne o desígnio de Deus, a Igreja e a renovação da vida comunitária.
+
+**Chave de leitura:** Relacionar as exortações à reconciliação em Cristo; contextualizar as relações domésticas antigas.
+
+**Lugar no percurso:** [[08 - História da Salvação/Igreja e consumação|Igreja e consumação]]. Visão do livro: [[08 - História da Salvação/Estudo de Efésios|Estudo de Efésios]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Batismo|CIC - Batismo]]; [[12 - Catecismo/CIC - Matrimônio|CIC - Matrimônio]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[Efésios 5#^1|Ef 5,1]] e [[Efésios 5#^33|Ef 5,33]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “A vida no amor e a imagem nupcial”, e quais exigem maior aprofundamento?
+- [ ] Em [[Efésios 5#^26|Ef 5,26]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Batismo|Batismo]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Relacionar as exortações à reconciliação em Cristo; contextualizar as relações domésticas antigas. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->

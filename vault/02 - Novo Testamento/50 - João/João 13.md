@@ -96,15 +96,82 @@ fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
 
 ## Anotações pessoais
 
+### Subsídios de estudo
+
+> Material editorial de estudo inicial. As reflexões do leitor permanecem abaixo e podem ser acrescentadas livremente.
+
+**O amor expresso no serviço.** O lava-pés dá forma concreta ao amor que abre a despedida. A ordem de amar e a cena da traição devem ser lidas em relação, mostrando tanto a iniciativa de Jesus como a fragilidade dos discípulos.
+
+**Percurso de leitura — amostra textual, não divisão literária definitiva:**
+
+- **Abertura — [[João 13#^1|Jo 13,1]]:** “Antes da festa da Páscoa, sabendo Jesus que tinha chegado a sua hora de passar deste mundo ao Pai, tendo amado os seus, que estavam no mundo, amou-os até ao extremo.”
+- **Centro — [[João 13#^20|Jo 13,20]]:** “Em verdade, em verdade, vos digo, que quem recebe aquele que eu enviar, a mim recebe, e o que me recebe, recebe aquele que me enviou."”
+- **Fecho — [[João 13#^38|Jo 13,38]]:** “Jesus respondeu-lhe:"Darás a tua vida por mim? Em verdade, em verdade, te digo: Não cantará o galo sem que me tenhas negado três vezes.”
+
+**Temas a examinar no contexto:**
+
+- [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] — [[João 13#^29|Jo 13,29]]: “Alguns, como Judas era o que tinha a bolsa, julgavam que Jesus lhe dissera: "Compra as coisas que nos são precisas para o…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[06 - Profecias e Tipologias/Êxodo e Páscoa|Êxodo e Páscoa]] — [[João 13#^1|Jo 13,1]]: “Antes da festa da Páscoa, sabendo Jesus que tinha chegado a sua hora de passar deste mundo ao Pai, tendo amado os seus, que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Caridade|Caridade]] — [[João 13#^1|Jo 13,1]]: “Antes da festa da Páscoa, sabendo Jesus que tinha chegado a sua hora de passar deste mundo ao Pai, tendo amado os seus, que…”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[08 - História da Salvação/Igreja e missão|Igreja e missão]] — [[João 13#^5|Jo 13,5]]: “Depois lançou água numa bacia, e começou a lavar os pés dos discípulos e a enxugá-los, com a toalha com que estava cingido.”. Concordância de vocabulário; conferir o sentido no contexto.
+- [[05 - Doutrina e Sacramentos/Mandamentos|Mandamentos]] — [[João 13#^34|Jo 13,34]]: “Dou-vos um novo mandamento: Que vos ameis uns aos outros, que, assim como vos amei, vos ameis também uns aos outros.”. Concordância de vocabulário; conferir o sentido no contexto.
+
+**Pessoas e lugares identificados:** [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] ([[João 13#^1|Jo 13,1]]); [[03 - Personagens Bíblicos/Pedro|Pedro]] ([[João 13#^6|Jo 13,6]]).
+
+
 
 ## Referências cruzadas
+
+### Subsídios de estudo
+
+- [[Lucas 22#^26|Lc 22,26]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Filipenses 2#^5|Fl 2,5]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[1 João 4#^11|1Jo 4,11]] — Comparação selecionada para o tema central; ler também o contexto de destino.
+- [[Gênesis 1#^27|Gn 1,27]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Gênesis 9#^6|Gn 9,6]] — Aproximação temática: Dignidade da pessoa humana. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 12#^11|Ex 12,11]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+- [[Êxodo 14#^22|Ex 14,22]] — Aproximação temática: Êxodo e Páscoa. Não implica citação direta ou cumprimento profético.
+
 
 
 ## Comentários patrísticos
 
+### Subsídios de estudo
+
+**Referência patrística específica:** [[07 - Patrística/Santo Agostinho|Santo Agostinho]], *Tratados sobre o Evangelho de João*, tratado 55, como ponto de entrada para este capítulo. O [índice da obra](https://www.newadvent.org/fathers/1701.htm) informa a extensão de cada tratado.
+
+Trata-se de uma referência bibliográfica conferida no índice, não de uma citação ou síntese atribuída ao autor sem leitura. Ver [[07 - Patrística/Agostinho - Tratados sobre João|Agostinho - Tratados sobre João]].
+
+
 
 ## Contexto histórico e exegético
+
+### Subsídios de estudo
+
+**Livro e forma literária:** João — evangelho.
+
+Sinais, diálogos e discursos apresentam Jesus em sua relação com o Pai e conduzem à sua hora pascal.
+
+**Chave de leitura:** Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus.
+
+**Lugar no percurso:** [[08 - História da Salvação/Cristo e o Reino|Cristo e o Reino]]. Visão do livro: [[08 - História da Salvação/Estudo de João|Estudo de João]].
+
+**Catecismo para estudo:** [[12 - Catecismo/CIC - Dignidade humana|CIC - Dignidade humana]]. Os vínculos são temáticos, não comentários oficiais a cada versículo.
+
 
 
 ## Dúvidas para aprofundamento
 
+### Subsídios de estudo
+
+- [ ] Como [[João 13#^1|Jo 13,1]] e [[João 13#^38|Jo 13,38]] se relacionam no desenvolvimento do capítulo?
+- [ ] Que elementos do texto sustentam o eixo “O amor expresso no serviço”, e quais exigem maior aprofundamento?
+- [ ] Em [[João 13#^29|Jo 13,29]], o vocabulário ligado a [[05 - Doutrina e Sacramentos/Dignidade da pessoa humana|Dignidade da pessoa humana]] tem sentido literal, figurado ou técnico? Justificar pela passagem.
+- [ ] Qual é a função de [[03 - Personagens Bíblicos/Jesus Cristo|Jesus Cristo]] neste capítulo e como ela se compara com outra ocorrência da nota?
+- [ ] Ler símbolos dentro dos diálogos e da narrativa; distinguir incompreensão dos personagens do ensinamento de Jesus. Registrar uma conclusão apoiada em versículos.
+- [ ] Conferir uma fonte primária e registrar autor, obra, seção e edição antes de acrescentar interpretação patrística.
+- [ ] Distinguir observação do texto, doutrina, hipótese de contexto e aplicação pessoal na anotação final.
+
+
+
+<!-- ESTUDO-INICIAL:v1 -->
