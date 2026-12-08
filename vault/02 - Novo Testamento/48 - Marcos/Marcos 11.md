@@ -1,0 +1,100 @@
+---
+livro: "Marcos"
+testamento: NT
+capitulo: 11
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Marcos 11
+
+[[00 - Índice Geral|Bíblia]] | [[02 - Novo Testamento/48 - Marcos/Índice - Marcos|Marcos]] | [[02 - Novo Testamento/48 - Marcos/Marcos 10|← Marcos 10]] | [[02 - Novo Testamento/48 - Marcos/Marcos 12|Marcos 12 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Quando se iam aproximando de Jerusalém, nas proximidades de Betfagé e de Betânia, perto do monte das Oliveiras, enviou dois dos seus discípulos, ^1
+
+**2.** e disse-lhes: "Ide à aldeia, que está defronte de vós. Logo que entrardes nela, encontrareis preso um jumentinho, em que ainda não montou homem algum; soltai-o e trazei-o. ^2
+
+**3.** Se alguém vos disser: Porque fazeis isso? Dizei-lhe: O Senhor tem necessidade dele; e logo o deixará trazer." ^3
+
+**4.** Indo eles, encontraram o jumentinho preso fora da porta numa encruzilhada; e desprenderam-no. ^4
+
+**5.** Alguns dos que estavam ali disseram-lhes: "Que fazeis, desprendendo o jumentinho?" ^5
+
+**6.** Eles responderam-lhes como Jesus lhes tinha mandado, e deixaram-lho levar. ^6
+
+**7.** Levaram o jumentinho a Jesus, puseram sobre ele os seus mantos, e Jesus montou em cima. ^7
+
+**8.** Muitos estenderam os seus mantos pelo caminho, outros cortavam ramos das árvores nos campos e juncavam com eles a estrada. ^8
+
+**9.** Os que iam adiante, e os que seguiam atrás, clamavam, dizendo: "Hosana! Bendito o que vem em nome do Senhor! ^9
+
+**10.** Bendito o reino que vem do nosso pai David! Hosana no mais alto dos céus!" ^10
+
+**11.** Entrou em Jerusalém no templo, e, tendo observado tudo, como fosse já tarde, foi para Betânia com os doze. ^11
+
+**12.** Ao outro dia, depois que saíram de Betânia, teve fome. ^12
+
+**13.** Vendo ao longe uma figueira que tinha folhas, foi lá ver se encontrava nela algum fruto. Aproximando-se, nada encontrou senão folhas, porque não era tempo de figos. ^13
+
+**14.** Então disse à figueira: "Nunca jamais coma alguém fruto de ti." Ouviram-no os seus discípulos. ^14
+
+**15.** Chegaram a Jerusalém. Tendo entrado no templo, começou a lançar fora os que vendiam e compravam no templo, e derribou as mesas dos banqueiros e as cadeiras dos que vendiam pombas. ^15
+
+**16.** E não consentia que alguém transportasse qualquer objeto pelo templo; ^16
+
+**17.** e os ensinava, dizendo: "Porventura não está escrito: A minha casa será chamada casa de oração para todas as gentes? (Is 56, 7). Mas vós fizestes dela um covil de ladrões (Jr 7, 11)." ^17
+
+**18.** Ouvindo isto os príncipes dos sacerdotes e os escribas, procuravam o modo de o perder; porque o temiam, visto todo o povo admirar a sua doutrina. ^18
+
+**19.** Quando se fez tarde, saíram da cidade. ^19
+
+**20.** No outro dia pela manhã, ao passarem, viram a figueira seca até às raízes. ^20
+
+**21.** Então Pedro, recordando-se, disse-lhe: "Olha, Mestre, como se secou a figueira que amaldiçoaste." ^21
+
+**22.** Jesus, respondendo, disse-lhes: "Tende fé em Deus. ^22
+
+**23.** Em verdade vos digo que todo o que disser a este monte: Tira-te daí, e lança-te no mar, e não hesitar no seu coração, mas tiver fé de que tudo o que disser seja feito, lhe será feito. ^23
+
+**24.** Por isso vos digo: Tudo o que pedirdes na oração, crede que o haveis de conseguir, e que o obtereis. ^24
+
+**25.** Quando estiverdes orando, se tendes alguma coisa contra alguém, perdoai-lhe, para que também vosso Pai, que está nos céus, vos perdoe os vossos pecados. ^25
+
+**26.** Porque, se vós não perdoardes, também o vosso Pai, que está nos céus, vos não perdoará os vossos pecados." ^26
+
+**27.** Voltaram a Jerusalém. E, andando Jesus pelo templo, aproximaram-se dele os príncipes dos sacerdotes, os escribas e os anciães, ^27
+
+**28.** e disseram-lhe: "Com que autoridade fazes tu estas coisas? E quem te deu o direito de as fazer?" ^28
+
+**29.** Jesus disse-lhes: "Eu também vos farei uma pergunta; respondei-me a ela primeiro, e eu vos direi depois com que autoridade faço estas coisas. ^29
+
+**30.** O batismo de João era do céu ou dos homens? Respondei-me." ^30
+
+**31.** Mas eles discorriam entre si: Se respondermos que era do céu, ele dirá: Por que razão logo não crestes nele? ^31
+
+**32.** Responderemos que era dos homens?... Temiam o povo, porque todos tinham a João por um verdadeiro profeta. ^32
+
+**33.** Então responderam a Jesus: "Não sabemos." E Jesus disse-lhes: "Pois nem eu tão pouco vos direi com que autoridade faço estas coisas." ^33
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

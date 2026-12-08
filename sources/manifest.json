@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/bibliacatolica/biblia",
+  "commit": "f0c849ce9340ccd4686859451203c679f8cb9052",
+  "files": {
+    "biblia-matos-soares-completa.json": "a66118c41f02b1f589b25c792dd7fab247e93b0f8b94a17985b2c1ecb788ce82",
+    "README.md": "86b2f2df22f2de1bcbc7e505124f5d6c2f970deff9cb1230765165979d50acd2",
+    "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "IMPROVEMENTS.md": "2463d37678f3094d6a7eb538b6266c57afb6a5a9225f3049c253c65968d31f32"
+  }
+}

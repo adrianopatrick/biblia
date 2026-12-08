@@ -1,0 +1,80 @@
+---
+livro: "Números"
+testamento: AT
+capitulo: 9
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Números 9
+
+[[00 - Índice Geral|Bíblia]] | [[01 - Antigo Testamento/04 - Números/Índice - Números|Números]] | [[01 - Antigo Testamento/04 - Números/Números 8|← Números 8]] | [[01 - Antigo Testamento/04 - Números/Números 10|Números 10 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Senhor falou a Moisés no deserto do Sinai, no primeiro mês do segundo ano depois que tinham saído da terra do Egito, e disse: ^1
+
+**2.** Os filhos de Israel celebrem a Páscoa no tempo estabelecido, ^2
+
+**3.** no dia catorze deste mês à tarde, segundo todas as suas cerimônias e os seus filhos. ^3
+
+**4.** Moisés mandou aos filhos de Israel que celebrassem a Páscoa. ^4
+
+**5.** Eles celebraram-na no tempo estabelecido, no dia catorze do mês à tarde, no monte Sinai. Os filhos de Israel fizeram tudo conforme o Senhor tinha ordenado a Moisés. ^5
+
+**6.** Alguns que se achavam impuros, por se terem chegado a um morto, os quais não podiam fazer a Páscoa naquele dia, foram ter com Moisés e Aarão e ^6
+
+**7.** disseram-lhes: Estamos impuros por causa de nos termos chegado a um morto; por que havemos nós de ser privados de fazer a oblação ao Senhor no tempo estabelecido, entre os filhos de Israel? ^7
+
+**8.** Moisés respondeu-lhes: Esperai que eu consulte o Senhor, para saber o que ordenará acerca de vós. ^8
+
+**9.** O Senhor falou a Moisés, dizendo: ^9
+
+**10.** Dize aos filhos de Israel: O homem que estiver impuro por causa dum morto, ou se achar em jornada longe de vós, faça a Páscoa do Senhor ^10
+
+**11.** no dia catorze do segundo mês, entre as duas luzes (ao findar o dia). Comê-la-á com pães ázimos e ervas amargas, ^11
+
+**12.** não deixará nada para a manhã seguinte, nem quebrará os ossos, observará todos os ritos da Páscoa. ^12
+
+**13.** Se alguém está puro, não se encontra em viagem, e todavia não celebra a Páscoa, será exterminado do seu povo, porque não ofereceu no tempo estabelecido o sacrifício do Senhor; esse levará o seu pecado. ^13
+
+**14.** Do mesmo modo o peregrino e o estrangeiro, se morarem entre vós, farão a Páscoa em honra do Senhor com as suas cerimônias e os seus ritos. O mesmo preceito será guardado entre vós, tanto pelo estrangeiro como pelo natural. ^14
+
+**15.** No dia, pois, em que o tabernáculo foi erecto, a nuvem o cobriu. Da tarde, porém, até manhã estava sobre o tabernáculo como uma espécie de fogo. ^15
+
+**16.** Assim acontecia continuamente: De dia cobria-o a nuvem, e de noite como que uma espécie de fogo. ^16
+
+**17.** Quando se levantava a nuvem que cobria o tabernáculo, então punham-se em marcha os filhos de Israel; no lugar onde a nuvem parava, ai acampavam. ^17
+
+**18.** A ordem do Senhor partiam, e à sua ordem assentavam o tabernáculo. Todo o tempo em que a nuvem estava parada sobre o tabernáculo, permaneciam no mesmo lugar: ^18
+
+**19.** se acontecia estar parada sobre ele muito tempo, os filhos de Israel estavam às ordens do Senhor, e não partiam ^19
+
+**20.** durante todo o tempo em que a nuvem estava sobre o tabernáculo. Ao mandado do Senhor levantavam as tendas e ao seu mandado as desarmavam. ^20
+
+**21.** Se a nuvem se detinha desde a tarde até de manhã, e logo ao romper do dia se elevava do tabernáculo, partiam; se, depois de um dia e uma noite, se retirava, desmanchavam as tendas; ^21
+
+**22.** se, porém, se detinha sobre o tabernáculo dois dias ou um mês ou mais tempo, os filhos de Israel ficavam no mesmo lugar, e não partiam, mas logo que a nuvem se elevava, levantavam o acampamento. ^22
+
+**23.** Ao mandado do Senhor assentavam as tendas, e ao seu mandado partiam; estavam sempre atentos ao Sinal do Senhor, como este tinha ordenado por meio de Moisés. ^23
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

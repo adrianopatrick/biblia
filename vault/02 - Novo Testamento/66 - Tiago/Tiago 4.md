@@ -1,0 +1,68 @@
+---
+livro: "Tiago"
+testamento: NT
+capitulo: 4
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Tiago 4
+
+[[00 - Índice Geral|Bíblia]] | [[02 - Novo Testamento/66 - Tiago/Índice - Tiago|Tiago]] | [[02 - Novo Testamento/66 - Tiago/Tiago 3|← Tiago 3]] | [[02 - Novo Testamento/66 - Tiago/Tiago 5|Tiago 5 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Donde vêm as guerras e as contendas entre vós? Não vêm elas das vossas paixões, que combatem em vossos membros? ^1
+
+**2.** Cobiçais e não tendes(o que quereis); matais (em vosso coração tendo aos outros ódio de morte); sois ciumentos e não podeis alcançar; litigais, fazeis guerra. Não obtendes o que pretendeis, porque não pedis (a Deus). ^2
+
+**3.** Pedis e não recebeis, porque pedis mal, com o fim de satisfazerdes as vossas paixões. ^3
+
+**4.** Adúlteros, não sabeis que a amizade deste mundo é inimiga de Deus? Portanto, todo aquele que quiser ser amigo deste mundo, constitui-se inimigo de Deus. ^4
+
+**5.** Porventura imaginais que a Escritura diz em vão: Deus ama até ao ciúme o espírito que fez habitar em nós? ^5
+
+**6.** Dá, aliás, (à alma, sua esposa) maior graça, segundo a palavra da Escritura: Deus resiste aos soberbos e dá a sua graça aos humildes (Pv. 3, 34), ^6
+
+**7.** Sede, pois, sujeitos a Deus, resisti ao demônio, e ele fugirá de vós. ^7
+
+**8.** Aproximai-vos de Deus, e ele se aproximará de vós. Lavai, pecadores, as mãos e purificai os corações, ó duplos de espírito. ^8
+
+**9.** Senti a vossa miséria, lamentai e chorai: converta-se o vosso riso em luto, e a vossa alegria em tristeza. ^9
+
+**10.** Humilhai-vos na presença do Senhor, e ele vos exaltará. ^10
+
+**11.** Irmãos, não digais mal uns dos outros. O que diz mal do seu irmão, ou o que julga seu irmão, diz mal da lei e julga a lei (não a considerando obrigatória). Ora, se julgas a lei, não és observador da lei, mas seu juiz. ^11
+
+**12.** Não há mais que um legislador e um juiz, que pode salvar ou perder. ^12
+
+**13.** Mas quem és tu, que julgas o próximo? E agora (atendei ao vosso proceder) vós que dizeis: — "Hoje ou amanhã iremos àquela cidade, demorar-nos-emos lá um ano, comerciaremos e tiraremos o nosso lucro" — ^13
+
+**14.** vós, que não sabeis o que sucederá amanhã. Efetivamente, o que é a vossa vida? Sois um vapor que aparece por um instante e que em seguida se desvanece. ^14
+
+**15.** Em vez disso, devíeis dizer: "Se o Senhor quiser, viveremos e faremos esta ou aquela coisa." ^15
+
+**16.** Mas vós, pelo contrário, elevais-vos na vossa presunção. Toda a gloriola, como esta, é má. ^16
+
+**17.** Aquele, pois, que conhece o bem que deve fazer e não o faz, peca. ^17
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

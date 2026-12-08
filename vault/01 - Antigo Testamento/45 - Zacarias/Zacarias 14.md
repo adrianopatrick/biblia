@@ -1,0 +1,76 @@
+---
+livro: "Zacarias"
+testamento: AT
+capitulo: 14
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Zacarias 14
+
+[[00 - Índice Geral|Bíblia]] | [[01 - Antigo Testamento/45 - Zacarias/Índice - Zacarias|Zacarias]] | [[01 - Antigo Testamento/45 - Zacarias/Zacarias 13|← Zacarias 13]] | [[01 - Antigo Testamento/46 - Malaquias/Malaquias 1|Malaquias 1 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Eis que está a chegar um dia do Senhor, em que os teus despojos serão divididos, no meio de ti. ^1
+
+**2.** Juntarei todas as nações para darem batalha contra Jerusalém: a cidade será tomada, as casas serão destruídas, as mulheres violadas; metade da cidade irá para o cativeiro, mas o resto do povo não será lançado fora da cidade. ^2
+
+**3.** Depois sairá o Senhor e pelejará contra aquelas nações, como peleja no dia do combate. ^3
+
+**4.** Nesse dia os seus pés pausarão sobre o monte das Oliveiras, que está defronte de Jerusalém para o oriente, e o monte das Oliveiras dividir-se-á em dois pelo meio, ao oriente e ao ocidente, formando uma muito grande abertura: uma metade do monte se separará para o setentrião, e a outra metade para o meio-dia. ^4
+
+**5.** Fugireis para o vale das minhas montanhas, porque o vale das montanhas chegará até Asai; fugireis como fugistes do terramoto nos dias de Ozias, rei de Judá. E virá o Senhor meu Deus, com todos os santos (para punir os inimigos do seu povo). ^5
+
+**6.** E naquele dia não haverá luz, nem frio nem gelo. ^6
+
+**7.** Será um dia contínuo, conhecido (somente) do Senhor, sem alternativas de dia e de noite: pela tarde não cessará a luz. ^7
+
+**8.** Nesse dia sairão de Jerusalém águas vivas, metade das quais correrá para o mar do oriente, e a outra metade para o mar do ocidente; correrão durante o estio e durante o inverno. ^8
+
+**9.** E o Senhor será o rei de toda a terra; naquele dia, Iavé será o único e o seu nome será único. ^9
+
+**10.** Toda a terra (de Judá) será transformada numa planície, desde Gabaa até Rimmon, ao meio-dia de Jerusalém. (Jerusalém) será exaltada e ocupará o seu lugar, desde a porta de Benjamim até ao sítio da antiga porta, até à porta do Ângulo, e desde a torre de Hananeel até aos lagares do rei. ^10
+
+**11.** Será habitada e não tornará mais a ser ferida de anátema; Jerusalém será habitada com segurança. ^11
+
+**12.** A praga com que o Senhor ferirá todas as nações que combaterem contra Jerusalém será esta: Apodrecerá a sua carne, enquanto (ainda) andarem de pé, apodrecer-lhes-ão os olhos dentro das suas órbitas, e apodrecer-lhes-á a língua dentro da boca. ^12
+
+**13.** Naquele dia haverá grande pânico entre eles excitado pelo Senhor; cada um pegará na mão do seu próximo, levantarão a mão uns contra os outros. ^13
+
+**14.** Também Judá pelejará em Jerusalém; juntar-se-ão as riquezas de todas as nações circunvizinhas: ouro, prata e roupa em grande abundância. ^14
+
+**15.** Os cavalos, os machos, os camelos, os asnos e todos os animais que se acharem naqueles arraiais, sofrerão a mesma ruína. ^15
+
+**16.** Todos os que restarem de todas as nações que vierem contra Jerusalém, irão (a ela) todos os anos adorar o Rei, Senhor dos exércitos, e celebrar a festa dos tabernáculos. ^16
+
+**17.** Qualquer das famílias da terra, que não for a Jerusalém adorar o Rei, Senhor dos exércitos, não receberá chuva. ^17
+
+**18.** Se a família do Egipto não subir nem vier, não cairá sobre ela (a chuva), mas será ferida da ruína, com que o Senhor atingirá todas as nações que não subirem a celebrar a festa dos tabernáculos. ^18
+
+**19.** Este será o (castigo do) pecado do Egipto, este o (castigo do) pecado de todas as nações que não subirem para celebrar a festa dos tabernáculos. ^19
+
+**20.** Naquele dia se verá (escrito) nas campainhas dos cavalos: Consagrado ao Senhor. As marmitas na casa do Senhor serão como vasos de aspersão diante do altar. ^20
+
+**21.** Todas as caldeiras que houver em Jerusalém e em Judá serão consagradas ao Senhor dos exércitos; virão todos os sacrificadores e se servirão delas para nelas cozerem (as carnes consagradas); naquele dia não tornará mais a haver mercador na casa do Senhor dos exércitos. ^21
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

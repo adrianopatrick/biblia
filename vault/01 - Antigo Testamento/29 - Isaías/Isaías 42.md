@@ -1,0 +1,84 @@
+---
+livro: "Isaías"
+testamento: AT
+capitulo: 42
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Isaías 42
+
+[[00 - Índice Geral|Bíblia]] | [[01 - Antigo Testamento/29 - Isaías/Índice - Isaías|Isaías]] | [[01 - Antigo Testamento/29 - Isaías/Isaías 41|← Isaías 41]] | [[01 - Antigo Testamento/29 - Isaías/Isaías 43|Isaías 43 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Eis o meu servo, que eu amparo, o meu escolhido, no qual a minha alma põe a sua complacência; sobre ele derramei o meu espírito; ele espalhará a justiça entre as nações. ^1
+
+**2.** (Senão manso) não clamará, não falará alto, a sua voz não se ouvirá nas ruas. ^2
+
+**3.** Não quebrará a cana rachada, nem apagará a torcida que ainda fumega. Anunciará a justiça conforme a verdade. ^3
+
+**4.** Não desfalecerá, não desanimará, até estabelecer a justiça sobre a terra; e as ilhas esperam a sua doutrina. ^4
+
+**5.** Eis o que diz o Senhor Deus, que criou os céus e os estendeu, que firmou a terra e o que dela brota, que dá a respiração ao povo que habita sobre ela, e o sopro vital aos que a pisam: ^5
+
+**6.** Eu sou o Senhor, que te chamei na justiça, te tomei pela mão, te conservei, e te pus para seres a aliança do povo e a luz das nações; ^6
+
+**7.** para abrires os olhos dos cegos, para tirares da cadeia os prisioneiros, e do cárcere os que estão sentados nas trevas. ^7
+
+**8.** Eu sou o Senhor, este é o meu nome; não darei a outro a minha glória, nem cederei aos ídolos o louvor que só a mim pertence. ^8
+
+**9.** As primeiras coisas (que vos predisse) cumpriram-se; agora anuncio outras novas; far-vo-las-ei ouvir, antes que sucedam. ^9
+
+**10.** Cantai ao Senhor um cântico novo, (cantai) o seu louvor até às extremidades da terra, vós os que navegais sobre o mar, os que o povoais, vós, ilhas, e os vossos habitantes. ^10
+
+**11.** Elevem a sua voz o deserto e as suas cidades, assim como os acampamentos habitados por Cedar! Louvem-no os habitantes de Sela, soltem clamores de alegria, do alto dos montes. ^11
+
+**12.** Tributem glória ao Senhor, anunciem nas ilhas o seu louvor. ^12
+
+**13.** O Senhor, como um herói, sai a campo, como um guerreiro suscita o seu ardor; eleva a sua voz, solta o seu grito de guerra, desencadeia a sua força contra os seus inimigos. ^13
+
+**14.** Muito tempo estive calado, guardei silêncio, fui sofrido; (mas agora) como a que está com dores de parto, gemo, suspiro, estou ofegante. ^14
+
+**15.** Tornarei desertas as montanhas e os outeiros, secarei toda a sua verdura; converterei os rios em ilhas, e secarei os tanques. ^15
+
+**16.** Guiarei os cegos por um caminho que eles não conhecem, fá-los-ei andar por veredas que ignoram; mudarei diante deles as trevas em luz, e os caminhos pedregosos em planos. Tudo isto realizarei, não faltarei em nada. ^16
+
+**17.** Voltarão para trás, serão cobertos de confusão os que põem a sua confiança nos ídolos, os que dizem às estátuas de fundição: Vós sois os nossos deuses. ^17
+
+**18.** Surdos, ouvi, e vós, cegos, abri os olhos para ver. ^18
+
+**19.** Quem é cego, senão o meu servo (Israel)? E quem é Israel, surdo como o mensageiro que envio? Quem é cego como o meu íntimo? Quem é cego como o servo do Senhor? ^19
+
+**20.** Tu, que viste tantas coisas, não lhes prestaste atenção. Tu, que tinhas os ouvidos abertos, não ouviste. ^20
+
+**21.** O Senhor tinha querido, por causa da sua justiça, publicar uma lei grande e magnífica. ^21
+
+**22.** E eis este povo saqueado e devastado; foram presos todos, encerrados nos cárceres; foram entregues à pilhagem sem haver ninguém que os livre; expostos ao saque, sem que ninguém diga: Restitui. ^22
+
+**23.** Quem há entre vós que ouça isto, que atenda e escute para o futuro? ^23
+
+**24.** Quem entregou Jacob à pilhagem, e Israel aos devastadores? Porventura não foi o mesmo Senhor, contra o qual pecamos, não querendo seguir os seus caminhos, nem obedecer à sua lel? ^24
+
+**25.** Por isso (o Senhor descarregou sobre este povo) a indignação do seu furor, as violências da guerra, a qual lançou o fogo em volta dele, sem que ele o compreendesse, e queimou-o, sem que ele notasse (que era um castigo). ^25
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

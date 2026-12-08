@@ -1,0 +1,112 @@
+---
+livro: "Marcos"
+testamento: NT
+capitulo: 8
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Marcos 8
+
+[[00 - Índice Geral|Bíblia]] | [[02 - Novo Testamento/48 - Marcos/Índice - Marcos|Marcos]] | [[02 - Novo Testamento/48 - Marcos/Marcos 7|← Marcos 7]] | [[02 - Novo Testamento/48 - Marcos/Marcos 9|Marcos 9 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** Naqueles dias, havendo novamente grande multidão, e, não tendo que comer, chamados os discípulos, disse-lhes: ^1
+
+**2.** "Tenho compaixão deste povo, porque há já três dias que não se afastam de mim, e não têm que comer. ^2
+
+**3.** Se os despedir em jejum para suas casas, desfalecerão no caminho e alguns deles vieram de longe." ^3
+
+**4.** Os discípulos responderam-lhe: "Como poderá alguém saciá-los de pão aqui num deserto?" ^4
+
+**5.** Jesus perguntou-lhes: "Quantos pães tendes?" Responderam: "Sete." ^5
+
+**6.** Então ordenou ao povo que se recostasse sobre a terra. Depois, tomando os sete pães, deu graças, partiu-os e deu a seus discípulos, para que os distribuíssem; e eles os distribuíram pelo povo. ^6
+
+**7.** Tinham também uns poucos de peixinhos. Ele os abençoou, e mandou que fossem distribuídos. ^7
+
+**8.** Comeram, ficaram saciados, e, dos pedaços que sobejaram, levantaram sete cestos. ^8
+
+**9.** Ora os que comeram eram cerca de quatro mil. Em seguida Jesus despediu-os. ^9
+
+**10.** Entrando logo na barca com seus discípulos, passou ao território de Dalmanuta. ^10
+
+**11.** Apareceram os fariseus, e começaram a disputar com ele, pedindo-lhe, para o tentarem, um sinal do céu. ^11
+
+**12.** Porém Jesus, arrancando do coração um suspiro, disse: "Porque pede esta geração um sinal? Em verdade vos digo que a esta geração não será dado sinal algum." ^12
+
+**13.** Depois, deixando-os, entrou novamente na barca, e passou à outra banda. ^13
+
+**14.** Ora os discípulos esqueceram-se de tomar pães; e não tinham consigo na barca, senão um único. ^14
+
+**15.** Jesus advertia-os, dizendo: "Evitai com cuidado o fermento dos fariseus, e o fermento de Herodes." ^15
+
+**16.** E eles discorriam entre si: "É que nós não temos pão." ^16
+
+**17.** Conhecendo isto Jesus, disse-lhes: "Porque estais vós a discutir que não tendes pão? Ainda não refletiste nem entendestes? Ainda tendes o vosso coração obcecado? ^17
+
+**18.** Tendo olhos, não vedes, e tendo ouvidos, não ouvis? Já não vos recordais? ^18
+
+**19.** Quando dividi cinco pães por cinco mil homens, quantos cestos levantastes cheios de pedaços?" Eles responderam: "Doze." ^19
+
+**20.** "E quando dividi sete pães entre quatro mil, quantos cestos levantastes de pedaços?" Responderam: "Sete." ^20
+
+**21.** E dizia-lhes: "Como é que não entendeis ainda?" ^21
+
+**22.** Chegaram a Betsaida. Trouxeram-lhe um cego, e suplicavam-lhe que o tocasse. ^22
+
+**23.** Tomando o cego pela mão, conduziu-o fora da aldeia, pós-lhe saliva sobre os olhos, e, impondo-lhe as suas mãos, perguntou-lhe: "Vês alguma coisa?" ^23
+
+**24.** Ele, levantando os olhos, disse: "Vejo os homens que me parecem árvores ­que andam." ^24
+
+**25.** Depois Jesus impôs-lhe novamente as mãos sobre os olhos, e começou a ver claramente; ficou curado e distinguia tudo, nitidamente, de longe. ^25
+
+**26.** Então Jesus mandou-o para casa, dizendo: "Não entres na aldeia." ^26
+
+**27.** Saiu Jesus com os seus discípulos pelas aldeias de Cesareia de Filipe. Pelo caminho, interrogou os seus discípulos: "Quem dizem os homens que eu sou?" ^27
+
+**28.** Eles responderam-lhe: "Uns dizem que João Batista, outros que Elias, e outros que algum dos profetas." ^28
+
+**29.** Então perguntou-lhes: "E vós quem dizeis que eu sou? Pedro respondeu: "Tu és o Messias." ^29
+
+**30.** Então Jesus ordenou-lhes severamente que a ninguém dissessem isto dele. ^30
+
+**31.** E começou a declarar-lhes que era necessário que o Filho do homem padecesse muito, que fosse rejeitado pelos anciães, pelos príncipes dos sacerdotes, e pelos escribas, que fosse morto, e que ressuscitasse depois de três dias. ^31
+
+**32.** E falava destas coisas claramente. Pedro, tomando-o de parte, começou a repreendê-lo. ^32
+
+**33.** Mas Jesus, voltando-se e olhando para seus discípulos, repreendeu Pedro, dizendo: "Retira-te daqui Satanás, que não tens gosto pelas coisas de Deus, mas sim pelas dos homens." ^33
+
+**34.** Depois, chamando a si o povo com seus discípulos, disse-lhes: "Se alguém me quer seguir, negue-se a si mesmo, tome a sua cruz, e siga-me. ^34
+
+**35.** Porque o que quiser salvar a sua vida, a perderá; mas o que perder a sua vida por amor de mim e do Evangelho, a salvará. ^35
+
+**36.** Pois que aproveitará ao homem ganhar o mundo inteiro e perder a sua alma? ^36
+
+**37.** Ou que dará o homem em troco da sua alma? ^37
+
+**38.** No meio desta geração adúltera e pecadora, quem se envergonhar de mim e das minhas palavras, também o Filho do homem se envergonhará dele, quando vier na glória de seu Pai com os santos anjos." ^38
+
+**39.** E dizia-lhes: "Em verdade vos digo que, dos que aqui se encontram, alguns não morrerão sem terem visto antes o reino de Deus vir com poder." ^39
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+

@@ -1,0 +1,78 @@
+---
+livro: "Jeremias"
+testamento: AT
+capitulo: 27
+categoria: biblia
+status_leitura: nao_iniciado
+fonte_revisao: f0c849ce9340ccd4686859451203c679f8cb9052
+---
+<!-- BIBLIA:INICIO -->
+# Jeremias 27
+
+[[00 - Índice Geral|Bíblia]] | [[01 - Antigo Testamento/30 - Jeremias/Índice - Jeremias|Jeremias]] | [[01 - Antigo Testamento/30 - Jeremias/Jeremias 26|← Jeremias 26]] | [[01 - Antigo Testamento/30 - Jeremias/Jeremias 28|Jeremias 28 →]]
+
+> Texto da edição digital Matos Soares; reprodução literal do JSON fixado. Numeração da fonte.
+
+## Texto bíblico
+
+**1.** No princípio do reinado de Joaquim, filho de Josias, rei de Judá, o Senhor falou a Jeremias nos termos seguintes: ^1
+
+**2.** Isto me disse o Senhor: Faze-te umas prisões e um jugo, que porás ao pescoço. ^2
+
+**3.** Depois mandarás (essas coisas) ao rei de Edom, ao rei de Moab, ao rei dos filhos de Amon, ao rei de Tiro e ao rei de Sidónia, por mão dos embaixadores que vieram a Jerusalém tratar com Sedecias, rei de Judá. ^3
+
+**4.** E ordenar-lhes-ás que comuniquem o seguinte a seus amos: Assim fala o Senhor dos exércitos, o Deus de Israel: Direis isto a vossos amos: ^4
+
+**5.** Eu fiz a terra, os homens e os animais que estão sobre a face da terra, com o meu grande poder, com o meu braço estendido, e dou o seu domínio àquele a quem me apraz dá-lo. ^5
+
+**6.** Agora entreguei todas estas terras nas mãos de Nabucodonosor, rei de Babilônia, meu servo; até lhe dei também os animais do campo, para que o sirvam. ^6
+
+**7.** Todos estes povos o servirão a ele, a seu filho, e ao filho de seu filho, até que venha o tempo da sua terra, até que seja (par sua vez) submetida a muitas nações e grandes reis. ^7
+
+**8.** Quanto à nação ou reino, que não se submeter a Nabucodonosor, rei de Babilônia, que não encurvou o seu pescoço debaixo do jugo do rei de Babilônia, castigarei tal nação com a espada, com a fome e com a peste, diz o Senhor, até à destruição pela mão dele. ^8
+
+**9.** Vós, pois, não deis ouvidos aos vossos profetas, adivinhos, sonhadores, agoureiros e feiticeiros, que vos dizem: Não servireis ao rei de Babilônia. ^9
+
+**10.** Com efeito, eles vos profetizam a mentira, de forma que sejais mandados para longe da vossa terra, que eu vos disperse e que venhais a perecer. ^10
+
+**11.** Mas a nação que submeter a sua cerviz ao jugo do rei de Babilônia, e o servir, eu a deixarei na sua terra, diz o Senhor, para a cultivar e nela habitar. ^11
+
+**12.** E a Sedecias, rei de Judá, anunciei todas estas mesmas coisas, dizendo: Submetei o vosso pescoço ao jugo do rei de Babilônia, servi-o a ele e ao seu povo, e vivereis. ^12
+
+**13.** Por que causa vos sujeitais a morrer, tu e o teu povo, à espada, de fome e de peste, como o Senhor predisse à nação que não quiser submeter-se ao rei de Babilônia? ^13
+
+**14.** Não queirais dar ouvidos às palavras dos profetas que vos dizem: Não tereis de servir ao rei de Babilônia - porque eles vos falam a mentira. ^14
+
+**15.** Eu não os enviei, diz o Senhor; eles profetizam falsamente em meu nome, de sorte que eu vos disperse e venhais a perecer, tanto vós como os profetas que (falsamente)os fazem profecias. ^15
+
+**16.** Também falei aos sacerdotes e a este povo, nos seguintes termos: Assim diz o Senhor: Não queirais dar ouvidos às palavras dos vossos profetas, que vos anunciam que os objetos do templo do Senhor voltarão brevemente de Babilônia, porque vos profetizam a mentira. ^16
+
+**17.** Não queirais, pois, dar-lhes ouvidos, mas sujeitai-vos ao rei de Babilônia, para que vivais; por que há-de ficar esta cidade reduzida a um deserto? ^17
+
+**18.** Se são profetas (verdadeiros) e está neles a palavra do Senhor, intercedam junto do Senhor dos exércitos, para que os objetos que ficaram na casa do Senhor, na casa do rei de Judá e em Jerusalém, não sejam (também) levados para Babilônia. ^18
+
+**19.** Porque eis o que diz o Senhor dos exércitos acerca das colunas, do mar (de bronze), das bases e dos outros objetos, que ficaram nesta cidade, ^19
+
+**20.** os quais Nabucodonosor, rei de Babilônia, não levou de Jerusalém para Babilônia, quando transportou Jeconias, filho de Joaquim, rei de Judá, e todos os grandes de Judá e de Jerusalém. ^20
+
+**21.** eis (repito) o que diz o Senhor dos exércitos, o Deus de Israel, acerca dos objetos que foram deixados na casa do Senhor, na casa do rei de Judá e em Jerusalém; ^21
+
+**22.** A Babilônia serão transportados e ali estarão até ao dia em que eu os for buscar, diz o Senhor, e os fizer trazer e restituir a este lugar. ^22
+<!-- BIBLIA:FIM -->
+
+<!-- Área pessoal: nunca gerenciada pelo gerador. -->
+
+## Anotações pessoais
+
+
+## Referências cruzadas
+
+
+## Comentários patrísticos
+
+
+## Contexto histórico e exegético
+
+
+## Dúvidas para aprofundamento
+
